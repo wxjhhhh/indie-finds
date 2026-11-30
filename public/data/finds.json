@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-pielart-cursed-realms-dark-fantasy-pixel-art-map-asset-packcursed-realms-dark-fantasy-m",
+    "type": "inspiration",
+    "title": "诅咒王国暗黑世界地图",
+    "summary": "415 件暗黑奇幻像素世界地图素材：7 种地貌、哥特地标、3 张示例大地图和离线地图编辑器，策略大地图直接借。",
+    "url": "https://pielart.itch.io/cursed-realms-dark-fantasy-pixel-art-map-asset-packcursed-realms-dark-fantasy-m",
+    "imageUrl": "/covers/itch-pielart-cursed-realms-dark-fantasy-pixel-art-map-asset-packcursed-realms-dark-fantasy-m.jpg",
+    "source": "itch",
+    "sourceId": "itch-pielart-cursed-realms-dark-fantasy-pixel-art-map-asset-packcursed-realms-dark-fantasy-m",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-eglays-cozy-meadow-isometric-village",
+    "type": "inspiration",
+    "title": "等距草甸村庄地形",
+    "summary": "427 张 2:1 等距像素地块：瀑布、四季树木、小屋和家具，有免费版，等距地格的高低落差做法很清楚。",
+    "url": "https://eglays.itch.io/cozy-meadow-isometric-village",
+    "imageUrl": "/covers/itch-eglays-cozy-meadow-isometric-village.jpg",
+    "source": "itch",
+    "sourceId": "itch-eglays-cozy-meadow-isometric-village",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-fleuffstudios-winter-tileset",
+    "type": "inspiration",
+    "title": "雪原冰面图块",
+    "summary": "2485 张无缝雪地、冰面和岩石自动拼接图块，带雪中小镇、洞穴和 6 种矿石，冬季地形一套齐。",
+    "url": "https://fleuffstudios.itch.io/winter-tileset",
+    "imageUrl": "/covers/itch-fleuffstudios-winter-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-fleuffstudios-winter-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-31b3LE",
+    "type": "inspiration",
+    "title": "哥特暗黑河畔城镇",
+    "summary": "月夜下的哥特尖塔城镇和石桥倒影，暗青配色压得很稳，中世纪暗黑场景的远景层次值得学。",
+    "url": "https://www.artstation.com/artwork/31b3LE",
+    "imageUrl": "/covers/artstation-31b3LE.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-31b3LE",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-b0B6ov",
+    "type": "inspiration",
+    "title": "水乡小镇图块",
+    "summary": "顶视角水乡小镇：河道、木桥、石砌河岸和红顶房屋，水面与河岸的衔接画法可直接参考。",
+    "url": "https://www.artstation.com/artwork/b0B6ov",
+    "imageUrl": "/covers/artstation-b0B6ov.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-b0B6ov",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-asolodilov-psx-abandoned-nuclear-plant-kit",
+    "type": "inspiration",
+    "title": "PSX 废弃核电站",
+    "summary": "145 个 PS1 风模型加一整关可走的 Godot 关卡：冷却塔、汽轮机厂房和反应堆顶，大场景低分辨率地形做法可借。",
+    "url": "https://asolodilov.itch.io/psx-abandoned-nuclear-plant-kit",
+    "imageUrl": "/covers/itch-asolodilov-psx-abandoned-nuclear-plant-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-asolodilov-psx-abandoned-nuclear-plant-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-fantasy-weapons-and-dungeon-pack",
+    "type": "inspiration",
+    "title": "PSX 暗黑墓园与地牢",
+    "summary": "87 个 PS1 风暗黑奇幻模型：残破拱门、断柱、墓碑、火盆、神龛和墓穴门，夜间墓园场景一套可搭。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-fantasy-weapons-and-dungeon-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-fantasy-weapons-and-dungeon-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-fantasy-weapons-and-dungeon-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-papyas-bunker-94-psx-modular-horror-asset-pack-glb-fbx-blend",
+    "type": "inspiration",
+    "title": "PSX 地下掩体 Bunker-94",
+    "summary": "26 件模块化地下掩体与工业地下室，256 像素 15-bit 抖动贴图，低分辨率 3D 地下场景很好借。",
+    "url": "https://papyas.itch.io/bunker-94-psx-modular-horror-asset-pack-glb-fbx-blend",
+    "imageUrl": "/covers/itch-papyas-bunker-94-psx-modular-horror-asset-pack-glb-fbx-blend.jpg",
+    "source": "itch",
+    "sourceId": "itch-papyas-bunker-94-psx-modular-horror-asset-pack-glb-fbx-blend",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-kernmodels-ps1-dark-fantasy-gothic-dungeon-150-props-3-rigged-characters",
+    "type": "inspiration",
+    "title": "PS1 哥特地牢百五十件",
+    "summary": "150 个 PS1 风哥特地牢、废弃礼拜堂和墓地道具，另送 3 个带动画角色，256 像素统一贴图。",
+    "url": "https://kernmodels.itch.io/ps1-dark-fantasy-gothic-dungeon-150-props-3-rigged-characters",
+    "imageUrl": "/covers/itch-kernmodels-ps1-dark-fantasy-gothic-dungeon-150-props-3-rigged-characters.jpg",
+    "source": "itch",
+    "sourceId": "itch-kernmodels-ps1-dark-fantasy-gothic-dungeon-150-props-3-rigged-characters",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-ajlabs-psx-horror-texture-pack",
+    "type": "inspiration",
+    "title": "PSX 无缝材质 120 张",
+    "summary": "120 张 PS1 风无缝材质（医院瓷砖、掩体混凝土、锈铁等）带法线，低分辨率 3D 地面墙面直接铺。",
+    "url": "https://ajlabs.itch.io/psx-horror-texture-pack",
+    "imageUrl": "/covers/itch-ajlabs-psx-horror-texture-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-ajlabs-psx-horror-texture-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-auratavern-woodland-army-five-animated-fantasy-rpg-troops",
+    "type": "inspiration",
+    "title": "林地军团五兵种",
+    "summary": "盾卫、长矛手、双刀斥候、战斗法师和掌旗队长五个兵种，四方向攻击行走死亡动画，策略兵种分工很清楚。",
+    "url": "https://auratavern.itch.io/woodland-army-five-animated-fantasy-rpg-troops",
+    "imageUrl": "/covers/itch-auratavern-woodland-army-five-animated-fantasy-rpg-troops.jpg",
+    "source": "itch",
+    "sourceId": "itch-auratavern-woodland-army-five-animated-fantasy-rpg-troops",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lostsanctum-8-men-medieval-character-pack",
+    "type": "inspiration",
+    "title": "中世纪男子八人组",
+    "summary": "8 个中世纪男性角色，每人含行走、倒地、跪坐、战斗精灵和 8 种表情脸图，领主与随从人设可借（立绘是手绘，行走图是像素）。",
+    "url": "https://lostsanctum.itch.io/8-men-medieval-character-pack",
+    "imageUrl": "/covers/itch-lostsanctum-8-men-medieval-character-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-lostsanctum-8-men-medieval-character-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-janzdev-pixel-heroes-adventurers",
+    "type": "inspiration",
+    "title": "像素冒险者 40 人",
+    "summary": "24 个职业共 40 个动画像素英雄，四方向行走和待机还配头像，兵种与职业的配色区分很好参考。",
+    "url": "https://janzdev.itch.io/pixel-heroes-adventurers",
+    "imageUrl": "/covers/itch-janzdev-pixel-heroes-adventurers.jpg",
+    "source": "itch",
+    "sourceId": "itch-janzdev-pixel-heroes-adventurers",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-liodarts-pixel-farm-characters-top-down",
+    "type": "inspiration",
+    "title": "农场居民 20 人",
+    "summary": "32×32 顶视角农夫农妇 20 人，全动画含干活和情绪循环，经营类的工人单位直接参考。",
+    "url": "https://liodarts.itch.io/pixel-farm-characters-top-down",
+    "imageUrl": "/covers/itch-liodarts-pixel-farm-characters-top-down.jpg",
+    "source": "itch",
+    "sourceId": "itch-liodarts-pixel-farm-characters-top-down",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126679555595501590",
+    "type": "inspiration",
+    "title": "约 50 像素的原创角色群像",
+    "summary": "作者把一套约 50 像素高的原创角色扩展成整排：骑士、怪兽和战士剪影各异，500+ 赞，小尺寸角色的辨识度做法值得学。",
+    "url": "https://x.com/arkalpha/status/2126679555595501590",
+    "imageUrl": "/covers/x-2126679555595501590.jpg",
+    "source": "x",
+    "sourceId": "x-2126679555595501590",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-jebu33-plague-era-interiors",
+    "type": "inspiration",
+    "title": "黑死病时代室内",
+    "summary": "267 件 32 像素暗黑中世纪室内：烟熏酒馆、烛光礼拜堂、墓穴和瘟疫病房，中世纪内景氛围很足。",
+    "url": "https://jebu33.itch.io/plague-era-interiors",
+    "imageUrl": "/covers/itch-jebu33-plague-era-interiors.jpg",
+    "source": "itch",
+    "sourceId": "itch-jebu33-plague-era-interiors",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-bensri-studio-woodland-buildings-16x16",
+    "type": "inspiration",
+    "title": "16×16 林地建筑",
+    "summary": "16×16 顶视角林间小屋、民居、锯木厂和木桥，适合搭伐木营地或森林村落，作者会扩到 28 件。",
+    "url": "https://bensri-studio.itch.io/woodland-buildings-16x16",
+    "imageUrl": "/covers/itch-bensri-studio-woodland-buildings-16x16.jpg",
+    "source": "itch",
+    "sourceId": "itch-bensri-studio-woodland-buildings-16x16",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-liodarts-pixel-farm-exterior-top-down",
+    "type": "inspiration",
+    "title": "农场外景建筑",
+    "summary": "266 种 32×32 顶视角谷仓、农舍和筒仓，5 种配色，经营类农庄建筑布局直接借。",
+    "url": "https://liodarts.itch.io/pixel-farm-exterior-top-down",
+    "imageUrl": "/covers/itch-liodarts-pixel-farm-exterior-top-down.jpg",
+    "source": "itch",
+    "sourceId": "itch-liodarts-pixel-farm-exterior-top-down",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127145577083261059",
+    "type": "inspiration",
+    "title": "村庄素材包里的木屋",
+    "summary": "一栋带木桁架、拱门和石基的两层村屋，屋顶和墙面材质分得很清楚，中世纪民居画法可借。",
+    "url": "https://x.com/RafaRPM_/status/2127145577083261059",
+    "imageUrl": "/covers/x-2127145577083261059.jpg",
+    "source": "x",
+    "sourceId": "x-2127145577083261059",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127052965240308173",
+    "type": "inspiration",
+    "title": "小小草顶屋",
+    "summary": "一间草顶石墙小屋的单体像素作品，茅草屋檐的厚度和体积感画得很到位，村落民居参考。",
+    "url": "https://x.com/Flamorax/status/2127052965240308173",
+    "imageUrl": "/covers/x-2127052965240308173.jpg",
+    "source": "x",
+    "sourceId": "x-2127052965240308173",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-nerts-drowned-abbe",
+    "type": "inspiration",
+    "title": "PSX 水淹修道院",
+    "summary": "PS1 风被水淹没的修道院：祭坛、药房角、骨堂和石棺小路，7 套布景，中世纪宗教建筑内景可借。",
+    "url": "https://nerts.itch.io/drowned-abbe",
+    "imageUrl": "/covers/itch-nerts-drowned-abbe.jpg",
+    "source": "itch",
+    "sourceId": "itch-nerts-drowned-abbe",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-darkpolygon-studio-psx-garage",
+    "type": "inspiration",
+    "title": "PSX 废弃车库",
+    "summary": "一栋 PS1 风小车库建筑，追求寂静岭 2 的颓败质感，低分辨率贴图的旧化做法值得看。",
+    "url": "https://darkpolygon-studio.itch.io/psx-garage",
+    "imageUrl": "/covers/itch-darkpolygon-studio-psx-garage.jpg",
+    "source": "itch",
+    "sourceId": "itch-darkpolygon-studio-psx-garage",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-elbolilloduro-abandoned-school",
+    "type": "inspiration",
+    "title": "PSX 废弃学校",
+    "summary": "CC0 免费的 PS1 风废弃学校建筑，夜色下的铁栅门和教学楼，低模建筑外观参考。",
+    "url": "https://elbolilloduro.itch.io/abandoned-school",
+    "imageUrl": "/covers/itch-elbolilloduro-abandoned-school.jpg",
+    "source": "itch",
+    "sourceId": "itch-elbolilloduro-abandoned-school",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2127095744460906667",
+    "type": "inspiration",
+    "title": "PSX 公寓楼室内",
+    "summary": "作者在做的 PS1 风公寓走廊和信箱间，昏暗荧光灯和低分辨率贴图，像素化 3D 室内建筑的氛围很好借，90+ 赞。",
+    "url": "https://x.com/DanInFiction/status/2127095744460906667",
+    "imageUrl": "/covers/x-2127095744460906667.jpg",
+    "source": "x",
+    "sourceId": "x-2127095744460906667",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-thecascadian-psx-brutalist-asset-pack",
+    "type": "inspiration",
+    "title": "PSX 粗野主义建筑包",
+    "summary": "PS1 风粗野主义建筑、机构室内、工业设施和地下城区的模块化部件，低分辨率材质统一，建筑体块做法可借。",
+    "url": "https://thecascadian.itch.io/psx-brutalist-asset-pack",
+    "imageUrl": "/covers/itch-thecascadian-psx-brutalist-asset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-thecascadian-psx-brutalist-asset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-chadliebrecht16-boop-signal-kit-emberwood",
+    "type": "inspiration",
+    "title": "余烬木纹奇幻 UI",
+    "summary": "77 个暗木、青铜、羊皮纸和余烬配色的像素 UI 部件：九宫格面板、按钮、页签和复选框，中世纪 RPG 菜单直接用。",
+    "url": "https://chadliebrecht16-boop.itch.io/signal-kit-emberwood",
+    "imageUrl": "/covers/itch-chadliebrecht16-boop-signal-kit-emberwood.jpg",
+    "source": "itch",
+    "sourceId": "itch-chadliebrecht16-boop-signal-kit-emberwood",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-janzdev-ultimate-pixel-ui-kits",
+    "type": "inspiration",
+    "title": "六风格像素 UI 套件",
+    "summary": "木、竹、中世纪铁、石、霓虹和糖果 6 种风格共 18 套，每套 83 个组件和 28 个动画，同一套结构换皮很方便。",
+    "url": "https://janzdev.itch.io/ultimate-pixel-ui-kits",
+    "imageUrl": "/covers/itch-janzdev-ultimate-pixel-ui-kits.jpg",
+    "source": "itch",
+    "sourceId": "itch-janzdev-ultimate-pixel-ui-kits",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-shahidreza66-dark-relics-48-fantasy-pixel-art-item-icons",
+    "type": "inspiration",
+    "title": "暗黑遗物 48 图标",
+    "summary": "48 个 16×16 奇幻物品图标：剑、战斧、药水、宝石、钥匙、盾牌和卷轴，装备栏与战利品界面直接参考。",
+    "url": "https://shahidreza66.itch.io/dark-relics-48-fantasy-pixel-art-item-icons",
+    "imageUrl": "/covers/itch-shahidreza66-dark-relics-48-fantasy-pixel-art-item-icons.jpg",
+    "source": "itch",
+    "sourceId": "itch-shahidreza66-dark-relics-48-fantasy-pixel-art-item-icons",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-akisez-pixelfx-ui-kits",
+    "type": "inspiration",
+    "title": "PixelFX 像素 UI 套件",
+    "summary": "6 套像素 UI、18 种配色和 24 个动画：按钮、面板、血条和背包格，暖色田园风也有。",
+    "url": "https://akisez.itch.io/pixelfx-ui-kits",
+    "imageUrl": "/covers/itch-akisez-pixelfx-ui-kits.jpg",
+    "source": "itch",
+    "sourceId": "itch-akisez-pixelfx-ui-kits",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-ajlabs-pixel-ui-hud-kit",
+    "type": "inspiration",
+    "title": "像素 UI 与 HUD 352 件",
+    "summary": "4 种主题共 352 个像素 UI 部件：九宫格按钮、面板、血条、格子和滑块，附 Godot 主题。",
+    "url": "https://ajlabs.itch.io/pixel-ui-hud-kit",
+    "imageUrl": "/covers/itch-ajlabs-pixel-ui-hud-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-ajlabs-pixel-ui-hud-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127070078768226634",
+    "type": "inspiration",
+    "title": "草药 RPG 图标",
+    "summary": "一组像素草药图标：叶片、蘑菇、向日葵和紫花，描边和高光很干净，采集与炼金资源栏可借，150+ 赞。",
+    "url": "https://x.com/mirrutatep/status/2127070078768226634",
+    "imageUrl": "/covers/x-2127070078768226634.jpg",
+    "source": "x",
+    "sourceId": "x-2127070078768226634",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127073297179332720",
+    "type": "inspiration",
+    "title": "策略 CRPG 的新地图与新 GUI",
+    "summary": "作者的策略 CRPG 新截图：古神殿石桥上的三人小队，右侧竖栏放队伍头像、战术姿态、行动、背包和被动技能，策略 HUD 信息分区可借。",
+    "url": "https://x.com/RamonGamedev/status/2127073297179332720",
+    "imageUrl": "/covers/x-2127073297179332720.jpg",
+    "source": "x",
+    "sourceId": "x-2127073297179332720",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127086118545903812",
+    "type": "inspiration",
+    "title": "状态效果图标",
+    "summary": "18 个带银边的像素状态图标：燃烧、流血、中毒、眩晕、诅咒和护盾等，用同一白色人形加不同特效表达，Buff/Debuff 栏很好借。",
+    "url": "https://x.com/kaelumarts/status/2127086118545903812",
+    "imageUrl": "/covers/x-2127086118545903812.jpg",
+    "source": "x",
+    "sourceId": "x-2127086118545903812",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127086550999851477",
+    "type": "inspiration",
+    "title": "36 把剑图标",
+    "summary": "36 把像素剑图标，从木剑、铁剑到冰、火、毒、暗影附魔剑，武器品级的配色和特效区分很好借（作者 VGen 店免费）。",
+    "url": "https://x.com/kaelumarts/status/2127086550999851477",
+    "imageUrl": "/covers/x-2127086550999851477.jpg",
+    "source": "x",
+    "sourceId": "x-2127086550999851477",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-khurdbeen-pixel-hud-bars-hearts",
+    "type": "inspiration",
+    "title": "像素血条与爱心",
+    "summary": "8 种血条（含骷髅 Boss 条和金边 RPG 条）、44 个 HUD 图标和 19 条动画，状态栏做法一套齐。",
+    "url": "https://khurdbeen.itch.io/pixel-hud-bars-hearts",
+    "imageUrl": "/covers/itch-khurdbeen-pixel-hud-bars-hearts.jpg",
+    "source": "itch",
+    "sourceId": "itch-khurdbeen-pixel-hud-bars-hearts",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-11-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2127034363292569764",
     "type": "game",
     "title": "Oathstone 誓石",
