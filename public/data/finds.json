@@ -1,5 +1,688 @@
 [
   {
+    "id": "x-2127438434470072596",
+    "type": "game",
+    "title": "Nestled 小岛筑镇",
+    "summary": "温馨的海岛小镇沙盒：300 多种建筑件自由拼，造出自己的海边小镇。画面用的是「像素风高斯泼溅」技术，三维里有手绘像素的质感。桌面浏览器免费玩。",
+    "url": "https://x.com/DannyLimanseta/status/2127438434470072596",
+    "imageUrl": "/covers/x-2127438434470072596.jpg",
+    "source": "x",
+    "sourceId": "2127438434470072596",
+    "tags": [
+      "town-builder",
+      "gaussian-splat",
+      "browser",
+      "cozy",
+      "sandbox",
+      "城建/殖民/经营",
+      "温馨/治愈/园艺"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营",
+      "温馨/治愈/园艺"
+    ]
+  },
+  {
+    "id": "x-2127345369667555771",
+    "type": "game",
+    "title": "Thermo Towers 热能塔（Open Game Jam）",
+    "summary": "三维即时战略小品：电网就是武器，两座配对的热能塔共享一个透镜形电场，按 F 让一座塔烧毁，3 秒后一道冲击波正好扫过透镜区域，困在里面的窑炉机器人全灭。",
+    "url": "https://x.com/sasapo87/status/2127345369667555771",
+    "imageUrl": "/covers/x-2127345369667555771.jpg",
+    "source": "x",
+    "sourceId": "2127345369667555771",
+    "tags": [
+      "rts",
+      "jam",
+      "power-grid",
+      "tower",
+      "devlog",
+      "策略/4X/RTS",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "策略/4X/RTS",
+      "塔防"
+    ]
+  },
+  {
+    "id": "x-2127447575276269931",
+    "type": "game",
+    "title": "无名便利店大亨（lmscenova）",
+    "summary": "低多边形三维的街角店经营：便利店新加了加油站，车开进来、店员加油，有的司机还会顺路走进店里买东西，顾客动线都在跑。",
+    "url": "https://x.com/lmscenova/status/2127447575276269931",
+    "imageUrl": "/covers/x-2127447575276269931.jpg",
+    "source": "x",
+    "sourceId": "2127447575276269931",
+    "tags": [
+      "tycoon",
+      "low-poly",
+      "shop",
+      "traffic",
+      "devlog",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127524158703800507",
+    "type": "game",
+    "title": "Wizdom Academy 巫师学院",
+    "summary": "三维经营模拟：一层层往上盖巫师学院，培养学生，处理法力短缺、员工问题和对手学院的竞争。11-30 已在 Steam 发售，$21.99。",
+    "url": "https://x.com/outonsteam/status/2127524158703800507",
+    "imageUrl": "/covers/x-2127524158703800507.jpg",
+    "source": "x",
+    "sourceId": "2127524158703800507",
+    "tags": [
+      "management",
+      "academy",
+      "fantasy",
+      "steam",
+      "building",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127453405568491611",
+    "type": "game",
+    "title": "SANDJOB 沙地工",
+    "summary": "温馨的增量模拟：开一辆小 ATV 去填一个大坑，现在传送带接手了搬运，支持最多 4 人合作的自动化。三维卡通，Steam 可加愿望单。",
+    "url": "https://x.com/saltygamesDE/status/2127453405568491611",
+    "imageUrl": "/covers/x-2127453405568491611.jpg",
+    "source": "x",
+    "sourceId": "2127453405568491611",
+    "tags": [
+      "automation",
+      "incremental",
+      "co-op",
+      "steam",
+      "wishlist",
+      "自动化/工厂"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "自动化/工厂"
+    ]
+  },
+  {
+    "id": "x-2127406042485284896",
+    "type": "game",
+    "title": "Sawmill Tycoon 锯木厂大亨",
+    "summary": "雪地营地的锯木厂经营：卡车、叉车、锯台都在雪里跑，每送出一批木材就长出一片小镇。安卓免费。",
+    "url": "https://x.com/taj_wixpro/status/2127406042485284896",
+    "imageUrl": "/covers/x-2127406042485284896.jpg",
+    "source": "x",
+    "sourceId": "2127406042485284896",
+    "tags": [
+      "tycoon",
+      "idle",
+      "logistics",
+      "snow",
+      "android",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127352930324128153",
+    "type": "game",
+    "title": "Tessik 多面体搭建",
+    "summary": "给孩子做的搭建游戏，但世界不锁死在方块：可以选六边形、立方体或截角八面体，所有东西都按这个形状拼接，同一座城堡三种搭法。Godot 4.7 制作，浏览器免费。",
+    "url": "https://x.com/DrTison/status/2127352930324128153",
+    "imageUrl": "/covers/x-2127352930324128153.jpg",
+    "source": "x",
+    "sourceId": "2127352930324128153",
+    "tags": [
+      "hex",
+      "godot",
+      "building",
+      "browser",
+      "voxel",
+      "hex/六边形",
+      "体素/沙盒"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "hex/六边形",
+      "体素/沙盒"
+    ]
+  },
+  {
+    "id": "x-2127454082696991104",
+    "type": "shader",
+    "title": "three.js 八面体 Impostor 精修版",
+    "summary": "在 three.js 里复刻 GTA6 的八面体 impostor：64 视角图集取 3 个视角混合、8 条轮廓条带裁剪，这一版加了深度视差——每个片元沿真实视线步进到烘焙深度，三视角采样同一点，重影消失。附各阶段实时调试视图，源码可在浏览器里改。",
+    "url": "https://x.com/vladkrutenyuk/status/2127454082696991104",
+    "imageUrl": "/covers/x-2127454082696991104.jpg",
+    "source": "x",
+    "sourceId": "2127454082696991104",
+    "tags": [
+      "threejs",
+      "impostor",
+      "webgpu",
+      "optimization",
+      "tech-art"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127085185405538685",
+    "type": "shader",
+    "title": "Godot 水块里的体积雾",
+    "summary": "OrdinaryCicada 在 Godot 里做的一块透明水体，里面有雾，雾的形状跟着水面波浪一起起伏。",
+    "url": "https://x.com/jettelly/status/2127085185405538685",
+    "imageUrl": "/covers/x-2127085185405538685.jpg",
+    "source": "x",
+    "sourceId": "2127085185405538685",
+    "tags": [
+      "godot",
+      "water",
+      "volumetric",
+      "fog",
+      "shader"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127280096419741837",
+    "type": "shader",
+    "title": "低多边形模型的地面过渡小技巧",
+    "summary": "在低多边形模型底部加一圈 alpha 测试的多边形，让岩石、坦克和地形自然融合，不再有生硬的接缝。雪地场景对比很直观。",
+    "url": "https://x.com/hamsteroforion/status/2127280096419741837",
+    "imageUrl": "/covers/x-2127280096419741837.jpg",
+    "source": "x",
+    "sourceId": "2127280096419741837",
+    "tags": [
+      "low-poly",
+      "terrain",
+      "blending",
+      "alpha-test",
+      "tech-art"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127391383854199286",
+    "type": "shader",
+    "title": "CUDA 经典粒子 Demo 移植 WebGPU",
+    "summary": "Simon Green 把当年 CUDA SDK 里的 GPU 粒子物理 Demo 移植到 WebGPU：成千上万的彩色粒子在盒子里碰撞堆积。这套技术后来用在了 PhysX 的 SPH 流体上。",
+    "url": "https://x.com/simesgreen/status/2127391383854199286",
+    "imageUrl": "/covers/x-2127391383854199286.jpg",
+    "source": "x",
+    "sourceId": "2127391383854199286",
+    "tags": [
+      "webgpu",
+      "particles",
+      "compute",
+      "physics",
+      "gpu"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127543920355876885",
+    "type": "shader",
+    "title": "体积闪电 Vol.95：风格化",
+    "summary": "keebar 体积闪电系列第 95 期：用透明混合做出风格化外观，绿色发光的闪电像触手一样扭动，有点克苏鲁的味道。",
+    "url": "https://x.com/keebar_techArt/status/2127543920355876885",
+    "imageUrl": "/covers/x-2127543920355876885.jpg",
+    "source": "x",
+    "sourceId": "2127543920355876885",
+    "tags": [
+      "unity",
+      "volumetric",
+      "lightning",
+      "stylized",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127326783053898059",
+    "type": "shader",
+    "title": "Godot 雾中光柱",
+    "summary": "Luking 在 Godot 里做的雾状光柱：一个网格加一个着色器，就有从天而降的体积光感，Compatibility 渲染器也能跑。",
+    "url": "https://x.com/jettelly/status/2127326783053898059",
+    "imageUrl": "/covers/x-2127326783053898059.jpg",
+    "source": "x",
+    "sourceId": "2127326783053898059",
+    "tags": [
+      "godot",
+      "light-beam",
+      "fog",
+      "shader",
+      "compatibility"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127387178993078680",
+    "type": "shader",
+    "title": "Godot 油画笔触着色",
+    "summary": "Christian Sparks 的 Godot 油画风着色器：用笔刷纹理扰动法线，让光照在表面上留下笔触。",
+    "url": "https://x.com/jettelly/status/2127387178993078680",
+    "imageUrl": "/covers/x-2127387178993078680.jpg",
+    "source": "x",
+    "sourceId": "2127387178993078680",
+    "tags": [
+      "godot",
+      "painterly",
+      "npr",
+      "normals",
+      "shader"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127495841380450461",
+    "type": "shader",
+    "title": "Unity HDRP 交互式故障效果",
+    "summary": "樱花兔 Sakura Rabbit 在 Unity HDRP 里做的交互式数字故障效果：粗粝的扭曲、地面发光反射，配上阴暗的生活化场景。",
+    "url": "https://x.com/unity3dvfx/status/2127495841380450461",
+    "imageUrl": "/covers/x-2127495841380450461.jpg",
+    "source": "x",
+    "sourceId": "2127495841380450461",
+    "tags": [
+      "unity",
+      "hdrp",
+      "glitch",
+      "realtime-vfx",
+      "tech-art"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127309825499639868",
+    "type": "shader",
+    "title": "UE5 Niagara 血色斩击",
+    "summary": "CGHOW 的 UE5 Niagara 刀光斩击特效：红色弧形刀光加飞溅，附教程。",
+    "url": "https://x.com/cghow_/status/2127309825499639868",
+    "imageUrl": "/covers/x-2127309825499639868.jpg",
+    "source": "x",
+    "sourceId": "2127309825499639868",
+    "tags": [
+      "ue5",
+      "niagara",
+      "slash",
+      "vfx",
+      "tutorial"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127499051520438447",
+    "type": "shader",
+    "title": "UE5 蠕虫群蔓延",
+    "summary": "Hirokazu Yokohara 在 UE5 里做的一大群蚯蚓状怪物，扭动着淹没一个杂乱的房间，同时在跑性能优化测试。",
+    "url": "https://x.com/indieforgames/status/2127499051520438447",
+    "imageUrl": "/covers/x-2127499051520438447.jpg",
+    "source": "x",
+    "sourceId": "2127499051520438447",
+    "tags": [
+      "ue5",
+      "swarm",
+      "simulation",
+      "horror",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127418659748421747",
+    "type": "shader",
+    "title": "URP 透明水面/玻璃上的体积雾",
+    "summary": "Kronnect Volumetric Fog & Mist 2：用 Shader Graph 节点加深度剥离，解决雾在透明水面和玻璃上叠不对的老问题，湖面和窗户都能融进雾里。",
+    "url": "https://x.com/kronnect/status/2127418659748421747",
+    "imageUrl": "/covers/x-2127418659748421747.jpg",
+    "source": "x",
+    "sourceId": "2127418659748421747",
+    "tags": [
+      "unity",
+      "urp",
+      "volumetric-fog",
+      "water",
+      "depth-peeling"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127553746808799524",
+    "type": "shader",
+    "title": "从蒙皮网格上喷出的粒子",
+    "summary": "vidar 演示：每帧读取蒙皮后的网格而不是导入网格，从 8192 个表面点每帧生成 1600 个粒子，跳舞的人形身上流下金色光粒。",
+    "url": "https://x.com/vidar_0208/status/2127553746808799524",
+    "imageUrl": "/covers/x-2127553746808799524.jpg",
+    "source": "x",
+    "sourceId": "2127553746808799524",
+    "tags": [
+      "particles",
+      "skinned-mesh",
+      "gpu",
+      "vfx",
+      "breakdown"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127363099078623279",
+    "type": "shader",
+    "title": "Singularity GR-1 黑洞模拟器",
+    "summary": "浏览器里的交互黑洞：引力透镜、爱因斯坦环和相对论吸积盘，用 three.js + GLSL 写成，有 Demo 和源码。",
+    "url": "https://x.com/nayan_dagu61682/status/2127363099078623279",
+    "imageUrl": "/covers/x-2127363099078623279.jpg",
+    "source": "x",
+    "sourceId": "2127363099078623279",
+    "tags": [
+      "threejs",
+      "glsl",
+      "black-hole",
+      "raymarching",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127437178766569582",
+    "type": "shader",
+    "title": "three.js WebGPU 树木模拟：可推动树枝",
+    "summary": "pixel_faces 的树木模拟库更新：场景里任何物体都能推开单根树枝，树枝弹回摆动。three.js + WebGPU，有在线 Demo。",
+    "url": "https://x.com/pixel_faces/status/2127437178766569582",
+    "imageUrl": "/covers/x-2127437178766569582.jpg",
+    "source": "x",
+    "sourceId": "2127437178766569582",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "tree",
+      "simulation",
+      "foliage"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127447565096689874",
+    "type": "shader",
+    "title": "UE5 船只浮力：五点采样波浪",
+    "summary": "船怎么浮起来：着色器驱动水面波浪，船在 5 个点采样同一套波形算出高度和倾斜，于是随浪起伏。风格化卡通海面。",
+    "url": "https://x.com/RafaSCgamedev/status/2127447565096689874",
+    "imageUrl": "/covers/x-2127447565096689874.jpg",
+    "source": "x",
+    "sourceId": "2127447565096689874",
+    "tags": [
+      "ue5",
+      "water",
+      "buoyancy",
+      "stylized",
+      "shader"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127110967888875680",
+    "type": "shader",
+    "title": "UE 5.8 雪地景观 + PCG",
+    "summary": "UE 5.8 的景观加 PCG 生态散布：全 Lumen、光追、Nanite 在 RTX 3060 上跑 55-60 帧，地面材质带雪地车辙 RT。",
+    "url": "https://x.com/MukundGupta07/status/2127110967888875680",
+    "imageUrl": "/covers/x-2127110967888875680.jpg",
+    "source": "x",
+    "sourceId": "2127110967888875680",
+    "tags": [
+      "ue5",
+      "pcg",
+      "landscape",
+      "lumen",
+      "snow-trails"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "x-2127093517281579075",
+    "type": "shader",
+    "title": "Smashify：Blender 里实时撞车",
+    "summary": "Blender 插件 Smashify：在视口里像游戏一样开车，用几何节点做车身形变、碎玻璃、碎片和火花，还能导出到 UE / Maya / C4D / Houdini。",
+    "url": "https://x.com/Mr3DArtist/status/2127093517281579075",
+    "imageUrl": "/covers/x-2127093517281579075.jpg",
+    "source": "x",
+    "sourceId": "2127093517281579075",
+    "tags": [
+      "blender",
+      "geometry-nodes",
+      "destruction",
+      "cars",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-01"
+  },
+  {
+    "id": "steam-3221870",
+    "type": "game",
+    "title": "Hexity 六角城邦",
+    "summary": "中世纪三维城建：扩张生产、经营经济、满足市民需求、解锁科技，把小村落发展成繁华城市，成片的茅草屋顶和城墙很有看头。Steam 11-27 发售，$1.59。",
+    "url": "https://store.steampowered.com/app/3221870/",
+    "imageUrl": "/covers/steam-3221870.jpg",
+    "source": "steam",
+    "sourceId": "3221870",
+    "tags": [
+      "city-builder",
+      "medieval",
+      "economy",
+      "steam",
+      "low-price",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-5128610",
+    "type": "game",
+    "title": "Warharvest RTS 战收",
+    "summary": "六边形战场上的即时战略：采集、建造、扩张、练兵的老 RTS 骨架，但部队在战斗中的战绩会给下一次选卡充能，打法随战局改变。Steam 11-24 发售，$8.49。",
+    "url": "https://store.steampowered.com/app/5128610/",
+    "imageUrl": "/covers/steam-5128610.jpg",
+    "source": "steam",
+    "sourceId": "5128610",
+    "tags": [
+      "rts",
+      "hex",
+      "cards",
+      "medieval",
+      "steam",
+      "策略/4X/RTS",
+      "hex/六边形"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "策略/4X/RTS",
+      "hex/六边形"
+    ]
+  },
+  {
+    "id": "steam-5547610",
+    "type": "game",
+    "title": "Survivor Town 幸存者小镇",
+    "summary": "末日殖民管理 + 塔防：招募各有个性的幸存者，他们会自主生活，你来搭生产链、研究科技、造装备、探索危险地带，夜里守住小镇。等距三维，Steam 11-30 发售，$4.24。",
+    "url": "https://store.steampowered.com/app/5547610/",
+    "imageUrl": "/covers/steam-5547610.jpg",
+    "source": "steam",
+    "sourceId": "5547610",
+    "tags": [
+      "colony-sim",
+      "post-apocalyptic",
+      "tower-defense",
+      "steam",
+      "isometric",
+      "城建/殖民/经营",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营",
+      "塔防"
+    ]
+  },
+  {
+    "id": "steam-5495060",
+    "type": "game",
+    "title": "Sengoku Fields of Empire 战国：帝国之野",
+    "summary": "封建日本的武士动作 + 经济经营 + 大战略：率德川家开垦农田、建立商路、招募武士、结盟、攻城，一路升到将军。Steam 11-25 发售，$9.09。",
+    "url": "https://store.steampowered.com/app/5495060/",
+    "imageUrl": "/covers/steam-5495060.jpg",
+    "source": "steam",
+    "sourceId": "5495060",
+    "tags": [
+      "sengoku",
+      "grand-strategy",
+      "castle-siege",
+      "economy",
+      "steam",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-edbiden-danelaw",
+    "type": "game",
+    "title": "Danelaw 丹麦区",
+    "summary": "维京题材的三维低多边形城建 + 即时战略：驾长船登陆、建起维京定居点，再去劫掠国王的农庄、拿下每一座堡垒。浏览器免费玩。",
+    "url": "https://edbiden.itch.io/danelaw",
+    "imageUrl": "/covers/itch-edbiden-danelaw.jpg",
+    "source": "itch",
+    "sourceId": "edbiden-danelaw",
+    "tags": [
+      "vikings",
+      "city-builder",
+      "rts",
+      "low-poly",
+      "browser",
+      "itch",
+      "骑砍/战争",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "骑砍/战争",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-mekron37-cpu-terrarium",
+    "type": "game",
+    "title": "Terrarium 方块王国",
+    "summary": "Godot 做的体素小型即时战略：雪地和森林里筑城、塔防，每局都有会改变打法的奖励卡。网页 / Windows 免费。",
+    "url": "https://mekron37-cpu.itch.io/terrarium",
+    "imageUrl": "/covers/itch-mekron37-cpu-terrarium.jpg",
+    "source": "itch",
+    "sourceId": "mekron37-cpu-terrarium",
+    "tags": [
+      "rts",
+      "voxel",
+      "godot",
+      "medieval",
+      "base-building",
+      "itch",
+      "策略/4X/RTS",
+      "体素/沙盒"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "策略/4X/RTS",
+      "体素/沙盒"
+    ]
+  },
+  {
+    "id": "itch-wegis-infinite-war-simulator",
+    "type": "game",
+    "title": "Wegis's Infinite War Simulator 无尽战争模拟",
+    "summary": "大战略 + 实时战斗：在最多 800 块领土的大陆上领导一个阵营，地图上回合推进，交战时成百上千的部队实时开打，雪原上黑压压一片。Windows，$9.99。",
+    "url": "https://wegis.itch.io/infinite-war-simulator",
+    "imageUrl": "/covers/itch-wegis-infinite-war-simulator.jpg",
+    "source": "itch",
+    "sourceId": "wegis-infinite-war-simulator",
+    "tags": [
+      "grand-strategy",
+      "rts",
+      "mass-battle",
+      "war",
+      "windows",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-yyls-game-tinclad-legion",
+    "type": "game",
+    "title": "Tinclad Legion: Full Charge 锡甲军团",
+    "summary": "玩具兵风格的低多边形中世纪战术：8 种相互克制的兵种分三路进攻，抄空路、扛波次，最后砸开对方城门。浏览器免费。",
+    "url": "https://yyls-game.itch.io/tinclad-legion",
+    "imageUrl": "/covers/itch-yyls-game-tinclad-legion.jpg",
+    "source": "itch",
+    "sourceId": "yyls-game-tinclad-legion",
+    "tags": [
+      "medieval",
+      "lane-strategy",
+      "toy-soldiers",
+      "low-poly",
+      "browser",
+      "itch",
+      "骑砍/战争",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "骑砍/战争",
+      "塔防"
+    ]
+  },
+  {
+    "id": "itch-turnpikegg-turnpike",
+    "type": "game",
+    "title": "Turnpike: Transport Tycoon 收费公路：运输大亨",
+    "summary": "在自己的小岛上修路，从 1900 年开始跑卡车运输，把小镇一路养成城市。三维卡通画风，无广告，免费。",
+    "url": "https://turnpikegg.itch.io/turnpike",
+    "imageUrl": "/covers/itch-turnpikegg-turnpike.jpg",
+    "source": "itch",
+    "sourceId": "turnpikegg-turnpike",
+    "tags": [
+      "transport",
+      "tycoon",
+      "city-builder",
+      "trucks",
+      "relaxing",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-01",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
     "id": "itch-pielart-cursed-realms-dark-fantasy-pixel-art-map-asset-packcursed-realms-dark-fantasy-m",
     "type": "inspiration",
     "title": "诅咒王国暗黑世界地图",
