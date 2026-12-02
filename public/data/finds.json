@@ -1,5 +1,763 @@
 [
   {
+    "id": "x-2127789008277148081",
+    "type": "game",
+    "title": "一兵之战（OpenGame Jam 中世纪回合制）",
+    "summary": "中世纪回合制策略，小棋盘上你只扮演前线一名士兵，在更大的战役里推进、配合、活下来。低面三维棋盘 + 中世纪兵种，骑砍式“小兵视角看大战”。OpenGame Jam 参赛作，开发中。",
+    "url": "https://x.com/imkieransmith/status/2127789008277148081",
+    "imageUrl": "/covers/x-2127789008277148081.jpg",
+    "source": "x",
+    "sourceId": "2127789008277148081",
+    "tags": [
+      "medieval",
+      "turn-based",
+      "jam",
+      "low-poly",
+      "x",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2127562748519432560",
+    "type": "game",
+    "title": "Cloudwell 云井",
+    "summary": "三维定居点经营策略：水井、水厂、工匠的劳动力分配都在地图上实时运转，拆掉旧水池把最后一个工人调去新井，生产链很“系统在动”。开发中实机，PC。",
+    "url": "https://x.com/celestialregime/status/2127562748519432560",
+    "imageUrl": "/covers/x-2127562748519432560.jpg",
+    "source": "x",
+    "sourceId": "2127562748519432560",
+    "tags": [
+      "settlement",
+      "city-builder",
+      "workers",
+      "strategy",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127911031154659806",
+    "type": "game",
+    "title": "DRENOVAR 德雷诺瓦",
+    "summary": "中世纪三维策略：部队出城、过桥、举旗行军，大地图上还有巨兽。作者全程用 iPhone 开发，刚出了 Windows 版。",
+    "url": "https://x.com/lomdaso/status/2127911031154659806",
+    "imageUrl": "/covers/x-2127911031154659806.jpg",
+    "source": "x",
+    "sourceId": "2127911031154659806",
+    "tags": [
+      "medieval",
+      "strategy",
+      "army",
+      "windows",
+      "x",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2127792871390777584",
+    "type": "game",
+    "title": "Coin & Charter 钱币与特许状",
+    "summary": "中世纪贸易 + 城镇经营：红顶小镇、钟楼、商路，浏览器版和 iPhone 版共用一个城镇存档，今天上架 App Store 免费，冬季赛季开到 2 月 1 日。",
+    "url": "https://x.com/Neuralwerk/status/2127792871390777584",
+    "imageUrl": "/covers/x-2127792871390777584.jpg",
+    "source": "x",
+    "sourceId": "2127792871390777584",
+    "tags": [
+      "medieval",
+      "trading",
+      "town",
+      "browser",
+      "ios",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127797159051563498",
+    "type": "game",
+    "title": "Ledger City 账本之城",
+    "summary": "“经济优先”的城建：先算账再盖楼，首图是一整片延伸到海边的三维城市鸟瞰，规模感很强。Steam 页面即将开放愿望单。",
+    "url": "https://x.com/ArrowStudioGame/status/2127797159051563498",
+    "imageUrl": "/covers/x-2127797159051563498.jpg",
+    "source": "x",
+    "sourceId": "2127797159051563498",
+    "tags": [
+      "city-builder",
+      "economy",
+      "steam",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127842393034486159",
+    "type": "game",
+    "title": "拜占庭城建（Godot 纯代码建模）",
+    "summary": "拜占庭题材城建：君士坦丁堡的楼宇、船只、人物全部用代码程序生成、零模型文件，连预告也是引擎内剪的；地中海地图 + 等距海港城市很漂亮。Godot，PC。",
+    "url": "https://x.com/21stSellout/status/2127842393034486159",
+    "imageUrl": "/covers/x-2127842393034486159.jpg",
+    "source": "x",
+    "sourceId": "2127842393034486159",
+    "tags": [
+      "city-builder",
+      "byzantine",
+      "procedural",
+      "godot",
+      "x",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2127611807556878684",
+    "type": "game",
+    "title": "Age of the Black Flags 黑旗时代",
+    "summary": "完全在海上打的即时战略：风帆战舰列队开炮、木屑横飞，三维海面和炮火效果很足。开发中，2027 年登陆 PC，先开 Beta。",
+    "url": "https://x.com/AgeofBlackFlags/status/2127611807556878684",
+    "imageUrl": "/covers/x-2127611807556878684.jpg",
+    "source": "x",
+    "sourceId": "2127611807556878684",
+    "tags": [
+      "rts",
+      "naval",
+      "pirate",
+      "pc",
+      "x",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2127851124669514156",
+    "type": "game",
+    "title": "Hold the Line! 一战西线 RTS",
+    "summary": "一战西线即时战略：炮击下士兵会自己卧倒、找弹坑掩护，每一码阵地都要拿命换；俯视三维战场满是弹坑和战壕。Godot 制作，开发中。",
+    "url": "https://x.com/HoldtheLineRTS/status/2127851124669514156",
+    "imageUrl": "/covers/x-2127851124669514156.jpg",
+    "source": "x",
+    "sourceId": "2127851124669514156",
+    "tags": [
+      "ww1",
+      "rts",
+      "wargame",
+      "godot",
+      "x",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2127603552537420196",
+    "type": "game",
+    "title": "Crumble Siege 崩城",
+    "summary": "投石车攻城物理小品：一颗巨石穿过 ×40 光环变成 40 颗，把城墙砸塌；三维低面城堡逐块崩落。Godot 独立作者，12 月上 iOS/安卓，免费无内购。",
+    "url": "https://x.com/byjm_labs/status/2127603552537420196",
+    "imageUrl": "/covers/x-2127603552537420196.jpg",
+    "source": "x",
+    "sourceId": "2127603552537420196",
+    "tags": [
+      "siege",
+      "physics",
+      "castle",
+      "godot",
+      "mobile",
+      "x",
+      "骑砍/战争",
+      "物理/沙盒"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "物理/沙盒"
+    ]
+  },
+  {
+    "id": "x-2127893989936492831",
+    "type": "game",
+    "title": "Resort Architect 度假村建筑师",
+    "summary": "第一人称度假村建造经营：设计客房、摆家具、前台接待、做甜点，把小旅馆发展成度假村。Steam，Windows。",
+    "url": "https://x.com/FablessBridge/status/2127893989936492831",
+    "imageUrl": "/covers/x-2127893989936492831.jpg",
+    "source": "x",
+    "sourceId": "2127893989936492831",
+    "tags": [
+      "management",
+      "building",
+      "hotel",
+      "steam",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127433966835703995",
+    "type": "shader",
+    "title": "Garry's Mod 新水面着色器",
+    "summary": "GMod 社区新出的水面 shader：浅滩透明、波纹反光和沙滩过渡都比原版好太多，老 Source 引擎也能这么清透。",
+    "url": "https://x.com/Designatedkitty/status/2127433966835703995",
+    "imageUrl": "/covers/x-2127433966835703995.jpg",
+    "source": "x",
+    "sourceId": "2127433966835703995",
+    "tags": [
+      "water",
+      "shader",
+      "source-engine",
+      "gmod"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127708923993931865",
+    "type": "shader",
+    "title": "UE4 火焰溶解效果",
+    "summary": "Gergő Juhász 把千葉章人的 Blender 溶解效果搬进 UE4：方块边缘一路烧穿，燃烧边缘带炽热余烬。",
+    "url": "https://x.com/unity3dvfx/status/2127708923993931865",
+    "imageUrl": "/covers/x-2127708923993931865.jpg",
+    "source": "x",
+    "sourceId": "2127708923993931865",
+    "tags": [
+      "ue4",
+      "dissolve",
+      "fire",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127803712802328588",
+    "type": "shader",
+    "title": "Unity URP 体积烟雾（CS2 式）",
+    "summary": "仿 CS2 的体积烟：烟会填满空间、绕过墙体、从台阶边缘倾泻下来，Unity URP 实现。",
+    "url": "https://x.com/TruestoryStd/status/2127803712802328588",
+    "imageUrl": "/covers/x-2127803712802328588.jpg",
+    "source": "x",
+    "sourceId": "2127803712802328588",
+    "tags": [
+      "unity",
+      "urp",
+      "volumetric",
+      "smoke"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127628765442265582",
+    "type": "shader",
+    "title": "Godot 可旋转焦散投影",
+    "summary": "转动光源，水下焦散跟着转：用四元数旋转投影方向，水块里的焦散光纹很漂亮。Jettelly / Godot Shaders Bible。",
+    "url": "https://x.com/jettelly/status/2127628765442265582",
+    "imageUrl": "/covers/x-2127628765442265582.jpg",
+    "source": "x",
+    "sourceId": "2127628765442265582",
+    "tags": [
+      "godot",
+      "caustics",
+      "water",
+      "shader"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127749566036615195",
+    "type": "shader",
+    "title": "玻璃星空手（VRChat shader）",
+    "summary": "Akitonko_Chu 的 Unity shader：手像装着星空的玻璃，内部星云随视角流动，边缘带菲涅尔光。",
+    "url": "https://x.com/jettelly/status/2127749566036615195",
+    "imageUrl": "/covers/x-2127749566036615195.jpg",
+    "source": "x",
+    "sourceId": "2127749566036615195",
+    "tags": [
+      "unity",
+      "vrchat",
+      "glass",
+      "stars",
+      "shader"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127522558899855780",
+    "type": "shader",
+    "title": "treelab 程序化树（three.js）",
+    "summary": "three.js 程序化树木工具：枝干生长 + 用卡片做树冠，开阔草地上的大树剪影很有体量。",
+    "url": "https://x.com/graylakestudios/status/2127522558899855780",
+    "imageUrl": "/covers/x-2127522558899855780.jpg",
+    "source": "x",
+    "sourceId": "2127522558899855780",
+    "tags": [
+      "threejs",
+      "procedural",
+      "trees"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127917715293950423",
+    "type": "shader",
+    "title": "体积闪电 Vol.96",
+    "summary": "keebar 的体积闪电新篇：不用吃带宽和 ALU 的 Bloom，也能让紫色闪电照亮方块和地面。",
+    "url": "https://x.com/keebar_techArt/status/2127917715293950423",
+    "imageUrl": "/covers/x-2127917715293950423.jpg",
+    "source": "x",
+    "sourceId": "2127917715293950423",
+    "tags": [
+      "volumetric",
+      "lightning",
+      "techart"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127853919493894349",
+    "type": "shader",
+    "title": "UE5 风格化海盗岛 Part 2",
+    "summary": "全手绘的风格化热带岛：棕榈、植被、岩石和可平铺材质，UE5 渲染，色彩饱和像卡通动画。",
+    "url": "https://x.com/NicolasBarges/status/2127853919493894349",
+    "imageUrl": "/covers/x-2127853919493894349.jpg",
+    "source": "x",
+    "sourceId": "2127853919493894349",
+    "tags": [
+      "ue5",
+      "stylized",
+      "hand-painted",
+      "environment"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127683045713203561",
+    "type": "shader",
+    "title": "Lithos Terrain（Blender 地形节点）",
+    "summary": "Blender 里 86 个节点 + 174 个预制地形，叠侵蚀、积雪、河流来堆山；高度图可导出到 Unity/Unreal，4096 地形侵蚀在 RTX 4060 上约 7 秒。",
+    "url": "https://x.com/VFXDESK/status/2127683045713203561",
+    "imageUrl": "/covers/x-2127683045713203561.jpg",
+    "source": "x",
+    "sourceId": "2127683045713203561",
+    "tags": [
+      "blender",
+      "terrain",
+      "erosion",
+      "procedural"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127859720262496739",
+    "type": "shader",
+    "title": "单 shader 星球",
+    "summary": "一个 HTML 文件 + 一个 shader 生成整颗星球：大陆、海洋、云层、夜面城市灯光和大气辉光，无模型无贴图。",
+    "url": "https://x.com/denygen9/status/2127859720262496739",
+    "imageUrl": "/covers/x-2127859720262496739.jpg",
+    "source": "x",
+    "sourceId": "2127859720262496739",
+    "tags": [
+      "shader",
+      "planet",
+      "procedural",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127711643513786486",
+    "type": "shader",
+    "title": "FluidFloor 等离子流体地面",
+    "summary": "VRChat 世界里的 FluidFloor shader：本想做水，结果做出了荧光绿等离子流动地面，涡旋中心很迷幻。",
+    "url": "https://x.com/NjnaGrimsdottir/status/2127711643513786486",
+    "imageUrl": "/covers/x-2127711643513786486.jpg",
+    "source": "x",
+    "sourceId": "2127711643513786486",
+    "tags": [
+      "fluid",
+      "shader",
+      "vrchat",
+      "plasma"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127909068476219543",
+    "type": "shader",
+    "title": "体积火 vs 精灵火：汽车燃烧",
+    "summary": "同一辆车两种火：左边体积火、右边平面序列帧。车移动时体积火焰会被拖拽、有厚度，对比非常直观。",
+    "url": "https://x.com/initcore/status/2127909068476219543",
+    "imageUrl": "/covers/x-2127909068476219543.jpg",
+    "source": "x",
+    "sourceId": "2127909068476219543",
+    "tags": [
+      "volumetric",
+      "fire",
+      "comparison",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127916164185489859",
+    "type": "shader",
+    "title": "Unity 全路径追踪 vs 光栅",
+    "summary": "同一房间同一机位：左边 Unity 常规光栅 + 阴影贴图 + 反射探针，右边每条光线都追踪，康奈尔盒的色溢一下子出来了。",
+    "url": "https://x.com/vidar_0208/status/2127916164185489859",
+    "imageUrl": "/covers/x-2127916164185489859.jpg",
+    "source": "x",
+    "sourceId": "2127916164185489859",
+    "tags": [
+      "unity",
+      "path-tracing",
+      "gi",
+      "comparison"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127863522239652331",
+    "type": "shader",
+    "title": "韩国山寺雨景（three.js）",
+    "summary": "浏览器里跑的韩国山寺雨天：雪山、松林、寺院屋檐和雨幕，安静氛围向，YouTube 有一小时完整版。",
+    "url": "https://x.com/bellripple/status/2127863522239652331",
+    "imageUrl": "/covers/x-2127863522239652331.jpg",
+    "source": "x",
+    "sourceId": "2127863522239652331",
+    "tags": [
+      "threejs",
+      "rain",
+      "atmosphere",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127799443537772965",
+    "type": "shader",
+    "title": "Uverse 浏览器引擎：草与体积云",
+    "summary": "作者自研的浏览器游戏引擎：程序化草地、花和树，体积云在天上飘、投下阴影，阳光透林很好看。",
+    "url": "https://x.com/uverse_dev/status/2127799443537772965",
+    "imageUrl": "/covers/x-2127799443537772965.jpg",
+    "source": "x",
+    "sourceId": "2127799443537772965",
+    "tags": [
+      "webgpu",
+      "grass",
+      "volumetric-clouds",
+      "engine"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127841254654243105",
+    "type": "shader",
+    "title": "Bent Normal 烘焙 vs AO",
+    "summary": "同一套铬和铜材质：左边 AO 从所有角度一样压暗反射，右边烘焙的 bent normal 决定哪些反射该被遮挡，金属质感更真。",
+    "url": "https://x.com/vidar_0208/status/2127841254654243105",
+    "imageUrl": "/covers/x-2127841254654243105.jpg",
+    "source": "x",
+    "sourceId": "2127841254654243105",
+    "tags": [
+      "bent-normal",
+      "ao",
+      "reflection",
+      "techart"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127877383088988401",
+    "type": "shader",
+    "title": "程序化壁炉火（技术美术降临历 Day 1）",
+    "summary": "技术美术降临历第一天：不用火焰贴图，只靠滚动噪声 + 网格做出壁炉火，配溶解 shader 烧掉“淘气名单”。Unity。",
+    "url": "https://x.com/badtechart/status/2127877383088988401",
+    "imageUrl": "/covers/x-2127877383088988401.jpg",
+    "source": "x",
+    "sourceId": "2127877383088988401",
+    "tags": [
+      "unity",
+      "fire",
+      "noise",
+      "dissolve",
+      "techart"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "x-2127457721175916734",
+    "type": "shader",
+    "title": "卡通着色器上的光反射",
+    "summary": "在 toon shader 上加光反射：头像一排对比不同光照下的高光形状，干净的 NPR 质感。",
+    "url": "https://x.com/AD_Tonnee/status/2127457721175916734",
+    "imageUrl": "/covers/x-2127457721175916734.jpg",
+    "source": "x",
+    "sourceId": "2127457721175916734",
+    "tags": [
+      "toon",
+      "npr",
+      "shader"
+    ],
+    "collectedAt": "2026-12-02"
+  },
+  {
+    "id": "steam-5001010",
+    "type": "game",
+    "title": "Visigothic Kingdom: Conquest of Hispania 西哥特王国",
+    "summary": "西哥特时代伊比利亚的即时战略：建城、征兵、攻城，三维战场上大军对阵，还有影响国运的抉择，三种模式。Steam 12-01 发售，$14.95。",
+    "url": "https://store.steampowered.com/app/5001010/",
+    "imageUrl": "/covers/steam-5001010.jpg",
+    "source": "steam",
+    "sourceId": "5001010",
+    "tags": [
+      "rts",
+      "medieval",
+      "siege",
+      "city-building",
+      "steam",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-5545260",
+    "type": "game",
+    "title": "Industry Keeper 工业守护者",
+    "summary": "塔防 + 工厂模拟：前线建塔挡裂隙怪潮，城墙后面搭传送带工厂、采矿运货供弹，还能盖宫殿、放法术。三维俯视，Steam 12-01 发售，$3.00。",
+    "url": "https://store.steampowered.com/app/5545260/",
+    "imageUrl": "/covers/steam-5545260.jpg",
+    "source": "steam",
+    "sourceId": "5545260",
+    "tags": [
+      "tower-defense",
+      "factory",
+      "automation",
+      "steam",
+      "自动化/工厂",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "自动化/工厂",
+      "塔防"
+    ]
+  },
+  {
+    "id": "steam-5438150",
+    "type": "game",
+    "title": "Impenetrable 固若金汤",
+    "summary": "体素村庄生存建造：白天在程序生成的地形上采集、种田、筑墙，晚上武装村民、升级箭塔抵御尸潮，看你的小镇能撑几夜。Steam 抢先体验 12-01，$7.99。",
+    "url": "https://store.steampowered.com/app/5438150/",
+    "imageUrl": "/covers/steam-5438150.jpg",
+    "source": "steam",
+    "sourceId": "5438150",
+    "tags": [
+      "voxel",
+      "village",
+      "survival",
+      "base-building",
+      "steam",
+      "城建/殖民/经营",
+      "体素/沙盒"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营",
+      "体素/沙盒"
+    ]
+  },
+  {
+    "id": "steam-5591660",
+    "type": "game",
+    "title": "Final Kastle 最终城堡",
+    "summary": "第三人称城堡防守：兽人一波波攻城，你上城墙操炮、召雷、冰冻战场，最多 16 人联机守一座可以探索的“活城堡”。Steam 12-01 发售，$9.99。",
+    "url": "https://store.steampowered.com/app/5591660/",
+    "imageUrl": "/covers/steam-5591660.jpg",
+    "source": "steam",
+    "sourceId": "5591660",
+    "tags": [
+      "castle-defense",
+      "medieval",
+      "co-op",
+      "siege",
+      "steam",
+      "骑砍/战争",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "骑砍/战争",
+      "塔防"
+    ]
+  },
+  {
+    "id": "itch-swifty686-am-mhlenbach-1m50-games",
+    "type": "game",
+    "title": "Am Mühlenbach 磨坊溪",
+    "summary": "等距视角中世纪城建 + 即时战略：程序生成的雪原地图上建城堡、风车磨坊、伐木场，管资源、扩村庄，复古德式城建味道（作者 1M50 Games）。itch，$7.99。",
+    "url": "https://swifty686.itch.io/am-mhlenbach-1m50-games",
+    "imageUrl": "/covers/itch-swifty686-am-mhlenbach-1m50-games.jpg",
+    "source": "itch",
+    "sourceId": "swifty686-am-mhlenbach-1m50-games",
+    "tags": [
+      "city-builder",
+      "medieval",
+      "isometric",
+      "procedural",
+      "rts",
+      "itch",
+      "城建/殖民/经营",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-polyteknic-settle-it-rts",
+    "type": "game",
+    "title": "Settle It: RTS 一决高下",
+    "summary": "三维低多边形网页 RTS：雪地松林里直升机、坦克、步兵混战，每日挑战 + 排行榜 + 在线对战。浏览器免费玩。",
+    "url": "https://polyteknic.itch.io/settle-it-rts",
+    "imageUrl": "/covers/itch-polyteknic-settle-it-rts.jpg",
+    "source": "itch",
+    "sourceId": "polyteknic-settle-it-rts",
+    "tags": [
+      "rts",
+      "low-poly",
+      "3d",
+      "browser",
+      "multiplayer",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-dbagproductions-bolter",
+    "type": "game",
+    "title": "Bolter 航母指挥（Pre-Alpha）",
+    "summary": "Godot 做的航母后勤管理 + RTS：指挥一艘十万吨浮动机场，调度舰载机起降、加油、挂弹，甲板夜景很有氛围。Windows 免费，Pre-Alpha v0.6.2。",
+    "url": "https://dbagproductions.itch.io/bolter",
+    "imageUrl": "/covers/itch-dbagproductions-bolter.jpg",
+    "source": "itch",
+    "sourceId": "dbagproductions-bolter",
+    "tags": [
+      "management",
+      "naval",
+      "logistics",
+      "godot",
+      "rts",
+      "itch",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-castlebreach-castlebreach-tower-defense",
+    "type": "game",
+    "title": "Castlebreach 城堡突破塔防",
+    "summary": "三维中世纪迷宫塔防：自己摆塔排出蜿蜒路线，指挥英雄，挡住冲向城堡的怪物潮，无尽模式。浏览器免费。",
+    "url": "https://castlebreach.itch.io/castlebreach-tower-defense",
+    "imageUrl": "/covers/itch-castlebreach-castlebreach-tower-defense.jpg",
+    "source": "itch",
+    "sourceId": "castlebreach-castlebreach-tower-defense",
+    "tags": [
+      "tower-defense",
+      "medieval",
+      "3d",
+      "maze",
+      "browser",
+      "itch",
+      "塔防",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "塔防",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-chilllands-age-of-balls",
+    "type": "game",
+    "title": "Age of Balls 国家球时代（Demo）",
+    "summary": "六边形地图上的中世纪即时战略：带着自己的“国家球”和军队扩张、外交、打仗，卡通三维城堡和部队。Windows/Linux 免费 Demo。",
+    "url": "https://chilllands.itch.io/age-of-balls",
+    "imageUrl": "/covers/itch-chilllands-age-of-balls.jpg",
+    "source": "itch",
+    "sourceId": "chilllands-age-of-balls",
+    "tags": [
+      "rts",
+      "hex",
+      "medieval",
+      "countryballs",
+      "demo",
+      "itch",
+      "策略/4X/RTS",
+      "hex/六边形"
+    ],
+    "collectedAt": "2026-12-02",
+    "genres": [
+      "策略/4X/RTS",
+      "hex/六边形"
+    ]
+  },
+  {
     "id": "itch-spookiaistudio-forest-swamp-tileset-pack",
     "type": "inspiration",
     "title": "森林沼泽图块",
