@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-tinytileset-village-forest-tileset",
+    "type": "inspiration",
+    "title": "村庄与森林三季图块",
+    "summary": "32 像素顶视角大地图：142 张地块、129 个物件、18 栋建筑（含领主宅邸和城门），三种季节可切换，做中世纪经营的城镇地图很合适。",
+    "url": "https://tinytileset.itch.io/village-forest-tileset",
+    "imageUrl": "/covers/itch-tinytileset-village-forest-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinytileset-village-forest-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127763152339390752",
+    "type": "inspiration",
+    "title": "失落王国的遗迹",
+    "summary": "MMORPG《Euphorya》的手绘像素场景：倒塌的石墙、红叶树和杂草围着古城遗址，废墟和植被的层次很适合策略地图上的遗迹点。",
+    "url": "https://x.com/Euphoryagame/status/2127763152339390752",
+    "imageUrl": "/covers/x-2127763152339390752.jpg",
+    "source": "x",
+    "sourceId": "x-2127763152339390752",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127786013342957817",
+    "type": "inspiration",
+    "title": "草原图块·木屋版",
+    "summary": "Booooooomstick 给草原图块加了木屋版本：瀑布、岩岸、木屋和石桥连成一片，水面和岩石的像素配色清爽明快。",
+    "url": "https://x.com/Booooooomstick/status/2127786013342957817",
+    "imageUrl": "/covers/x-2127786013342957817.jpg",
+    "source": "x",
+    "sourceId": "x-2127786013342957817",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-jelyqs-pixel-dungeon-tileset-60-tiles-16x16-32x32",
+    "type": "inspiration",
+    "title": "像素地牢图块 60 张",
+    "summary": "16 和 32 像素两套尺寸的石地板、墙、楼梯和陷阱，配色压得很暗，作者说明是用代码绘制，适合做地牢原型。",
+    "url": "https://jelyqs.itch.io/pixel-dungeon-tileset-60-tiles-16x16-32x32",
+    "imageUrl": "/covers/itch-jelyqs-pixel-dungeon-tileset-60-tiles-16x16-32x32.jpg",
+    "source": "itch",
+    "sourceId": "itch-jelyqs-pixel-dungeon-tileset-60-tiles-16x16-32x32",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127735256694366361",
+    "type": "inspiration",
+    "title": "SunnyLand 高树森林",
+    "summary": "ansimuz 的 SunnyLand 新扩展：可循环视差背景、地面图块和可拼接的大树，扩展包还有小屋和木桥，竖向森林的纵深感做得好。",
+    "url": "https://x.com/ansimuz/status/2127735256694366361",
+    "imageUrl": "/covers/x-2127735256694366361.jpg",
+    "source": "x",
+    "sourceId": "x-2127735256694366361",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-highlands-pack",
+    "type": "inspiration",
+    "title": "PSX 暗黑高地 125 件",
+    "summary": "PS1 风低模高地：嶙峋悬崖、崖顶王冠城堡、废墟、金色树林、道路与营地，还带天空盒，做中世纪战役地图的远景很有气势。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-highlands-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-highlands-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-highlands-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-mithilagames-modular-voxel-biomes-3d-island-kit",
+    "type": "inspiration",
+    "title": "模块化体素浮岛 5 种生态",
+    "summary": "对齐网格的体素地块，5 种生态可以堆叠、拼接和破坏，像沙盒和上帝视角游戏的地表样板。",
+    "url": "https://mithilagames.itch.io/modular-voxel-biomes-3d-island-kit",
+    "imageUrl": "/covers/itch-mithilagames-modular-voxel-biomes-3d-island-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-mithilagames-modular-voxel-biomes-3d-island-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-lesuf-gridlock-hollowdeep-crypt-lite",
+    "type": "inspiration",
+    "title": "空洞墓穴体素地牢（免费版）",
+    "summary": "30 个免费体素地牢模型，带史莱姆和可操作的战士，支持 Unity 6 和 Godot 4，书架、火把、石砖的体素块面很干净。",
+    "url": "https://lesuf.itch.io/gridlock-hollowdeep-crypt-lite",
+    "imageUrl": "/covers/itch-lesuf-gridlock-hollowdeep-crypt-lite.jpg",
+    "source": "itch",
+    "sourceId": "itch-lesuf-gridlock-hollowdeep-crypt-lite",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-emaceart-ps1-psx-dark-americana-bushes",
+    "type": "inspiration",
+    "title": "PS1 灌木 50 种",
+    "summary": "PS1 时代的低分辨率灌木、蕨类和地被植物，材质自带风动，给 PSX 风地形补植被很方便。",
+    "url": "https://emaceart.itch.io/ps1-psx-dark-americana-bushes",
+    "imageUrl": "/covers/itch-emaceart-ps1-psx-dark-americana-bushes.jpg",
+    "source": "itch",
+    "sourceId": "itch-emaceart-ps1-psx-dark-americana-bushes",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-kwGzmK",
+    "type": "inspiration",
+    "title": "体素山湖（12 月 1 日每日作）",
+    "summary": "Guillaume Boizante 的 MagicaVoxel 每日练习：层叠山脊倒映在湖面，蓝橙冷暖对比强烈，体素地形的配色和光照参考。",
+    "url": "https://www.artstation.com/artwork/kwGzmK",
+    "imageUrl": "/covers/artstation-kwGzmK.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-kwGzmK",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-dead-pixelsz-elf-rogue",
+    "type": "inspiration",
+    "title": "精灵盗贼",
+    "summary": "护目镜红发的精灵盗贼行动图，动作姿态利落，和昨天的精灵枪兵是同一作者系列，可组成一支精灵小队。",
+    "url": "https://dead-pixelsz.itch.io/elf-rogue",
+    "imageUrl": "/covers/itch-dead-pixelsz-elf-rogue.jpg",
+    "source": "itch",
+    "sourceId": "itch-dead-pixelsz-elf-rogue",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-fatduck-pixelart-undead-pack",
+    "type": "inspiration",
+    "title": "亡灵生物包 22 种",
+    "summary": "手绘的 22 种亡灵，4 方向待机和行走动画，还有 3 个腐烂阶段的尸体和掉落物，做亡灵阵营兵种很省事。",
+    "url": "https://fatduck-pixelart.itch.io/undead-pack",
+    "imageUrl": "/covers/itch-fatduck-pixelart-undead-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-fatduck-pixelart-undead-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127372088776245273",
+    "type": "inspiration",
+    "title": "幻想生成器 2·骑士盔甲集",
+    "summary": "RPG Maker MZ 的骑士生成器 DLC：骑士、重骑士、圣骑士、暗黑骑士、龙骑兵、魔法骑士，还有 8 套骑马角色行走图，适合骑砍题材的兵种设计。",
+    "url": "https://x.com/DOTseisaku/status/2127372088776245273",
+    "imageUrl": "/covers/x-2127372088776245273.jpg",
+    "source": "x",
+    "sourceId": "x-2127372088776245273",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-31bPaD",
+    "type": "inspiration",
+    "title": "沉睡沙海角色精灵",
+    "summary": "红披风、金盔骑士的多帧动作：举盾、挥砍、旋身，披风飘动和金属高光的处理值得借鉴。",
+    "url": "https://www.artstation.com/artwork/31bPaD",
+    "imageUrl": "/covers/artstation-31bPaD.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-31bPaD",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-xdBZkX",
+    "type": "inspiration",
+    "title": "跳鼠法师 Jerbo",
+    "summary": "RPG 角色委托作品：戴帽子的跳鼠法师手持发光法球，紫色背景衬托下轮廓和配色都很醒目。",
+    "url": "https://www.artstation.com/artwork/xdBZkX",
+    "imageUrl": "/covers/artstation-xdBZkX.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-xdBZkX",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-yoko-haren-tideglass-riverside-town-pixel-art-pack",
+    "type": "inspiration",
+    "title": "潮镜河畔小镇",
+    "summary": "64 像素顶视角河畔小镇：10 栋建筑加地形、道具和法术特效，木筋墙与石砌房配色温暖，作者声明未用生成式 AI。",
+    "url": "https://yoko-haren.itch.io/tideglass-riverside-town-pixel-art-pack",
+    "imageUrl": "/covers/itch-yoko-haren-tideglass-riverside-town-pixel-art-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-yoko-haren-tideglass-riverside-town-pixel-art-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-nogitsunegurl-wandwood-wizarding-school-decor",
+    "type": "inspiration",
+    "title": "魔法学院城堡装饰",
+    "summary": "35 件烛光城堡室内道具：常春藤书柜、城堡壁炉、猫头鹰讲台、药水和漂浮蜡烛，分 5 个主题，做城堡内景很合用。",
+    "url": "https://nogitsunegurl.itch.io/wandwood-wizarding-school-decor",
+    "imageUrl": "/covers/itch-nogitsunegurl-wandwood-wizarding-school-decor.jpg",
+    "source": "itch",
+    "sourceId": "itch-nogitsunegurl-wandwood-wizarding-school-decor",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127826796028584270",
+    "type": "inspiration",
+    "title": "Graves Manor 经营界面改版",
+    "summary": "《Fright & Fortune》的鬼宅前后对比：哥特风像素宅邸加上扩展后的经营管理界面，建筑和 UI 摆在一起看很有参考价值。",
+    "url": "https://x.com/ROJAS_DESIGN44/status/2127826796028584270",
+    "imageUrl": "/covers/x-2127826796028584270.jpg",
+    "source": "x",
+    "sourceId": "x-2127826796028584270",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-xdO8rR",
+    "type": "inspiration",
+    "title": "奶奶的木屋",
+    "summary": "石墙茅顶的童话小屋：圆窗、藤蔓、长椅和烟囱，屋顶的层叠瓦片和石墙质感画得很细。",
+    "url": "https://www.artstation.com/artwork/xdO8rR",
+    "imageUrl": "/covers/artstation-xdO8rR.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-xdO8rR",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-xdOzZO",
+    "type": "inspiration",
+    "title": "教堂建筑像素集",
+    "summary": "一整张小教堂与礼拜堂的建筑表，多种钟楼与尖顶造型，夜色配色，适合中世纪城镇的宗教建筑。",
+    "url": "https://www.artstation.com/artwork/xdOzZO",
+    "imageUrl": "/covers/artstation-xdOzZO.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-xdOzZO",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-zirconiumapps-voxel-medieval-castle-gatehouse-3d-model",
+    "type": "inspiration",
+    "title": "体素中世纪城门楼",
+    "summary": "带两座圆塔和雉堞的城门楼体素模型，石块质感用体素颗粒表现，作者声明未用生成式 AI，可直接放进攻城场景。",
+    "url": "https://zirconiumapps.itch.io/voxel-medieval-castle-gatehouse-3d-model",
+    "imageUrl": "/covers/itch-zirconiumapps-voxel-medieval-castle-gatehouse-3d-model.jpg",
+    "source": "itch",
+    "sourceId": "itch-zirconiumapps-voxel-medieval-castle-gatehouse-3d-model",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-maxparata-voxelinterior",
+    "type": "inspiration",
+    "title": "体素房屋室内",
+    "summary": "monogon 的体素室内家具：卧室、厨房、客厅等多个剖面房间，体素家具比例统一、颜色明亮，作者声明未用生成式 AI。",
+    "url": "https://maxparata.itch.io/voxelinterior",
+    "imageUrl": "/covers/itch-maxparata-voxelinterior.jpg",
+    "source": "itch",
+    "sourceId": "itch-maxparata-voxelinterior",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-Lak8rl",
+    "type": "inspiration",
+    "title": "体素沙盒建造（Steam）",
+    "summary": "体素沙盒建造游戏截图：夕阳下的方块哥特塔楼，窗户透出暖光，展示了体素建筑的造型和打光。",
+    "url": "https://www.artstation.com/artwork/Lak8rl",
+    "imageUrl": "/covers/artstation-Lak8rl.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-Lak8rl",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-vadried-888-psx-interior-props",
+    "type": "inspiration",
+    "title": "PSX 室内道具 70+",
+    "summary": "PS1 风低分辨率室内道具：桌布、酒瓶、餐具等居家摆设，用来布置 PSX 风房屋和酒馆内景。",
+    "url": "https://vadried-888.itch.io/psx-interior-props",
+    "imageUrl": "/covers/itch-vadried-888-psx-interior-props.jpg",
+    "source": "itch",
+    "sourceId": "itch-vadried-888-psx-interior-props",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-maxparata-voxelpirates-monogon",
+    "type": "inspiration",
+    "title": "体素海盗与船只",
+    "summary": "monogon 的体素海盗包：数百件道具加模块化船只和码头建筑，适合做港口和海盗据点。",
+    "url": "https://maxparata.itch.io/voxelpirates-monogon",
+    "imageUrl": "/covers/itch-maxparata-voxelpirates-monogon.jpg",
+    "source": "itch",
+    "sourceId": "itch-maxparata-voxelpirates-monogon",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-tiopalada-tiny-rpg-frozen-fort-gui",
+    "type": "inspiration",
+    "title": "Tiny RPG 冰封要塞 GUI",
+    "summary": "免费的冰雪主题像素 GUI：边框、光标、按钮和水晶装饰，青蓝配色统一，做冬季要塞关卡的界面正好。",
+    "url": "https://tiopalada.itch.io/tiny-rpg-frozen-fort-gui",
+    "imageUrl": "/covers/itch-tiopalada-tiny-rpg-frozen-fort-gui.jpg",
+    "source": "itch",
+    "sourceId": "itch-tiopalada-tiny-rpg-frozen-fort-gui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-kibbitz-health-bars-pack",
+    "type": "inspiration",
+    "title": "血条 HUD 包",
+    "summary": "8 种主题血条：边框、填充、残影条、分段条、Boss 条和球形血槽，奇幻、科幻、像素风都有，带 PNG、SVG 和图集。",
+    "url": "https://kibbitz.itch.io/health-bars-pack",
+    "imageUrl": "/covers/itch-kibbitz-health-bars-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-kibbitz-health-bars-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-escanor11x-16x16-weapon-rpg-icons",
+    "type": "inspiration",
+    "title": "16×16 武器图标 132 个",
+    "summary": "手绘 16 像素武器：60 个普通款加 72 个元素款（冰、皇家、毒、虚空、雷电、熔岩），同一武器不同元素的配色变化可以直接学。",
+    "url": "https://escanor11x.itch.io/16x16-weapon-rpg-icons",
+    "imageUrl": "/covers/itch-escanor11x-16x16-weapon-rpg-icons.jpg",
+    "source": "itch",
+    "sourceId": "itch-escanor11x-16x16-weapon-rpg-icons",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-L4qRa0",
+    "type": "inspiration",
+    "title": "RPG 角色菜单概念",
+    "summary": "像素风角色属性菜单：等级、经验、属性数值和装备格，深色木石边框，适合做兵种或领主的属性面板。",
+    "url": "https://www.artstation.com/artwork/L4qRa0",
+    "imageUrl": "/covers/artstation-L4qRa0.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-L4qRa0",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-P44Dw1",
+    "type": "inspiration",
+    "title": "Legends Reloaded 技能卡界面",
+    "summary": "三张华丽边框的技能卡：图标、说明文字和选择按钮，粉金描边的装饰框很有辨识度。",
+    "url": "https://www.artstation.com/artwork/P44Dw1",
+    "imageUrl": "/covers/artstation-P44Dw1.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-P44Dw1",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-dLamoJ",
+    "type": "inspiration",
+    "title": "方块风箱子 GUI",
+    "summary": "Minecraft 式的储物箱界面：灰色格子背包、顶部工作台和方块图标，块面立体感做得好。",
+    "url": "https://www.artstation.com/artwork/dLamoJ",
+    "imageUrl": "/covers/artstation-dLamoJ.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-dLamoJ",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-zz5m6w",
+    "type": "inspiration",
+    "title": "奇幻 RPG 像素 UI 组件",
+    "summary": "石框对话面板、角色头像框、红心与蓝钻血条，深蓝灰配色，一套组件就能拼出 RPG 主界面。",
+    "url": "https://www.artstation.com/artwork/zz5m6w",
+    "imageUrl": "/covers/artstation-zz5m6w.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-zz5m6w",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127540746131750983",
+    "type": "inspiration",
+    "title": "16×16 食物图标拼图",
+    "summary": "RunninBlood 的 16 像素食物图标合集：肉、面包、寿司、蛋糕等，小尺寸下的形状辨识度很高，经营游戏的物资图标可参考。",
+    "url": "https://x.com/RunninBlood/status/2127540746131750983",
+    "imageUrl": "/covers/x-2127540746131750983.jpg",
+    "source": "x",
+    "sourceId": "x-2127540746131750983",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127604785557958986",
+    "type": "inspiration",
+    "title": "状态效果图标",
+    "summary": "MythicalVoids 的一组状态效果图标：火、冰、雷、毒等元素光效装在方框里，发光感和配色对比很强。",
+    "url": "https://x.com/MythicalVoids/status/2127604785557958986",
+    "imageUrl": "/covers/x-2127604785557958986.jpg",
+    "source": "x",
+    "sourceId": "x-2127604785557958986",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127877286624215080",
+    "type": "inspiration",
+    "title": "钓鱼生活技能图标 1–4 级",
+    "summary": "J4VART 的 16 像素钓鱼技能图标：帽子、鱼竿、鱼篓按 1 到 4 级逐步升级，适合做技能或建筑升级的图标梯度。",
+    "url": "https://x.com/J4VART/status/2127877286624215080",
+    "imageUrl": "/covers/x-2127877286624215080.jpg",
+    "source": "x",
+    "sourceId": "x-2127877286624215080",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2127789008277148081",
     "type": "game",
     "title": "一兵之战（OpenGame Jam 中世纪回合制）",
