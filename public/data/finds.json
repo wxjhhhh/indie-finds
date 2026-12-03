@@ -1,5 +1,757 @@
 [
   {
+    "id": "x-2127947855524753714",
+    "type": "game",
+    "title": "未命名 4X（行星六边形）",
+    "summary": "行星尺度的 4X：每格一公里的六边形铺满整颗星球，定居点会从篝火时代一路演变到后世，全程在引擎里跑。作者还在打磨玩法循环。X 收藏。",
+    "url": "https://x.com/adocomplete/status/2127947855524753714",
+    "imageUrl": "/covers/x-2127947855524753714.jpg",
+    "source": "x",
+    "sourceId": "2127947855524753714",
+    "tags": [
+      "4x",
+      "hex",
+      "planet",
+      "city-builder",
+      "x-bookmark",
+      "策略/4X/RTS",
+      "hex/六边形",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "策略/4X/RTS",
+      "hex/六边形",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127957404629573744",
+    "type": "game",
+    "title": "Godot 像素无限世界",
+    "summary": "Godot 里的像素风无限世界：俯视河谷、农田、村庄和密林，像一张会呼吸的大地图。作者说“看起来活着、很舒服”。X 收藏。",
+    "url": "https://x.com/BartekK349090/status/2127957404629573744",
+    "imageUrl": "/covers/x-2127957404629573744.jpg",
+    "source": "x",
+    "sourceId": "2127957404629573744",
+    "tags": [
+      "godot",
+      "pixel",
+      "world",
+      "sandbox",
+      "x-bookmark",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2127947968657739926",
+    "type": "game",
+    "title": "Zweihander 风帆船",
+    "summary": "两艘手绘风格的三维风帆船：暗帆商船和红斜帆小船，船身、绳索和人物都细细雕过。作者说“花了好多功夫”。X 收藏。",
+    "url": "https://x.com/ZweihanderGames/status/2127947968657739926",
+    "imageUrl": "/covers/x-2127947968657739926.jpg",
+    "source": "x",
+    "sourceId": "2127947968657739926",
+    "tags": [
+      "naval",
+      "sailing",
+      "stylized",
+      "3d",
+      "x-bookmark",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2127830549683155032",
+    "type": "shader",
+    "title": "彩色阴影对比（wherewatergoes）",
+    "summary": "同一座红顶村庄、同一束光：左边灰色阴影，右边地面偏青绿、树荫带一点淡紫。作者在自己的游戏里把阴影做成了有颜色的空气。X 收藏。",
+    "url": "https://x.com/wherewatergoes/status/2127830549683155032",
+    "imageUrl": "/covers/x-2127830549683155032.jpg",
+    "source": "x",
+    "sourceId": "2127830549683155032",
+    "tags": [
+      "shadows",
+      "stylized",
+      "lighting",
+      "techart",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2127879284157231558",
+    "type": "game",
+    "title": "The Vale 谷地",
+    "summary": "Godot 做的三维村庄：小路换成了磨旧的金色土路，松树也重新种过一遍。可玩 Demo 已放出，周五还有更新。",
+    "url": "https://x.com/LongDrawStudios/status/2127879284157231558",
+    "imageUrl": "/covers/x-2127879284157231558.jpg",
+    "source": "x",
+    "sourceId": "2127879284157231558",
+    "tags": [
+      "village",
+      "godot",
+      "cozy",
+      "demo",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128036606439530900",
+    "type": "game",
+    "title": "TideTable 潮汐桌",
+    "summary": "写实感的海岸沙盒：河谷、木屋、沙滩和林带都在三维里铺开，可建造、可改地形。独立作者开发中。",
+    "url": "https://x.com/alongtrack/status/2128036606439530900",
+    "imageUrl": "/covers/x-2128036606439530900.jpg",
+    "source": "x",
+    "sourceId": "2128036606439530900",
+    "tags": [
+      "sandbox",
+      "coastal",
+      "building",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128166372345888911",
+    "type": "game",
+    "title": "RoboFarm 机器农场",
+    "summary": "等距三维农场经营：机器人负责播种收割，你负责规划自动化产线。两名独立作者，计划 2027 年 7 月发售。",
+    "url": "https://x.com/RoboFarmGame/status/2128166372345888911",
+    "imageUrl": "/covers/x-2128166372345888911.jpg",
+    "source": "x",
+    "sourceId": "2128166372345888911",
+    "tags": [
+      "farm",
+      "automation",
+      "robots",
+      "management",
+      "x",
+      "自动化/工厂",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "自动化/工厂",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128179906265731204",
+    "type": "game",
+    "title": "Fuzion Foundry 木石塔防",
+    "summary": "黏土感低面三维塔防：木头塔会被烧掉，要趁敌人赶来前升级成石塔。俯视战场上塔楼、单位和草地都很有玩具感。",
+    "url": "https://x.com/fuzionfoundry/status/2128179906265731204",
+    "imageUrl": "/covers/x-2128179906265731204.jpg",
+    "source": "x",
+    "sourceId": "2128179906265731204",
+    "tags": [
+      "tower-defense",
+      "rts",
+      "low-poly",
+      "x",
+      "塔防",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "塔防",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2127944635058368988",
+    "type": "game",
+    "title": "MoonBase 月球殖民地",
+    "summary": "用 NASA 扫描的 1:1 月面做战场的殖民即时战略：载具在灰色月尘上交火，还要管传感器和单位战术。开发中。",
+    "url": "https://x.com/MoonBaseGame/status/2127944635058368988",
+    "imageUrl": "/covers/x-2127944635058368988.jpg",
+    "source": "x",
+    "sourceId": "2127944635058368988",
+    "tags": [
+      "colony",
+      "rts",
+      "moon",
+      "nasa",
+      "x",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2128102284345434143",
+    "type": "game",
+    "title": "Sea Stirs 海闹了",
+    "summary": "上帝视角的海洋神祇小游戏：你是海本身，要救落水的人、看村庄的鱼和水、也能掀浪掀船。风格化三维海滩，安卓免费。",
+    "url": "https://x.com/mpkbproduction/status/2128102284345434143",
+    "imageUrl": "/covers/x-2128102284345434143.jpg",
+    "source": "x",
+    "sourceId": "2128102284345434143",
+    "tags": [
+      "god-game",
+      "ocean",
+      "village",
+      "mobile",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128143752997032420",
+    "type": "game",
+    "title": "Snowpark Simulator 雪场模拟器",
+    "summary": "三维冬季游乐园经营：自己建雪场、排过山车和滑道，还能走进雪地里看设施运转。Steam 已开愿望单。",
+    "url": "https://x.com/BreakneckPaceSW/status/2128143752997032420",
+    "imageUrl": "/covers/x-2128143752997032420.jpg",
+    "source": "x",
+    "sourceId": "2128143752997032420",
+    "tags": [
+      "tycoon",
+      "winter",
+      "theme-park",
+      "steam",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128261487093535040",
+    "type": "game",
+    "title": "FristerHer 城建",
+    "summary": "色彩饱和的三维城建：海边街区、彩色楼块和道路都在俯视里铺开，还带经营界面。独立作者新作（不是他之前的科幻 RTS）。",
+    "url": "https://x.com/FristerHer/status/2128261487093535040",
+    "imageUrl": "/covers/x-2128261487093535040.jpg",
+    "source": "x",
+    "sourceId": "2128261487093535040",
+    "tags": [
+      "city-builder",
+      "3d",
+      "x",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128021347326742867",
+    "type": "shader",
+    "title": "Godot 传送门铺满画面",
+    "summary": "走进传送门，另一边的房间直接铺满整个屏幕。BluePhoenix 用 Godot 做的空间过渡，Jettelly 转发了教程。",
+    "url": "https://x.com/jettelly/status/2128021347326742867",
+    "imageUrl": "/covers/x-2128021347326742867.jpg",
+    "source": "x",
+    "sourceId": "2128021347326742867",
+    "tags": [
+      "godot",
+      "portal",
+      "techart",
+      "shader"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2127992784502333734",
+    "type": "shader",
+    "title": "CloudPro：Godot 体积积云",
+    "summary": "Godot 体积云插件 CloudPro：整朵积云被阳光和天空照亮，会随风倾斜、生长消散，雪山之上的云海很有体积。正在打折。",
+    "url": "https://x.com/Stankuslee/status/2127992784502333734",
+    "imageUrl": "/covers/x-2127992784502333734.jpg",
+    "source": "x",
+    "sourceId": "2127992784502333734",
+    "tags": [
+      "godot",
+      "volumetric",
+      "clouds",
+      "plugin"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128278792552567099",
+    "type": "shader",
+    "title": "扭曲时钟（three.js）",
+    "summary": "会扭动、加速、上色的视觉时钟：滚动让运动加快，点击后字母旋转变色。three.js 创意编程，作者自己也说当钟并不好用。",
+    "url": "https://x.com/_unshift/status/2128278792552567099",
+    "imageUrl": "/covers/x-2128278792552567099.jpg",
+    "source": "x",
+    "sourceId": "2128278792552567099",
+    "tags": [
+      "threejs",
+      "creative-coding",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128175473695842696",
+    "type": "shader",
+    "title": "Kvyverse 浏览器物理场",
+    "summary": "vladkrutenyuk 重做了 Kvyverse（three.js WebGPU 浏览器三维世界）的内置物理，还搭了一个灰色平台测试场，球和杆都在实时碰撞。",
+    "url": "https://x.com/vladkrutenyuk/status/2128175473695842696",
+    "imageUrl": "/covers/x-2128175473695842696.jpg",
+    "source": "x",
+    "sourceId": "2128175473695842696",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "physics"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128172341880672477",
+    "type": "shader",
+    "title": "Unity 水在半空里塑形",
+    "summary": "Alice Duarte 的 Unity 水系攻击：水在半空中保持形体再砸下去，棋盘格地面上的水团很清楚。Jettelly 转发。",
+    "url": "https://x.com/jettelly/status/2128172341880672477",
+    "imageUrl": "/covers/x-2128172341880672477.jpg",
+    "source": "x",
+    "sourceId": "2128172341880672477",
+    "tags": [
+      "unity",
+      "water",
+      "vfx",
+      "shader"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2127885454334996529",
+    "type": "shader",
+    "title": "Unity URP 全息塔",
+    "summary": "Kaz Chang 用 Unity URP Shader Graph 做的两套程序化全息效果：青蓝柱体和平台在暗室里发光，可调参数的实时 VFX。",
+    "url": "https://x.com/80Level/status/2127885454334996529",
+    "imageUrl": "/covers/x-2127885454334996529.jpg",
+    "source": "x",
+    "sourceId": "2127885454334996529",
+    "tags": [
+      "unity",
+      "urp",
+      "hologram",
+      "shadergraph"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128068775820054758",
+    "type": "shader",
+    "title": "Unity 屏幕空间溶解与再集合",
+    "summary": "把拍到的角色拆成粒子再拼回去，溶解和重组时外形还连着。Rom 写了 Unity 技术文章，对比图是同一套角色的两种状态。",
+    "url": "https://x.com/RomGameclient/status/2128068775820054758",
+    "imageUrl": "/covers/x-2128068775820054758.jpg",
+    "source": "x",
+    "sourceId": "2128068775820054758",
+    "tags": [
+      "unity",
+      "dissolve",
+      "particles",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128081717865193734",
+    "type": "shader",
+    "title": "廉价流动水面（Bk23544）",
+    "summary": "本来只是一块反光平面，后来加了一个很便宜的流动水面 shader：黄金时刻的山谷里，溪水真的在动，还不太吃性能。",
+    "url": "https://x.com/Bk23544/status/2128081717865193734",
+    "imageUrl": "/covers/x-2128081717865193734.jpg",
+    "source": "x",
+    "sourceId": "2128081717865193734",
+    "tags": [
+      "water",
+      "shader",
+      "landscape",
+      "techart"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128249641871303138",
+    "type": "shader",
+    "title": "UE5.9 自写海洋风暴",
+    "summary": "不用水插件，纯 C++ 在 UE5.9 里写的海洋：拖网船尾的尾迹泡沫会拉成条并逐渐变薄，风暴测试第二弹。",
+    "url": "https://x.com/Danat_Sh/status/2128249641871303138",
+    "imageUrl": "/covers/x-2128249641871303138.jpg",
+    "source": "x",
+    "sourceId": "2128249641871303138",
+    "tags": [
+      "unreal",
+      "ue5",
+      "ocean",
+      "water",
+      "cpp"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128096323660329006",
+    "type": "shader",
+    "title": "村庄光照与雾（前后对比）",
+    "summary": "同一座雪村，加上光照、体积雾和后期之后，房子、树和天空一下子有了空气感。Godot 开发日志里的前后对比。",
+    "url": "https://x.com/horityfox/status/2128096323660329006",
+    "imageUrl": "/covers/x-2128096323660329006.jpg",
+    "source": "x",
+    "sourceId": "2128096323660329006",
+    "tags": [
+      "godot",
+      "lighting",
+      "fog",
+      "atmosphere"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128172453654675837",
+    "type": "shader",
+    "title": "Glacier Hex Barrier（Godot）",
+    "summary": "六边形力场晶格长成一座冰晶堡垒：在 Shader Studio 里用 Godot 4 实时调，移动端也能转。",
+    "url": "https://x.com/mikhaz_/status/2128172453654675837",
+    "imageUrl": "/covers/x-2128172453654675837.jpg",
+    "source": "x",
+    "sourceId": "2128172453654675837",
+    "tags": [
+      "godot",
+      "hex",
+      "ice",
+      "shader"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128280114186039561",
+    "type": "shader",
+    "title": "Pendulum 钟摆（three.js）",
+    "summary": "Codevember 第 18 天：一只玻璃质感的钟摆，带物理，甩起来能看见折射和摆动。three.js / WebGL。",
+    "url": "https://x.com/aqua_ne0n/status/2128280114186039561",
+    "imageUrl": "/covers/x-2128280114186039561.jpg",
+    "source": "x",
+    "sourceId": "2128280114186039561",
+    "tags": [
+      "threejs",
+      "physics",
+      "codevember",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2127917518878880161",
+    "type": "shader",
+    "title": "UE 手绘生物着色",
+    "summary": "Andres Cgart 把一张速写做成带手绘贴图的三维生物，用自己写的 Unreal shader 渲染，还加了一点动画。",
+    "url": "https://x.com/AndresCgart/status/2127917518878880161",
+    "imageUrl": "/covers/x-2127917518878880161.jpg",
+    "source": "x",
+    "sourceId": "2127917518878880161",
+    "tags": [
+      "unreal",
+      "hand-painted",
+      "character",
+      "shader"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "x-2128175259274907671",
+    "type": "shader",
+    "title": "手绘浮空大陆（UE5）",
+    "summary": "Elaborate Ruse 新作的第一眼：手绘风格的浮空大陆、树林和水面，UE5 渲染，色彩和形体都很清楚。",
+    "url": "https://x.com/ElaborateRuseGG/status/2128175259274907671",
+    "imageUrl": "/covers/x-2128175259274907671.jpg",
+    "source": "x",
+    "sourceId": "2128175259274907671",
+    "tags": [
+      "ue5",
+      "hand-painted",
+      "environment",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-03"
+  },
+  {
+    "id": "steam-5449540",
+    "type": "game",
+    "title": "The Veil Express 面纱号",
+    "summary": "隐藏的魔法列车上的温馨经营：为精灵、女巫、仙女和幽灵建车厢工坊，把一列火车养成会跑的小城。风格化三维黄昏车身很好看。Steam，$4.54。",
+    "url": "https://store.steampowered.com/app/5449540/",
+    "imageUrl": "/covers/steam-5449540.jpg",
+    "source": "steam",
+    "sourceId": "5449540",
+    "tags": [
+      "management",
+      "train",
+      "cozy",
+      "stylized",
+      "steam",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-3755200",
+    "type": "game",
+    "title": "Cannon Keep 炮塔要塞",
+    "summary": "三维体素风塔防肉鸽：一块一块堆自己的城市，用带特殊效果的大炮打退机甲波次。橙红沙漠上的炮台要塞很有积木感。Steam，$9.74。",
+    "url": "https://store.steampowered.com/app/3755200/",
+    "imageUrl": "/covers/steam-3755200.jpg",
+    "source": "steam",
+    "sourceId": "3755200",
+    "tags": [
+      "tower-defense",
+      "roguelike",
+      "city-building",
+      "voxel",
+      "steam",
+      "塔防",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "塔防",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-5335330",
+    "type": "game",
+    "title": "Sunlit Suites 日照套房",
+    "summary": "等距三维酒店经营：接待客人、打扫房间、升级设施，把小旅馆做成热闹的度假酒店。积木感楼层和庭院很阳光。Steam，$39.99。",
+    "url": "https://store.steampowered.com/app/5335330/",
+    "imageUrl": "/covers/steam-5335330.jpg",
+    "source": "steam",
+    "sourceId": "5335330",
+    "tags": [
+      "management",
+      "hotel",
+      "tycoon",
+      "cozy",
+      "steam",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-kapptechstudios-skyscraper-baron",
+    "type": "game",
+    "title": "Skyscraper Baron 摩天楼男爵",
+    "summary": "上帝视角三维城建：在地面上拉起一片白色楼群，街道和街区从空中看像积木城市。浏览器免费玩。",
+    "url": "https://kapptechstudios.itch.io/skyscraper-baron",
+    "imageUrl": "/covers/itch-kapptechstudios-skyscraper-baron.jpg",
+    "source": "itch",
+    "sourceId": "kapptechstudios-skyscraper-baron",
+    "tags": [
+      "city-builder",
+      "3d",
+      "tycoon",
+      "browser",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-pookiebarra-resortful",
+    "type": "game",
+    "title": "Resortful 度假村",
+    "summary": "低多边形等距度假村经营：彩色小屋、泳池和棕榈树排在格子地上，玩具城一样。开发中，浏览器免费。",
+    "url": "https://pookiebarra.itch.io/resortful",
+    "imageUrl": "/covers/itch-pookiebarra-resortful.jpg",
+    "source": "itch",
+    "sourceId": "pookiebarra-resortful",
+    "tags": [
+      "tycoon",
+      "low-poly",
+      "resort",
+      "management",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-syxmadeit-emberfront",
+    "type": "game",
+    "title": "EMBERFRONT",
+    "summary": "三维即时战略：部队在地面上交火、爆炸和推进都在三维战场里发生，还带基地建造。浏览器免费。",
+    "url": "https://syxmadeit.itch.io/emberfront",
+    "imageUrl": "/covers/itch-syxmadeit-emberfront.jpg",
+    "source": "itch",
+    "sourceId": "syxmadeit-emberfront",
+    "tags": [
+      "rts",
+      "base-building",
+      "3d",
+      "browser",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-gabrielskura-rifles-e-lama",
+    "type": "game",
+    "title": "Rifles e Lama 步枪与泥",
+    "summary": "低多边形三维战争游戏：土黄公路、简易建筑和部队，风格接近 PSX/低面战地。Windows/Linux/安卓，$4.99。",
+    "url": "https://gabrielskura.itch.io/rifles-e-lama",
+    "imageUrl": "/covers/itch-gabrielskura-rifles-e-lama.jpg",
+    "source": "itch",
+    "sourceId": "gabrielskura-rifles-e-lama",
+    "tags": [
+      "war",
+      "low-poly",
+      "rts",
+      "3d",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-chadlung-tactical-reserve",
+    "type": "game",
+    "title": "Tactical Reserve 战术预备队",
+    "summary": "三维地形上的战术策略：树林、坡地和部队部署都在立体战场里，开发中，Windows/macOS/Linux 免费。",
+    "url": "https://chadlung.itch.io/tactical-reserve",
+    "imageUrl": "/covers/itch-chadlung-tactical-reserve.jpg",
+    "source": "itch",
+    "sourceId": "chadlung-tactical-reserve",
+    "tags": [
+      "tactics",
+      "strategy",
+      "3d",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-hatedgaming-crusades-2026",
+    "type": "game",
+    "title": "Crusades 2026 十字军 2026",
+    "summary": "三维城镇 + 大战略：能走进有街道和房屋的中世纪城镇，也有战略层。开发中，浏览器和 Windows 免费。",
+    "url": "https://hatedgaming.itch.io/crusades-2026",
+    "imageUrl": "/covers/itch-hatedgaming-crusades-2026.jpg",
+    "source": "itch",
+    "sourceId": "hatedgaming-crusades-2026",
+    "tags": [
+      "grand-strategy",
+      "medieval",
+      "city-builder",
+      "war",
+      "itch",
+      "骑砍/战争",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "骑砍/战争",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-turkraftgames-trench-engr",
+    "type": "game",
+    "title": "Trench Engr. 战壕工程",
+    "summary": "三维战壕工程模拟：在树林和土坡里挖壕、布置阵地。Windows，$19.99。",
+    "url": "https://turkraftgames.itch.io/trench-engr",
+    "imageUrl": "/covers/itch-turkraftgames-trench-engr.jpg",
+    "source": "itch",
+    "sourceId": "turkraftgames-trench-engr",
+    "tags": [
+      "wargame",
+      "simulation",
+      "trench",
+      "ww",
+      "itch",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-eraserforever84-hold-the-isle",
+    "type": "game",
+    "title": "Hold the Isle 守住岛屿",
+    "summary": "中世纪岛屿防守：在彩色三维/等距小岛上建工事、挡进攻。开发中，浏览器免费。",
+    "url": "https://eraserforever84.itch.io/hold-the-isle",
+    "imageUrl": "/covers/itch-eraserforever84-hold-the-isle.jpg",
+    "source": "itch",
+    "sourceId": "eraserforever84-hold-the-isle",
+    "tags": [
+      "medieval",
+      "castle",
+      "rts",
+      "base-building",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-03",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
     "id": "itch-tinytileset-village-forest-tileset",
     "type": "inspiration",
     "title": "村庄与森林三季图块",
