@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-framespec-noxmason",
+    "type": "inspiration",
+    "title": "暗黑地牢图块 Noxmason",
+    "summary": "16 像素顶视角暗黑奇幻地牢：石墙、法阵和烛光房间，适合做地下城地图，作者声明未用生成式 AI。",
+    "url": "https://framespec.itch.io/noxmason",
+    "imageUrl": "/covers/itch-framespec-noxmason.jpg",
+    "source": "itch",
+    "sourceId": "itch-framespec-noxmason",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-queem-studios-tiny-dungeon-horror-tileset",
+    "type": "inspiration",
+    "title": "微型恐怖地牢",
+    "summary": "模块化 16 像素地牢图块，4 种配色主题，带交互物件和阴森装饰，作者声明未用生成式 AI。",
+    "url": "https://queem-studios.itch.io/tiny-dungeon-horror-tileset",
+    "imageUrl": "/covers/itch-queem-studios-tiny-dungeon-horror-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-queem-studios-tiny-dungeon-horror-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-whitecoat-pixels-saltdeep-vaults",
+    "type": "inspiration",
+    "title": "盐渊矿坑",
+    "summary": "被水淹没的粉盐矿地牢：225 张图块、67 个道具和 96 个配套掉落图标，粉盐配色很特别。",
+    "url": "https://whitecoat-pixels.itch.io/saltdeep-vaults",
+    "imageUrl": "/covers/itch-whitecoat-pixels-saltdeep-vaults.jpg",
+    "source": "itch",
+    "sourceId": "itch-whitecoat-pixels-saltdeep-vaults",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127760746524373092",
+    "type": "inspiration",
+    "title": "无尽之森",
+    "summary": "vi_mirai 游戏里的第二处地点：月色下的层叠森林和远处建筑，手绘像素远景的氛围很好。",
+    "url": "https://x.com/vi_mirai/status/2127760746524373092",
+    "imageUrl": "/covers/x-2127760746524373092.jpg",
+    "source": "x",
+    "sourceId": "x-2127760746524373092",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tuff-knuckle-games-isometric-zombie-city",
+    "type": "inspiration",
+    "title": "等距丧尸城市",
+    "summary": "低饱和 2D 等距像素图块：街道、房屋、室内和丧尸，适合做城市废墟地图，作者声明未用生成式 AI。",
+    "url": "https://tuff-knuckle-games.itch.io/isometric-zombie-city",
+    "imageUrl": "/covers/itch-tuff-knuckle-games-isometric-zombie-city.jpg",
+    "source": "itch",
+    "sourceId": "itch-tuff-knuckle-games-isometric-zombie-city",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-astroforged-chunky-cube-terrain-kit",
+    "type": "inspiration",
+    "title": "块状立方体地形套件",
+    "summary": "80 个 1 米体素风方块，含四季地形、台阶、斜坡、树木和装饰，拼沙盒地表很方便。",
+    "url": "https://astroforged.itch.io/chunky-cube-terrain-kit",
+    "imageUrl": "/covers/itch-astroforged-chunky-cube-terrain-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-astroforged-chunky-cube-terrain-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-mist-lake-pack",
+    "type": "inspiration",
+    "title": "PSX 暗雾湖泊 125 件",
+    "summary": "和昨天暗黑高地同一作者：岩针、苍白城堡套件、水下遗迹、秋树和天空盒，雾气里的城堡很有战役远景感。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-mist-lake-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-mist-lake-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-mist-lake-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-O3Dq1b",
+    "type": "inspiration",
+    "title": "奇幻体素风景",
+    "summary": "leichee 的奇幻环境：阳光下的层叠山丘、树林和小屋，体素地形的体积感和配色值得参考。",
+    "url": "https://www.artstation.com/artwork/O3Dq1b",
+    "imageUrl": "/covers/artstation-O3Dq1b.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-O3Dq1b",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-P42g43",
+    "type": "inspiration",
+    "title": "The Sandbox 世界概念图",
+    "summary": "体素沙盒世界的主视觉：教堂、树屋和绿地拼在一起，体素城镇布局可以参考，图上带有游戏标志。",
+    "url": "https://www.artstation.com/artwork/P42g43",
+    "imageUrl": "/covers/artstation-P42g43.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-P42g43",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2128160097448972726",
+    "type": "inspiration",
+    "title": "体素开场村庄",
+    "summary": "Ichi_Serenyx 体素 RPG 的起点村落：农田、码头和风车山丘沿河排开，刚下船时的路线选择很有探索感。",
+    "url": "https://x.com/Ichi_Serenyx/status/2128160097448972726",
+    "imageUrl": "/covers/x-2128160097448972726.jpg",
+    "source": "x",
+    "sourceId": "x-2128160097448972726",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-dead-pixelsz-elf-mage",
+    "type": "inspiration",
+    "title": "精灵法师",
+    "summary": "紫发精灵法师的行动图，和前两天的精灵枪兵、精灵盗贼是同一作者系列，可凑齐一支精灵小队。",
+    "url": "https://dead-pixelsz.itch.io/elf-mage",
+    "imageUrl": "/covers/itch-dead-pixelsz-elf-mage.jpg",
+    "source": "itch",
+    "sourceId": "itch-dead-pixelsz-elf-mage",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-mythrylstudio-pixel-platformer-vampire",
+    "type": "inspiration",
+    "title": "平台跳跃吸血鬼",
+    "summary": "16 像素哥特英雄，三种外观六种配色，带细剑、血杖、撕咬和吸血攻击，作者声明未用生成式 AI。",
+    "url": "https://mythrylstudio.itch.io/pixel-platformer-vampire",
+    "imageUrl": "/covers/itch-mythrylstudio-pixel-platformer-vampire.jpg",
+    "source": "itch",
+    "sourceId": "itch-mythrylstudio-pixel-platformer-vampire",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-pangamanstudios-crawler-monsters",
+    "type": "inspiration",
+    "title": "地牢爬行怪物 15 种",
+    "summary": "12 只敌人加 3 个 Boss，普通和精英两套，共 30 组动画，适合地牢爬行游戏。",
+    "url": "https://pangamanstudios.itch.io/crawler-monsters",
+    "imageUrl": "/covers/itch-pangamanstudios-crawler-monsters.jpg",
+    "source": "itch",
+    "sourceId": "itch-pangamanstudios-crawler-monsters",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126138627491258717",
+    "type": "inspiration",
+    "title": "小镇三个 NPC",
+    "summary": "Pixel_Javi 新加的村民：农妇、男孩和戴眼镜的男子，服装和脸型区分清楚，适合做城镇路人。",
+    "url": "https://x.com/Pixel_Javi/status/2126138627491258717",
+    "imageUrl": "/covers/x-2126138627491258717.jpg",
+    "source": "x",
+    "sourceId": "x-2126138627491258717",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-xdBvPX",
+    "type": "inspiration",
+    "title": "镰刀战士",
+    "summary": "金发红披风、手持大镰的像素角色，剪影和配色对比强，适合做行动游戏的主角或精英敌人。",
+    "url": "https://www.artstation.com/artwork/xdBvPX",
+    "imageUrl": "/covers/artstation-xdBvPX.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-xdBvPX",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128134217435607525",
+    "type": "inspiration",
+    "title": "符文神殿室内",
+    "summary": "Booooooomstick 即将上架的 16 像素神殿室内图块：石柱、符文地板和祭坛房间，做中世纪神殿很合适。",
+    "url": "https://x.com/Booooooomstick/status/2128134217435607525",
+    "imageUrl": "/covers/x-2128134217435607525.jpg",
+    "source": "x",
+    "sourceId": "x-2128134217435607525",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128094511423541621",
+    "type": "inspiration",
+    "title": "16 像素城镇室内图块",
+    "summary": "alexanderpixels 的 RPG 城镇室内：店铺、家具和房间布局，顶视角室内的物件摆放很完整。",
+    "url": "https://x.com/alexanderpixels/status/2128094511423541621",
+    "imageUrl": "/covers/x-2128094511423541621.jpg",
+    "source": "x",
+    "sourceId": "x-2128094511423541621",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-xdBmX1",
+    "type": "inspiration",
+    "title": "等距木筋房屋",
+    "summary": "一栋带绿色脚手架的半木结构房屋，屋顶瓦片和墙面结构画得很细，像正在修缮的中世纪民居。",
+    "url": "https://www.artstation.com/artwork/xdBmX1",
+    "imageUrl": "/covers/artstation-xdBmX1.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-xdBmX1",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-AooVkV",
+    "type": "inspiration",
+    "title": "北野庄园",
+    "summary": "像素风庄园外立面：深色砖墙、暖黄窗格和尖顶，夜色里的庄园剪影很有气氛。",
+    "url": "https://www.artstation.com/artwork/AooVkV",
+    "imageUrl": "/covers/artstation-AooVkV.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-AooVkV",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-JwDgDn",
+    "type": "inspiration",
+    "title": "要塞的等距像素想象",
+    "summary": "把 Minecraft 要塞画成等距像素地牢：石砖走廊、楼梯和房间，块面地牢的空间参考。",
+    "url": "https://www.artstation.com/artwork/JwDgDn",
+    "imageUrl": "/covers/artstation-JwDgDn.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-JwDgDn",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-nerts-winter-noir-retro-modular-city-asset-pack",
+    "type": "inspiration",
+    "title": "冬夜黑色城市",
+    "summary": "复古低模冬季城市：被雪封住的街角餐馆、小巷和地铁站，夜景灯火的 PSX 氛围很好。",
+    "url": "https://nerts.itch.io/winter-noir-retro-modular-city-asset-pack",
+    "imageUrl": "/covers/itch-nerts-winter-noir-retro-modular-city-asset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-nerts-winter-noir-retro-modular-city-asset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-calamoralabs-ashen-ward",
+    "type": "inspiration",
+    "title": "灰烬病房",
+    "summary": "40 件模块化医院资产，像素贴图的走廊、病房、手术室和停尸房。页面写 AI 仅用于代码，未标图形。",
+    "url": "https://calamoralabs.itch.io/ashen-ward",
+    "imageUrl": "/covers/itch-calamoralabs-ashen-ward.jpg",
+    "source": "itch",
+    "sourceId": "itch-calamoralabs-ashen-ward",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-WX0Nev",
+    "type": "inspiration",
+    "title": "体素森林木屋",
+    "summary": "萨夫兰博卢风格的体素木屋藏在林间，层叠屋顶和暖窗很适合做据点建筑。",
+    "url": "https://www.artstation.com/artwork/WX0Nev",
+    "imageUrl": "/covers/artstation-WX0Nev.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-WX0Nev",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-campfirearchive-1980s-psx-abandoned-school",
+    "type": "inspiration",
+    "title": "八十年代废弃学校",
+    "summary": "带家具的美式学校侧翼，可拼接走廊和教室。页面写 AI 用于代码和文本，未标图形。",
+    "url": "https://campfirearchive.itch.io/1980s-psx-abandoned-school",
+    "imageUrl": "/covers/itch-campfirearchive-1980s-psx-abandoned-school.jpg",
+    "source": "itch",
+    "sourceId": "itch-campfirearchive-1980s-psx-abandoned-school",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-swo0shi-ps1-psx-low-poly-occult-folk-magic-props-pack-vol1-18-assets-godot-4-demo",
+    "type": "inspiration",
+    "title": "PSX 民俗法术道具 18 件",
+    "summary": "神龛、烛台、祭坛桌和瓶罐，布置 PSX 风神殿或巫师小屋的室内很有用，主要是道具不是整栋建筑。",
+    "url": "https://swo0shi.itch.io/ps1-psx-low-poly-occult-folk-magic-props-pack-vol1-18-assets-godot-4-demo",
+    "imageUrl": "/covers/itch-swo0shi-ps1-psx-low-poly-occult-folk-magic-props-pack-vol1-18-assets-godot-4-demo.jpg",
+    "source": "itch",
+    "sourceId": "itch-swo0shi-ps1-psx-low-poly-occult-folk-magic-props-pack-vol1-18-assets-godot-4-demo",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-tinytileset-fantasy-pixel-ui",
+    "type": "inspiration",
+    "title": "奇幻像素 UI 三套皮肤",
+    "summary": "222 个部件、28 种状态、世界地图套件和 3 套字体，还带 Godot 4 主题，和昨天的村庄图块是同一作者。",
+    "url": "https://tinytileset.itch.io/fantasy-pixel-ui",
+    "imageUrl": "/covers/itch-tinytileset-fantasy-pixel-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinytileset-fantasy-pixel-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-double-e-yay-dark-reliquary-roguelike-ui-kit",
+    "type": "inspiration",
+    "title": "暗黑圣物匣 UI",
+    "summary": "暗黑奇幻肉鸽界面：战斗 HUD、Boss 条、快捷栏、九宫切割背包和对话，作者声明未用 AI。",
+    "url": "https://double-e-yay.itch.io/dark-reliquary-roguelike-ui-kit",
+    "imageUrl": "/covers/itch-double-e-yay-dark-reliquary-roguelike-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-double-e-yay-dark-reliquary-roguelike-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-ww0nderful-pixel-ui-mega-pack",
+    "type": "inspiration",
+    "title": "像素 UI 二十主题",
+    "summary": "20 套模块化主题、820 张切片、48 个图标和 8 段循环动画，换皮很快。",
+    "url": "https://ww0nderful.itch.io/pixel-ui-mega-pack",
+    "imageUrl": "/covers/itch-ww0nderful-pixel-ui-mega-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-ww0nderful-pixel-ui-mega-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-kibbitz-minimap-waypoint-kit",
+    "type": "inspiration",
+    "title": "小地图与路标 UI",
+    "summary": "小地图框、罗盘条、雷达扫视、路标和 40 个地图图标，奇幻、科幻、现代三套，做策略地图很合适。",
+    "url": "https://kibbitz.itch.io/minimap-waypoint-kit",
+    "imageUrl": "/covers/itch-kibbitz-minimap-waypoint-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-kibbitz-minimap-waypoint-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-clancey-assets-sci-fi-tactical-hud-ui-pack",
+    "type": "inspiration",
+    "title": "科幻战术 HUD",
+    "summary": "160 个战术图标加 12 件 HUD，4 种配色，手写代码绘制，作者声明未用 AI。",
+    "url": "https://clancey-assets.itch.io/sci-fi-tactical-hud-ui-pack",
+    "imageUrl": "/covers/itch-clancey-assets-sci-fi-tactical-hud-ui-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-clancey-assets-sci-fi-tactical-hud-ui-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-hexapixel-cozy-cafe-pixel-ui-kit",
+    "type": "inspiration",
+    "title": "咖啡馆像素 UI",
+    "summary": "300 个手绘咖啡馆界面精灵、九宫框、图标和 5x7 点阵字体，作者声明未用生成式 AI。",
+    "url": "https://hexapixel.itch.io/cozy-cafe-pixel-ui-kit",
+    "imageUrl": "/covers/itch-hexapixel-cozy-cafe-pixel-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-hexapixel-cozy-cafe-pixel-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128097523789132245",
+    "type": "inspiration",
+    "title": "强化道具图标 200 个",
+    "summary": "ansimuz 的 16 像素道具：食物、能量水晶、RPG 装备和魔幻武器，战利品表可以直接用。",
+    "url": "https://x.com/ansimuz/status/2128097523789132245",
+    "imageUrl": "/covers/x-2128097523789132245.jpg",
+    "source": "x",
+    "sourceId": "x-2128097523789132245",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128187444294001001",
+    "type": "inspiration",
+    "title": "24 个新物品图标",
+    "summary": "RuneClick 4.0 新增：红木、紫水晶、鮟鱇、火龙果和树皮等，小图标的材质区分清楚。",
+    "url": "https://x.com/RuneClick/status/2128187444294001001",
+    "imageUrl": "/covers/x-2128187444294001001.jpg",
+    "source": "x",
+    "sourceId": "x-2128187444294001001",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126156560237805933",
+    "type": "inspiration",
+    "title": "《Guild Hand》传闻地图",
+    "summary": "酒馆收集传闻后，会在名气最高的城镇插上「気配」标记，策略经营里的信息地图做法可参考。",
+    "url": "https://x.com/nyossan_games/status/2126156560237805933",
+    "imageUrl": "/covers/x-2126156560237805933.jpg",
+    "source": "x",
+    "sourceId": "x-2126156560237805933",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126518949634593181",
+    "type": "inspiration",
+    "title": "《Guild Hand》商会交涉",
+    "summary": "对手商会来挖角掌柜的对话场面，经营游戏里 NPC 交涉界面的排版和立绘位置值得看。",
+    "url": "https://x.com/nyossan_games/status/2126518949634593181",
+    "imageUrl": "/covers/x-2126518949634593181.jpg",
+    "source": "x",
+    "sourceId": "x-2126518949634593181",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-03",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2127947855524753714",
     "type": "game",
     "title": "未命名 4X（行星六边形）",
