@@ -1,5 +1,685 @@
 [
   {
+    "id": "itch-jebu33-medieval-town-mega-pack",
+    "type": "inspiration",
+    "title": "中世纪城镇大包",
+    "summary": "暗色中世纪城镇：14 栋建筑有白天、烧毁、雪地和夜晚四种外观，还有地标、城墙、水车和 36 段动画。作者声明未用生成式 AI。",
+    "url": "https://jebu33.itch.io/medieval-town-mega-pack",
+    "imageUrl": "/covers/itch-jebu33-medieval-town-mega-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-jebu33-medieval-town-mega-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tuff-knuckle-games-isometric-zombie-city-biomes-terrain",
+    "type": "inspiration",
+    "title": "等距丧尸城市：生物群系",
+    "summary": "给昨天那套等距丧尸城市补上雪地、冰面、动态水和沙漠图块，还有棕榈、仙人掌和雪松。作者声明未用生成式 AI。",
+    "url": "https://tuff-knuckle-games.itch.io/isometric-zombie-city-biomes-terrain",
+    "imageUrl": "/covers/itch-tuff-knuckle-games-isometric-zombie-city-biomes-terrain.jpg",
+    "source": "itch",
+    "sourceId": "itch-tuff-knuckle-games-isometric-zombie-city-biomes-terrain",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tuff-knuckle-games-isometric-zombie-city-winter",
+    "type": "inspiration",
+    "title": "等距丧尸城市：冬季扩展",
+    "summary": "低饱和冬景配套：积雪、冰面和枯草，把城市图块收成冬天。作者声明未用生成式 AI。",
+    "url": "https://tuff-knuckle-games.itch.io/isometric-zombie-city-winter",
+    "imageUrl": "/covers/itch-tuff-knuckle-games-isometric-zombie-city-winter.jpg",
+    "source": "itch",
+    "sourceId": "itch-tuff-knuckle-games-isometric-zombie-city-winter",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128224292970078553",
+    "type": "inspiration",
+    "title": "森林营地图块",
+    "summary": "GMWpxl 的顶视角森林：木屋、营地、层叠树木和落叶地面，户外据点的摆放很完整。",
+    "url": "https://x.com/GMWpxl/status/2128224292970078553",
+    "imageUrl": "/covers/x-2128224292970078553.jpg",
+    "source": "x",
+    "sourceId": "x-2128224292970078553",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127778508269367398",
+    "type": "inspiration",
+    "title": "医院图块",
+    "summary": "Retropiart 新做好的顶视角医院：病房、走廊和房间布局，医疗场景的室内图块很清楚。",
+    "url": "https://x.com/Retropiart/status/2127778508269367398",
+    "imageUrl": "/covers/x-2127778508269367398.jpg",
+    "source": "x",
+    "sourceId": "x-2127778508269367398",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-windmill-village-pack",
+    "type": "inspiration",
+    "title": "PSX 暗黑风车村 125 件",
+    "summary": "和昨天暗雾湖泊同一作者：塔式风车、石木房屋、岩壁和秋树天空盒，阴天里的风车村很有中世纪远景感。作者声明未用生成式 AI。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-windmill-village-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-windmill-village-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-windmill-village-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-orc-war-fort-pack",
+    "type": "inspiration",
+    "title": "PSX 兽人战争堡垒 150 件",
+    "summary": "石砌主堡、营地和攻城器械，还有砂岩荒地与焦林天空盒，适合做战役地图的据点。作者声明未用生成式 AI。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-orc-war-fort-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-orc-war-fort-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-orc-war-fort-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-8vvGeO",
+    "type": "inspiration",
+    "title": "PSX 铁窗里的人",
+    "summary": "sanguinenite 的 PS1 风场景：铁栏后的红光人影，复古恐怖地牢入口的光影可以参考。",
+    "url": "https://www.artstation.com/artwork/8vvGeO",
+    "imageUrl": "/covers/artstation-8vvGeO.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-8vvGeO",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-tomc4227-low-poly-medieval-market-pack-500-models-25-x-20-colors",
+    "type": "inspiration",
+    "title": "低模中世纪市集 500 件",
+    "summary": "25 种摊位、货箱和帐篷乘 20 种配色，偏扁平低模，像素贴图感弱一些，市集布局仍可参考。作者声明未用生成式 AI。",
+    "url": "https://tomc4227.itch.io/low-poly-medieval-market-pack-500-models-25-x-20-colors",
+    "imageUrl": "/covers/itch-tomc4227-low-poly-medieval-market-pack-500-models-25-x-20-colors.jpg",
+    "source": "itch",
+    "sourceId": "itch-tomc4227-low-poly-medieval-market-pack-500-models-25-x-20-colors",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2128469966903198082",
+    "type": "inspiration",
+    "title": "森林 NPC",
+    "summary": "Slimeub6l 的一组林地角色：蘑菇、青蛙和叶子人，剪影区分清楚，适合做森林村落路人。",
+    "url": "https://x.com/Slimeub6l/status/2128469966903198082",
+    "imageUrl": "/covers/x-2128469966903198082.jpg",
+    "source": "x",
+    "sourceId": "x-2128469966903198082",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126708265409003892",
+    "type": "inspiration",
+    "title": "海盗女孩",
+    "summary": "ansimuz 为 TinyRPG 画的航海角色，动作帧和配色是典型的 16-bit 手绘。",
+    "url": "https://x.com/ansimuz/status/2126708265409003892",
+    "imageUrl": "/covers/x-2126708265409003892.jpg",
+    "source": "x",
+    "sourceId": "x-2126708265409003892",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tuff-knuckle-games-isometric-zombie-city-female-survivor-kit",
+    "type": "inspiration",
+    "title": "等距女性幸存者",
+    "summary": "模块化纸娃娃：8 方向 12 种动画，衣服可搭配，和昨天的等距丧尸城市是同一套。作者声明未用生成式 AI。",
+    "url": "https://tuff-knuckle-games.itch.io/isometric-zombie-city-female-survivor-kit",
+    "imageUrl": "/covers/itch-tuff-knuckle-games-isometric-zombie-city-female-survivor-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-tuff-knuckle-games-isometric-zombie-city-female-survivor-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-benchmoth-free-pixel-art-characters-cc0",
+    "type": "inspiration",
+    "title": "16 个免费像素角色",
+    "summary": "由人工制作的 CC0 3D 模型渲染成像素精灵，8 方向待机与行走。页面写 AI 仅用于文本。",
+    "url": "https://benchmoth.itch.io/free-pixel-art-characters-cc0",
+    "imageUrl": "/covers/itch-benchmoth-free-pixel-art-characters-cc0.jpg",
+    "source": "itch",
+    "sourceId": "itch-benchmoth-free-pixel-art-characters-cc0",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127192528466448832",
+    "type": "inspiration",
+    "title": "酒馆里的猫",
+    "summary": "Pixel_Javi 给游戏新加的猫：酒馆柜台边的店员和花猫，日常 NPC 的站位很生活。",
+    "url": "https://x.com/Pixel_Javi/status/2127192528466448832",
+    "imageUrl": "/covers/x-2127192528466448832.jpg",
+    "source": "x",
+    "sourceId": "x-2127192528466448832",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128541378732863569",
+    "type": "inspiration",
+    "title": "秋日神殿",
+    "summary": "PixelArtJourney 的像素神殿：红叶、层叠屋顶和石阶，东亚神庙的纵深很好。作者说这是去年的作品，这次才发出来。",
+    "url": "https://x.com/PixelArtJourney/status/2128541378732863569",
+    "imageUrl": "/covers/x-2128541378732863569.jpg",
+    "source": "x",
+    "sourceId": "x-2128541378732863569",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-31wZzE",
+    "type": "inspiration",
+    "title": "BOUQUEST 店铺室内",
+    "summary": "顶视角杂货铺：柜台、货架和工艺台，店铺物件摆放很满。",
+    "url": "https://www.artstation.com/artwork/31wZzE",
+    "imageUrl": "/covers/artstation-31wZzE.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-31wZzE",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-2LLoGJ",
+    "type": "inspiration",
+    "title": "翠绿村庄",
+    "summary": "vassilispixels 的像素村庄环境：几种天气和时段的村落远景，建筑和地形配在一起。",
+    "url": "https://www.artstation.com/artwork/2LLoGJ",
+    "imageUrl": "/covers/artstation-2LLoGJ.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-2LLoGJ",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127550127263129752",
+    "type": "inspiration",
+    "title": "横向卷轴室内背景",
+    "summary": "Pixel_Javi 正在画的建筑剖面：多层房间、楼梯和家具，平台跳跃里的室内层次很清楚。",
+    "url": "https://x.com/Pixel_Javi/status/2127550127263129752",
+    "imageUrl": "/covers/x-2127550127263129752.jpg",
+    "source": "x",
+    "sourceId": "x-2127550127263129752",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-DYY4Z0",
+    "type": "inspiration",
+    "title": "小店室内平面",
+    "summary": "俯视的彩色房间：棋盘地砖、柜台和摆设，小商店室内可以参考。",
+    "url": "https://www.artstation.com/artwork/DYY4Z0",
+    "imageUrl": "/covers/artstation-DYY4Z0.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-DYY4Z0",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-oppicraft-psx-retro-builds",
+    "type": "inspiration",
+    "title": "PSX 复古建筑 10 栋",
+    "summary": "苏式公寓楼和街边楼房，体块和窗户节奏很有 PS1 城镇感。作者声明未用生成式 AI。",
+    "url": "https://oppicraft.itch.io/psx-retro-builds",
+    "imageUrl": "/covers/itch-oppicraft-psx-retro-builds.jpg",
+    "source": "itch",
+    "sourceId": "itch-oppicraft-psx-retro-builds",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-lowbitlab-psx-modern-town",
+    "type": "inspiration",
+    "title": "PSX 现代城镇 251 件",
+    "summary": "街道、商店和房屋，封面是便利店街角。页面写 AI 仅用于代码和文本，未标图形。",
+    "url": "https://lowbitlab.itch.io/psx-modern-town",
+    "imageUrl": "/covers/itch-lowbitlab-psx-modern-town.jpg",
+    "source": "itch",
+    "sourceId": "itch-lowbitlab-psx-modern-town",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-finimstudio-city-asset-pack",
+    "type": "inspiration",
+    "title": "体素城市资产包",
+    "summary": "等距像素风的店铺、车辆和路牌，体素城市街道的零件很齐全。作者声明未用生成式 AI。",
+    "url": "https://finimstudio.itch.io/city-asset-pack",
+    "imageUrl": "/covers/itch-finimstudio-city-asset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-finimstudio-city-asset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-nothing-fancy-creations-psx-ps2-horror-props-vol2",
+    "type": "inspiration",
+    "title": "PSX/PS2 鬼宅卧室",
+    "summary": "带墙纸和家具的庄园卧室，同一套有 PSX 和 PS2 两种观感。页面写只用 AI 写代码，没有用图像生成。",
+    "url": "https://nothing-fancy-creations.itch.io/psx-ps2-horror-props-vol2",
+    "imageUrl": "/covers/itch-nothing-fancy-creations-psx-ps2-horror-props-vol2.jpg",
+    "source": "itch",
+    "sourceId": "itch-nothing-fancy-creations-psx-ps2-horror-props-vol2",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "artstation-EYz8Qv",
+    "type": "inspiration",
+    "title": "体素外星猫造景",
+    "summary": "草坡上的圆顶和节日树，小体素场景的摆件和灯光很可爱。",
+    "url": "https://www.artstation.com/artwork/EYz8Qv",
+    "imageUrl": "/covers/artstation-EYz8Qv.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-EYz8Qv",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-tuff-knuckle-games-isometric-zombie-city-status-health-ui",
+    "type": "inspiration",
+    "title": "等距丧尸城市：状态与生命 UI",
+    "summary": "状态图标、分部位血条、伤口标记和近战磨损条。作者声明未用生成式 AI。",
+    "url": "https://tuff-knuckle-games.itch.io/isometric-zombie-city-status-health-ui",
+    "imageUrl": "/covers/itch-tuff-knuckle-games-isometric-zombie-city-status-health-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-tuff-knuckle-games-isometric-zombie-city-status-health-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128140774235898153",
+    "type": "inspiration",
+    "title": "一日四时图标",
+    "summary": "kyubi_pixels 为 Derby Creek 做的晨昏圆标：清晨、正午、黄昏、夜晚，时间系统的图标很完整。",
+    "url": "https://x.com/kyubi_pixels/status/2128140774235898153",
+    "imageUrl": "/covers/x-2128140774235898153.jpg",
+    "source": "x",
+    "sourceId": "x-2128140774235898153",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128507867351454032",
+    "type": "inspiration",
+    "title": "像素鱼类图标",
+    "summary": "同一作者的海鱼图标：海豚、海龟和螃蟹等，背包里的采集物图标很清楚。",
+    "url": "https://x.com/kyubi_pixels/status/2128507867351454032",
+    "imageUrl": "/covers/x-2128507867351454032.jpg",
+    "source": "x",
+    "sourceId": "x-2128507867351454032",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128324595011010689",
+    "type": "inspiration",
+    "title": "《Rabbit Front Line》战斗 HUD",
+    "summary": "米金故事书风格的血量、弹药和技能栏，对战界面的可读性和装饰平衡得好。",
+    "url": "https://x.com/Enpark_Games/status/2128324595011010689",
+    "imageUrl": "/covers/x-2128324595011010689.jpg",
+    "source": "x",
+    "sourceId": "x-2128324595011010689",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126879872702403016",
+    "type": "inspiration",
+    "title": "库存界面試作",
+    "summary": "vi_mirai 边画背景边做的物品栏原型，RPG 背包的格子和分类可以参考。",
+    "url": "https://x.com/vi_mirai/status/2126879872702403016",
+    "imageUrl": "/covers/x-2126879872702403016.jpg",
+    "source": "x",
+    "sourceId": "x-2126879872702403016",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128436586115170729",
+    "type": "inspiration",
+    "title": "《Guild Hand》番头的两种结局",
+    "summary": "猫兽人米娜被苛待或被善待后的对照结局卡，经营游戏里的人物事件界面值得看。",
+    "url": "https://x.com/nyossan_games/status/2128436586115170729",
+    "imageUrl": "/covers/x-2128436586115170729.jpg",
+    "source": "x",
+    "sourceId": "x-2128436586115170729",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128074199499436119",
+    "type": "inspiration",
+    "title": "《Guild Hand》番头去留",
+    "summary": "给金高低的二选一人物卡，经营里人事决策的卡片排版很清楚。",
+    "url": "https://x.com/nyossan_games/status/2128074199499436119",
+    "imageUrl": "/covers/x-2128074199499436119.jpg",
+    "source": "x",
+    "sourceId": "x-2128074199499436119",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128451690265288943",
+    "type": "inspiration",
+    "title": "一组游戏图标",
+    "summary": "ChrisRichIbarra 的彩色功能图标，用途能从图形直接读出来。",
+    "url": "https://x.com/ChrisRichIbarra/status/2128451690265288943",
+    "imageUrl": "/covers/x-2128451690265288943.jpg",
+    "source": "x",
+    "sourceId": "x-2128451690265288943",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-b0VDbr",
+    "type": "inspiration",
+    "title": "药水金币与血条",
+    "summary": "基础像素 UI：三瓶药剂、金币和红蓝条，条框和图标的像素尺度统一。",
+    "url": "https://www.artstation.com/artwork/b0VDbr",
+    "imageUrl": "/covers/artstation-b0VDbr.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-b0VDbr",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-2LBxRg",
+    "type": "inspiration",
+    "title": "地图与菜单截图",
+    "summary": "像素地图、背包和选项界面放在一起，探索游戏的系统屏可以参考。",
+    "url": "https://www.artstation.com/artwork/2LBxRg",
+    "imageUrl": "/covers/artstation-2LBxRg.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-2LBxRg",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-04",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2128424168538423384",
     "type": "game",
     "title": "Two Left Hands 两只左手",
