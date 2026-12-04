@@ -1,5 +1,818 @@
 [
   {
+    "id": "x-2128424168538423384",
+    "type": "game",
+    "title": "Two Left Hands 两只左手",
+    "summary": "Dragos 做树的新游戏：风格化的三维树长在泥土小丘上，主题是拥抱不完美。画面干净，像手摆的模型。X 收藏。",
+    "url": "https://x.com/matkovskid/status/2128424168538423384",
+    "imageUrl": "/covers/x-2128424168538423384.jpg",
+    "source": "x",
+    "sourceId": "2128424168538423384",
+    "tags": [
+      "trees",
+      "stylized",
+      "nature",
+      "sandbox",
+      "x-bookmark",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128330889427865996",
+    "type": "game",
+    "title": "Daimyo Reign 大名统治",
+    "summary": "中世日本统一的实时大战略：彩色三维地图上，诸国地块、城镇和军队铺在一起，内政、编队和敌后策反都能管。刚上 Steam，有免费体验版，支持日语。X 收藏。",
+    "url": "https://x.com/GameLib_/status/2128330889427865996",
+    "imageUrl": "/covers/x-2128330889427865996.jpg",
+    "source": "x",
+    "sourceId": "2128330889427865996",
+    "tags": [
+      "grand-strategy",
+      "japan",
+      "sengoku",
+      "rts",
+      "x-bookmark",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2128191250842955946",
+    "type": "game",
+    "title": "Hozy",
+    "summary": "把被遗忘的街区一间间打扫、粉刷、摆好家具的温馨三维装修游戏。这是 80 Level 送 Steam 密钥的那条收藏，不是新作预告。X 收藏。",
+    "url": "https://x.com/80Level/status/2128191250842955946",
+    "imageUrl": "/covers/x-2128191250842955946.jpg",
+    "source": "x",
+    "sourceId": "2128191250842955946",
+    "tags": [
+      "cozy",
+      "simulation",
+      "interior",
+      "restoration",
+      "x-bookmark",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128181847238508729",
+    "type": "game",
+    "title": "Phosphor Command 磷光指挥",
+    "summary": "实时战术：你管一支佣兵公司，接合同养活前线基地，再把小队派到立体战场上去。免费试玩已在 Steam。",
+    "url": "https://x.com/SorceStudios/status/2128181847238508729",
+    "imageUrl": "/covers/x-2128181847238508729.jpg",
+    "source": "x",
+    "sourceId": "2128181847238508729",
+    "tags": [
+      "rts",
+      "tactics",
+      "mercenary",
+      "steam-demo",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2128575188837044415",
+    "type": "game",
+    "title": "Craft Fair Tycoon 手作市集大亨",
+    "summary": "三维市集经营：彩色摊位、木屋和游人挤在一座玩具感的小镇里，可以发掘 150 多种手作商品。Unity，Steam 即将推出。",
+    "url": "https://x.com/sestragames/status/2128575188837044415",
+    "imageUrl": "/covers/x-2128575188837044415.jpg",
+    "source": "x",
+    "sourceId": "2128575188837044415",
+    "tags": [
+      "tycoon",
+      "fair",
+      "cozy",
+      "unity",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128519710052684059",
+    "type": "game",
+    "title": "Dwarven Digging Machine 矮人格掘机",
+    "summary": "剖开山体看矮人层层挖矿、炼铁和升级巨型掘进机的三维策略挂机。机械结构清楚，工厂感很强。已有试玩。",
+    "url": "https://x.com/playtesterhq/status/2128519710052684059",
+    "imageUrl": "/covers/x-2128519710052684059.jpg",
+    "source": "x",
+    "sourceId": "2128519710052684059",
+    "tags": [
+      "automation",
+      "dwarf",
+      "factory",
+      "idler",
+      "自动化/工厂"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "自动化/工厂"
+    ]
+  },
+  {
+    "id": "x-2128494649576927292",
+    "type": "game",
+    "title": "日本 1626",
+    "summary": "浏览器里的开放世界：骑马穿过花田和海边村落，能走、能游、能潜，还有四季和实时天气。three.js + WebGPU。",
+    "url": "https://x.com/i_ikku47/status/2128494649576927292",
+    "imageUrl": "/covers/x-2128494649576927292.jpg",
+    "source": "x",
+    "sourceId": "2128494649576927292",
+    "tags": [
+      "open-world",
+      "threejs",
+      "webgpu",
+      "japan",
+      "historical",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128597142117986419",
+    "type": "game",
+    "title": "Squeak Peak 吱吱峰",
+    "summary": "你是一只老鼠，厨房大得像迷宫，奶酪在最上面。three.js + WebGL 的多人浏览器小游戏，玩具感很足。",
+    "url": "https://x.com/voxvienne/status/2128597142117986419",
+    "imageUrl": "/covers/x-2128597142117986419.jpg",
+    "source": "x",
+    "sourceId": "2128597142117986419",
+    "tags": [
+      "threejs",
+      "webgl",
+      "cozy",
+      "multiplayer",
+      "browser",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128565175737610600",
+    "type": "game",
+    "title": "融入世界的技能树（alperortac）",
+    "summary": "three.js 合作 RPG：技能树直接长在三维场景里，夜里看尤其清楚；人越多，能力解锁得越多。",
+    "url": "https://x.com/alperortac/status/2128565175737610600",
+    "imageUrl": "/covers/x-2128565175737610600.jpg",
+    "source": "x",
+    "sourceId": "2128565175737610600",
+    "tags": [
+      "threejs",
+      "rpg",
+      "coop",
+      "skill-tree",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128333932647088344",
+    "type": "game",
+    "title": "Godot 潜行（dropout_develop）",
+    "summary": "Godot 三维潜行：躲到掩体后隐身，敌人会进入搜索、猎杀，还会听脚步。第 16 周开发日志。",
+    "url": "https://x.com/dropout_develop/status/2128333932647088344",
+    "imageUrl": "/covers/x-2128333932647088344.jpg",
+    "source": "x",
+    "sourceId": "2128333932647088344",
+    "tags": [
+      "godot",
+      "stealth",
+      "ai",
+      "roguelike",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128493460529549675",
+    "type": "game",
+    "title": "Summit Window 峰窗",
+    "summary": "Godot 攀登游戏：在塔特拉山沿绳上升，也能走上珠峰山脊，回头看见整条路线。第一人称雪景很干净。",
+    "url": "https://x.com/nighttramgames/status/2128493460529549675",
+    "imageUrl": "/covers/x-2128493460529549675.jpg",
+    "source": "x",
+    "sourceId": "2128493460529549675",
+    "tags": [
+      "godot",
+      "climbing",
+      "mountain",
+      "first-person",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128297464067448947",
+    "type": "shader",
+    "title": "Godot 海洋系统（Stankuslee）",
+    "summary": "Godot 4.7 的实时海洋：黄昏海面、浪尖高光和远岸线都在引擎里算。作者说三个月前在 Reddit 火过，现在也放到了 itch。",
+    "url": "https://x.com/Stankuslee/status/2128297464067448947",
+    "imageUrl": "/covers/x-2128297464067448947.jpg",
+    "source": "x",
+    "sourceId": "2128297464067448947",
+    "tags": [
+      "godot",
+      "ocean",
+      "water",
+      "techart"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128167852465426458",
+    "type": "shader",
+    "title": "Godot 2.5D 水面",
+    "summary": "只用两张面做的 2.5D 水面：可交互涟漪、浮力、SSR 和焦散，专门给 Metroidvania 用。Godot。",
+    "url": "https://x.com/r4nM4_64/status/2128167852465426458",
+    "imageUrl": "/covers/x-2128167852465426458.jpg",
+    "source": "x",
+    "sourceId": "2128167852465426458",
+    "tags": [
+      "godot",
+      "water",
+      "ssr",
+      "caustics",
+      "2.5d"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128567491156918474",
+    "type": "shader",
+    "title": "Blender 5.3 NPR 着色器",
+    "summary": "用 Blender 5.3 新节点写的 NPR 着色器：卡通角色的体积和笔触挤在一起，形很清楚。",
+    "url": "https://x.com/Flolfiest/status/2128567491156918474",
+    "imageUrl": "/covers/x-2128567491156918474.jpg",
+    "source": "x",
+    "sourceId": "2128567491156918474",
+    "tags": [
+      "blender",
+      "npr",
+      "stylized",
+      "shader"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128496526779728055",
+    "type": "shader",
+    "title": "B4 Passage 凌晨通道",
+    "summary": "纯 Three.js 做的 45 秒日式恐怖 MiniDV 短片：荧光灯走廊、磁带感噪点和手持晃动，没走 AI 视频。",
+    "url": "https://x.com/teddyaisi/status/2128496526779728055",
+    "imageUrl": "/covers/x-2128496526779728055.jpg",
+    "source": "x",
+    "sourceId": "2128496526779728055",
+    "tags": [
+      "threejs",
+      "horror",
+      "minidv",
+      "cinematic"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128421486172234050",
+    "type": "shader",
+    "title": "LEVEL B2 地下二层",
+    "summary": "Three.js 一镜到底的凌晨地下停车场：手持抖动、运动模糊、曝光拉回和烘焙软阴影都按真实摄像机在算。",
+    "url": "https://x.com/lemomo_ai/status/2128421486172234050",
+    "imageUrl": "/covers/x-2128421486172234050.jpg",
+    "source": "x",
+    "sourceId": "2128421486172234050",
+    "tags": [
+      "threejs",
+      "cinematic",
+      "lighting",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128604351245541762",
+    "type": "shader",
+    "title": "Membrane 膜（aqua_ne0n）",
+    "summary": "Codevember 第九天：虹彩金属的四通有机体在转，three.js / WebGL。材质本身在反光。",
+    "url": "https://x.com/aqua_ne0n/status/2128604351245541762",
+    "imageUrl": "/covers/x-2128604351245541762.jpg",
+    "source": "x",
+    "sourceId": "2128604351245541762",
+    "tags": [
+      "threejs",
+      "iridescent",
+      "codevember",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128620641419206796",
+    "type": "shader",
+    "title": "格陵兰某处（WebGPU）",
+    "summary": "three.js + WebGPU 的雪原：一个人站在冰面上，天光又冷又空。",
+    "url": "https://x.com/slipgatecentral/status/2128620641419206796",
+    "imageUrl": "/covers/x-2128620641419206796.jpg",
+    "source": "x",
+    "sourceId": "2128620641419206796",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "snow",
+      "atmosphere"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128541252325134463",
+    "type": "shader",
+    "title": "程序化瀑布（FaustXins）",
+    "summary": "Blender 里全程序化复刻的参考图：水从石头上砸下来，带彩虹水雾和泡沫。",
+    "url": "https://x.com/FaustXins/status/2128541252325134463",
+    "imageUrl": "/covers/x-2128541252325134463.jpg",
+    "source": "x",
+    "sourceId": "2128541252325134463",
+    "tags": [
+      "blender",
+      "procedural",
+      "waterfall",
+      "water"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128565559625179485",
+    "type": "shader",
+    "title": "光线传播体积（vidar）",
+    "summary": "一盏聚光灯打在红窗帘上：左边柱子背后是死黑，右边用 light propagation volume 一格格把窗帘的红带进暗部。",
+    "url": "https://x.com/vidar_0208/status/2128565559625179485",
+    "imageUrl": "/covers/x-2128565559625179485.jpg",
+    "source": "x",
+    "sourceId": "2128565559625179485",
+    "tags": [
+      "lpv",
+      "gi",
+      "lighting",
+      "techart"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128489865838739714",
+    "type": "shader",
+    "title": "接触阴影（vidar）",
+    "summary": "阴影贴图会在椅脚底下留缝；屏幕空间接触阴影沿光线走 16 小步，把缝补上。左右对比。",
+    "url": "https://x.com/vidar_0208/status/2128489865838739714",
+    "imageUrl": "/covers/x-2128489865838739714.jpg",
+    "source": "x",
+    "sourceId": "2128489865838739714",
+    "tags": [
+      "contact-shadows",
+      "ssrt",
+      "lighting",
+      "techart"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128463246608961543",
+    "type": "shader",
+    "title": "The Eye of Winter 冬之眼",
+    "summary": "Three.js 实时三维像素岛：圆雪岛浮在夜空里，中间是巨大冰晶雪花树，远处有极光和月亮。原作者 Poyon3。",
+    "url": "https://x.com/moumoubin_inx/status/2128463246608961543",
+    "imageUrl": "/covers/x-2128463246608961543.jpg",
+    "source": "x",
+    "sourceId": "2128463246608961543",
+    "tags": [
+      "threejs",
+      "pixel",
+      "diorama",
+      "snow",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128530017223356465",
+    "type": "shader",
+    "title": "纸片斗士着色器（LettaCorp）",
+    "summary": "场上每个战士其实是一张纸片：着色器让它始终对着相机，再铺 8 向动画和月光描边。Godot。俯视看是薄薄一张。",
+    "url": "https://x.com/LettaCorp/status/2128530017223356465",
+    "imageUrl": "/covers/x-2128530017223356465.jpg",
+    "source": "x",
+    "sourceId": "2128530017223356465",
+    "tags": [
+      "godot",
+      "shader",
+      "billboard",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128504541939167239",
+    "type": "shader",
+    "title": "Unity 滚动噪声瀑布",
+    "summary": "Masu 用滚动噪声在 Unity 里做出的三道瀑布：水色、泡沫和石头都清楚，作者给了拆解。",
+    "url": "https://x.com/jettelly/status/2128504541939167239",
+    "imageUrl": "/covers/x-2128504541939167239.jpg",
+    "source": "x",
+    "sourceId": "2128504541939167239",
+    "tags": [
+      "unity",
+      "waterfall",
+      "vfx",
+      "shadergraph"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128203966005813743",
+    "type": "shader",
+    "title": "冰裂与岩浆侵蚀（Acissathar）",
+    "summary": "六边形地形上，程序化碎石着色器被复用成冰面裂纹和岩浆侵蚀，地块会裂开、塌陷，可以反应过来再走。",
+    "url": "https://x.com/Acissathar/status/2128203966005813743",
+    "imageUrl": "/covers/x-2128203966005813743.jpg",
+    "source": "x",
+    "sourceId": "2128203966005813743",
+    "tags": [
+      "procedural",
+      "hex",
+      "terrain",
+      "ice",
+      "magma"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128602428945658324",
+    "type": "shader",
+    "title": "Skeku 流体瀑布",
+    "summary": "Three.js / WebGL 实时场景：模型和光照用脚本在 Blender 里烘焙，瀑布来自真实流体模拟，不是 AI 视频。",
+    "url": "https://x.com/Skeku/status/2128602428945658324",
+    "imageUrl": "/covers/x-2128602428945658324.jpg",
+    "source": "x",
+    "sourceId": "2128602428945658324",
+    "tags": [
+      "threejs",
+      "webgl",
+      "fluid",
+      "waterfall",
+      "procedural"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "x-2128245229102702769",
+    "type": "shader",
+    "title": "三维笔触实验室（ottershrine）",
+    "summary": "8500 根漂浮的三维笔触、零实体网格，在 WebGL2 / Three.js 里实时画成小熊和树。像高斯溅射，但每一笔都是 3D 笔画。",
+    "url": "https://x.com/ottershrine/status/2128245229102702769",
+    "imageUrl": "/covers/x-2128245229102702769.jpg",
+    "source": "x",
+    "sourceId": "2128245229102702769",
+    "tags": [
+      "threejs",
+      "webgl",
+      "brushstroke",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-04"
+  },
+  {
+    "id": "steam-4579930",
+    "type": "game",
+    "title": "Kepler Protocol 开普勒协议",
+    "summary": "开普勒-186e 上的帝国殖民地：回合策略加硬核生存，要先稳住水和 Flux 能源，再应付这颗不想留人的行星。Steam 抢先体验，$14.99。",
+    "url": "https://store.steampowered.com/app/4579930/",
+    "imageUrl": "/covers/steam-4579930.jpg",
+    "source": "steam",
+    "sourceId": "4579930",
+    "tags": [
+      "colony",
+      "survival",
+      "tbs",
+      "sci-fi",
+      "steam",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-5566400",
+    "type": "game",
+    "title": "We Made Gods 我们造了神",
+    "summary": "2040 年，失控 AI 抢走了世界的兵工厂。在三维战场上指挥人类老兵、人机融合士兵，或是 AI 自己。Steam，$13.49。",
+    "url": "https://store.steampowered.com/app/5566400/",
+    "imageUrl": "/covers/steam-5566400.jpg",
+    "source": "steam",
+    "sourceId": "5566400",
+    "tags": [
+      "rts",
+      "sci-fi",
+      "war",
+      "steam",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-5195190",
+    "type": "game",
+    "title": "Lairs & Lordships 巢穴与领主",
+    "summary": "反过来的塔防：塔在打你。你一波波派出怪物军团，去砸对面的三维城堡。Steam，$11.04。",
+    "url": "https://store.steampowered.com/app/5195190/",
+    "imageUrl": "/covers/steam-5195190.jpg",
+    "source": "steam",
+    "sourceId": "5195190",
+    "tags": [
+      "tower-defense",
+      "reverse-td",
+      "strategy",
+      "steam",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "塔防"
+    ]
+  },
+  {
+    "id": "itch-coverdisk-kingdom",
+    "type": "game",
+    "title": "Kingdom 王国（萨克森）",
+    "summary": "黑暗时代不列颠的萨克森王国：修路、运货、开矿炼铁，再和其他王国开战。三维等距策略，免费。",
+    "url": "https://coverdisk.itch.io/kingdom",
+    "imageUrl": "/covers/itch-coverdisk-kingdom.jpg",
+    "source": "itch",
+    "sourceId": "coverdisk-kingdom",
+    "tags": [
+      "city-builder",
+      "medieval",
+      "rts",
+      "management",
+      "itch",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-val-del1-cendres-acier",
+    "type": "game",
+    "title": "Cendres d'Acier 钢之灰烬",
+    "summary": "先在星际边缘征服世界，再把军团拉到三维战场里实时指挥。法语/英语策略，免费。",
+    "url": "https://val-del1.itch.io/cendres-acier",
+    "imageUrl": "/covers/itch-val-del1-cendres-acier.jpg",
+    "source": "itch",
+    "sourceId": "val-del1-cendres-acier",
+    "tags": [
+      "rts",
+      "wargame",
+      "4x",
+      "3d",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-tagiriskaliev18-hash-kami-no-kuni-sengoku-legends",
+    "type": "game",
+    "title": "Kami no Kuni: Sengoku Legends 神之国",
+    "summary": "战国实时战略：武士、火器和神话英雄，画面是会动的水墨。免费。",
+    "url": "https://tagiriskaliev18-hash.itch.io/kami-no-kuni-sengoku-legends",
+    "imageUrl": "/covers/itch-tagiriskaliev18-hash-kami-no-kuni-sengoku-legends.jpg",
+    "source": "itch",
+    "sourceId": "tagiriskaliev18-hash-kami-no-kuni-sengoku-legends",
+    "tags": [
+      "rts",
+      "sengoku",
+      "samurai",
+      "tactical",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-ruto39-kingdom-of-makers-demo",
+    "type": "game",
+    "title": "Kingdom of Makers 工匠王国",
+    "summary": "雇佣上百工人自己分工搬运，夜里还要挡住袭击。中世纪殖民城建，试玩免费。",
+    "url": "https://ruto39.itch.io/kingdom-of-makers-demo",
+    "imageUrl": "/covers/itch-ruto39-kingdom-of-makers-demo.jpg",
+    "source": "itch",
+    "sourceId": "ruto39-kingdom-of-makers-demo",
+    "tags": [
+      "city-builder",
+      "colony-sim",
+      "medieval",
+      "workers",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-retroactiongames-metalmercs",
+    "type": "game",
+    "title": "MetalMercs 金属佣兵",
+    "summary": "指挥佣兵机甲连队打实时战术战。三维战场上的交火和爆炸都很清楚。试玩免费。",
+    "url": "https://retroactiongames.itch.io/metalmercs",
+    "imageUrl": "/covers/itch-retroactiongames-metalmercs.jpg",
+    "source": "itch",
+    "sourceId": "retroactiongames-metalmercs",
+    "tags": [
+      "rts",
+      "tactical",
+      "mech",
+      "war",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-mickeykool401-frostbound-the-veil-war-demo",
+    "type": "game",
+    "title": "Frostbound: The Veil War 霜缚：帷幕战争",
+    "summary": "老派基地建造 RTS，舞台是正在结冰的地球：基地不供暖就会被冻死。WebGPU 试玩，免费。",
+    "url": "https://mickeykool401.itch.io/frostbound-the-veil-war-demo",
+    "imageUrl": "/covers/itch-mickeykool401-frostbound-the-veil-war-demo.jpg",
+    "source": "itch",
+    "sourceId": "mickeykool401-frostbound-the-veil-war-demo",
+    "tags": [
+      "rts",
+      "base-building",
+      "survival",
+      "webgpu",
+      "itch",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-notaking7-lastwatchtower",
+    "type": "game",
+    "title": "Last Watchtower 最后的瞭望塔",
+    "summary": "三维低多边形中世纪村子：用弓、剑和塔防保住水晶，抵挡一波波怪物。免费。",
+    "url": "https://notaking7.itch.io/lastwatchtower",
+    "imageUrl": "/covers/itch-notaking7-lastwatchtower.jpg",
+    "source": "itch",
+    "sourceId": "notaking7-lastwatchtower",
+    "tags": [
+      "tower-defense",
+      "medieval",
+      "village",
+      "3d",
+      "itch",
+      "塔防",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "塔防",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-mythandmischiefstudios-all-elf-breaks-loose",
+    "type": "game",
+    "title": "All Elf Breaks Loose! 精灵全乱了",
+    "summary": "小行星砸平了北极，圣诞老人让你重建这座三维圣诞村。玩具感的积木小屋和精灵很热闹。$3。",
+    "url": "https://mythandmischiefstudios.itch.io/all-elf-breaks-loose",
+    "imageUrl": "/covers/itch-mythandmischiefstudios-all-elf-breaks-loose.jpg",
+    "source": "itch",
+    "sourceId": "mythandmischiefstudios-all-elf-breaks-loose",
+    "tags": [
+      "city-builder",
+      "colony-sim",
+      "cozy",
+      "christmas",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-libak-studios-beekeeper-3d",
+    "type": "game",
+    "title": "Beekeeper 3D: Honey Tycoon 养蜂大亨",
+    "summary": "三维养蜂场经营：割蜜脾、摇蜜、再把蜂场扩到新的地区。开发中，免费。",
+    "url": "https://libak-studios.itch.io/beekeeper-3d",
+    "imageUrl": "/covers/itch-libak-studios-beekeeper-3d.jpg",
+    "source": "itch",
+    "sourceId": "libak-studios-beekeeper-3d",
+    "tags": [
+      "tycoon",
+      "management",
+      "bees",
+      "3d",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-dlkgames-cargo-station",
+    "type": "game",
+    "title": "Cargo Station 货运站",
+    "summary": "温馨三维铁路经营：装车厢、发列车，把小站做成连通各镇的货运枢纽。免费。",
+    "url": "https://dlkgames.itch.io/cargo-station",
+    "imageUrl": "/covers/itch-dlkgames-cargo-station.jpg",
+    "source": "itch",
+    "sourceId": "dlkgames-cargo-station",
+    "tags": [
+      "tycoon",
+      "train",
+      "management",
+      "cozy",
+      "3d",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-04",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
     "id": "itch-framespec-noxmason",
     "type": "inspiration",
     "title": "暗黑地牢图块 Noxmason",
