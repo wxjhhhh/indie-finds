@@ -1,5 +1,1078 @@
 [
   {
+    "id": "x-2128402356509569264",
+    "type": "game",
+    "title": "会打配合的怪物 AI（zuohai 转发）",
+    "summary": "俯视角战斗原型的前后对比：怪物 AI 升级后会包抄、分工、集火，不再一个个排队送。一位开发者把小队战术塞进了怪物身上。X 收藏。",
+    "url": "https://x.com/zuohai/status/2128402356509569264",
+    "imageUrl": "/covers/x-2128402356509569264.jpg",
+    "source": "x",
+    "sourceId": "2128402356509569264",
+    "tags": [
+      "ai",
+      "tactics",
+      "monster",
+      "top-down",
+      "x-bookmark",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2128890930107208027",
+    "type": "shader",
+    "title": "云上冲浪（Aurelien_Gz，开源）",
+    "summary": "在黄昏粉色体积云里穿行的网页实验：云团又厚又软，光从云缝里透出来。作者刚开源了 demo 和代码。X 收藏。",
+    "url": "https://x.com/Aurelien_Gz/status/2128890930107208027",
+    "imageUrl": "/covers/x-2128890930107208027.jpg",
+    "source": "x",
+    "sourceId": "2128890930107208027",
+    "tags": [
+      "clouds",
+      "volumetric",
+      "webgl",
+      "open-source",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128836877608448112",
+    "type": "shader",
+    "title": "UE5 神经网络布料（Ubaste）",
+    "summary": "GPU 神经求解每帧不到 0.1 毫秒，带动 MetaHuman 的浴袍和下面的软体身体一起晃。左边普通蒙皮，右边神经布料，差别一眼可见。X 收藏。",
+    "url": "https://x.com/Ubaste_the_cat/status/2128836877608448112",
+    "imageUrl": "/covers/x-2128836877608448112.jpg",
+    "source": "x",
+    "sourceId": "2128836877608448112",
+    "tags": [
+      "ue5",
+      "neural-physics",
+      "cloth",
+      "softbody",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128435791441658277",
+    "type": "shader",
+    "title": "轮廓线贴合手法（DanFessler）",
+    "summary": "讲解短片：Blender 反向外壳的描边在手指根部会被拉开，Unity 的轮廓外壳只推轮廓上的顶点，线就贴着形体走。NPR 描边做法讲得很清楚。X 收藏。",
+    "url": "https://x.com/DanFessler/status/2128435791441658277",
+    "imageUrl": "/covers/x-2128435791441658277.jpg",
+    "source": "x",
+    "sourceId": "2128435791441658277",
+    "tags": [
+      "npr",
+      "outline",
+      "unity",
+      "blender",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128789975370289270",
+    "type": "game",
+    "title": "FrostPunchDev 的 90 年代预渲染城",
+    "summary": "three.js 加程序化高斯泼溅做的浏览器游戏：等距夜景街区带抖动和 CRT 扫描线，像 90 年代的预渲染背景。可免费玩。",
+    "url": "https://x.com/FrostPunchDev/status/2128789975370289270",
+    "imageUrl": "/covers/x-2128789975370289270.jpg",
+    "source": "x",
+    "sourceId": "2128789975370289270",
+    "tags": [
+      "threejs",
+      "gaussian-splats",
+      "crt",
+      "retro",
+      "browser",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128600742734753954",
+    "type": "game",
+    "title": "LASTORA",
+    "summary": "温馨的末日后殖民地模拟：开局一个幸存者、一间漏雨的棚子和一堆篝火，慢慢经营成一座小营地。像素风。",
+    "url": "https://x.com/last0ra/status/2128600742734753954",
+    "imageUrl": "/covers/x-2128600742734753954.jpg",
+    "source": "x",
+    "sourceId": "2128600742734753954",
+    "tags": [
+      "colony-sim",
+      "post-apocalyptic",
+      "cozy",
+      "pixel",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128604968076923254",
+    "type": "game",
+    "title": "Urbis",
+    "summary": "UE5 城市建造：正在做道路系统，黄昏的高速公路和一段隧道穿行，都是引擎里直接录的。目标 Steam。",
+    "url": "https://x.com/virmity/status/2128604968076923254",
+    "imageUrl": "/covers/x-2128604968076923254.jpg",
+    "source": "x",
+    "sourceId": "2128604968076923254",
+    "tags": [
+      "city-builder",
+      "ue5",
+      "roads",
+      "simulation",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128923856920293415",
+    "type": "game",
+    "title": "Tales of War 战争传说",
+    "summary": "混乱的中世纪体素大战：成群的小兵在方块城寨和山坡上对冲，2 月发售。",
+    "url": "https://x.com/nichegamer/status/2128923856920293415",
+    "imageUrl": "/covers/x-2128923856920293415.jpg",
+    "source": "x",
+    "sourceId": "2128923856920293415",
+    "tags": [
+      "medieval",
+      "voxel",
+      "battle",
+      "war",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2128999693325848626",
+    "type": "game",
+    "title": "Last Flight 最后的航班",
+    "summary": "Godot 雪地生存：每天早上孩子在早饭时点人数，每晚你开着小飞机回家，盼着人数不变。作者单人做了一年半，Steam 页面即将上线。",
+    "url": "https://x.com/howlboltstudio/status/2128999693325848626",
+    "imageUrl": "/covers/x-2128999693325848626.jpg",
+    "source": "x",
+    "sourceId": "2128999693325848626",
+    "tags": [
+      "godot",
+      "survival",
+      "snow",
+      "plane",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2128969887829971106",
+    "type": "game",
+    "title": "岛屿战争（ImZaneKelly）",
+    "summary": "Godot 的岛屿战争策略：卡通小岛之间导弹拖着烟迹飞过半透明海面。作者顺带讲了透明排序的坑：给烟迹更高的渲染优先级就不会被海面盖住。",
+    "url": "https://x.com/ImZaneKelly/status/2128969887829971106",
+    "imageUrl": "/covers/x-2128969887829971106.jpg",
+    "source": "x",
+    "sourceId": "2128969887829971106",
+    "tags": [
+      "godot",
+      "island",
+      "war",
+      "strategy",
+      "water",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2128939598134890700",
+    "type": "game",
+    "title": "GoblinEra 哥布林时代",
+    "summary": "开发中的哥布林殖民地模拟：多层地下巢穴里，骨笛声会随你靠近和换层变大变小，还要算第二天的水和口粮。",
+    "url": "https://x.com/EmberDrakeStudi/status/2128939598134890700",
+    "imageUrl": "/covers/x-2128939598134890700.jpg",
+    "source": "x",
+    "sourceId": "2128939598134890700",
+    "tags": [
+      "colony-sim",
+      "goblin",
+      "underground",
+      "management",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128877612105601535",
+    "type": "game",
+    "title": "Martians 的水豚荒岛",
+    "summary": "温馨低多边形经营：在一座荒岛上照顾一家子水豚，岛屿俯视地图很像玩具模型。",
+    "url": "https://x.com/MartiansGame/status/2128877612105601535",
+    "imageUrl": "/covers/x-2128877612105601535.jpg",
+    "source": "x",
+    "sourceId": "2128877612105601535",
+    "tags": [
+      "low-poly",
+      "cozy",
+      "capybara",
+      "island",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128817561710350467",
+    "type": "game",
+    "title": "After Bloom 花后",
+    "summary": "温馨的桌面微缩小镇建造：在一块方形地台上盖小屋、解锁科技，看小村子慢慢热闹起来。作者用 AI 辅助单人开发，这是第一天的实机演示。",
+    "url": "https://x.com/BUGBananai/status/2128817561710350467",
+    "imageUrl": "/covers/x-2128817561710350467.jpg",
+    "source": "x",
+    "sourceId": "2128817561710350467",
+    "tags": [
+      "town-builder",
+      "diorama",
+      "cozy",
+      "tech-tree",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2128897125178081544",
+    "type": "shader",
+    "title": "Procedural Planets v0.7.13 程序化星球",
+    "summary": "程序化星球更新：板块构造塑造大陆和山脉，侵蚀刻出地形，河流蜿蜒，还加了程序化森林和新版云。能从轨道一路飞到地面。",
+    "url": "https://x.com/zy_fou/status/2128897125178081544",
+    "imageUrl": "/covers/x-2128897125178081544.jpg",
+    "source": "x",
+    "sourceId": "2128897125178081544",
+    "tags": [
+      "procedural",
+      "planet",
+      "terrain",
+      "erosion"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128883296964669548",
+    "type": "shader",
+    "title": "Windtrim 的 FFT 海洋",
+    "summary": "浏览器帆船游戏里单录的海：Three.js FFT 海浪，风速决定浪高和白沫多少，落日下的海面很漂亮。免费在线玩。",
+    "url": "https://x.com/Windtrim/status/2128883296964669548",
+    "imageUrl": "/covers/x-2128883296964669548.jpg",
+    "source": "x",
+    "sourceId": "2128883296964669548",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "ocean",
+      "fft",
+      "water"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128761842671775896",
+    "type": "shader",
+    "title": "Godot 程序化原型贴图",
+    "summary": "Godot 里全程序化的原型格子贴图：图案和颜色可调，网格怎么缩放都不拉伸。拿来占位或者直接当最终美术都行。",
+    "url": "https://x.com/r4nM4_64/status/2128761842671775896",
+    "imageUrl": "/covers/x-2128761842671775896.jpg",
+    "source": "x",
+    "sourceId": "2128761842671775896",
+    "tags": [
+      "godot",
+      "procedural",
+      "texture",
+      "triplanar"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128715927973769608",
+    "type": "shader",
+    "title": "Unity 水花着色器（jettelly）",
+    "summary": "从一个简单网格开始，用 Shader Graph 塑出水花形状，再补几颗粒子，卡通水池里的喷溅就成了。",
+    "url": "https://x.com/jettelly/status/2128715927973769608",
+    "imageUrl": "/covers/x-2128715927973769608.jpg",
+    "source": "x",
+    "sourceId": "2128715927973769608",
+    "tags": [
+      "unity",
+      "shader-graph",
+      "water",
+      "splash",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128851261034315954",
+    "type": "shader",
+    "title": "外星核心神器（Jaenam97）",
+    "summary": "GLSL 片段着色器里的赛博发光石：表面是程序化分形，鼠标一碰，瓦片翘起，里面的光核漏出来。",
+    "url": "https://x.com/Jaenam97/status/2128851261034315954",
+    "imageUrl": "/covers/x-2128851261034315954.jpg",
+    "source": "x",
+    "sourceId": "2128851261034315954",
+    "tags": [
+      "glsl",
+      "fractal",
+      "procedural",
+      "interactive"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128890825694449882",
+    "type": "shader",
+    "title": "GPU 龙卷风末日（MDTools）",
+    "summary": "UE 5.9 预览版压力测试：四股龙卷风扫过 200 栋楼，最多 280 万块碎片同时在 GPU 上模拟，最后再来一颗核弹。",
+    "url": "https://x.com/alattanzio/status/2128890825694449882",
+    "imageUrl": "/covers/x-2128890825694449882.jpg",
+    "source": "x",
+    "sourceId": "2128890825694449882",
+    "tags": [
+      "ue5",
+      "gpu",
+      "destruction",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128931421804724249",
+    "type": "shader",
+    "title": "网页版 Computations（mlperego）",
+    "summary": "作者三年来每半年挑战一次，用 three.js + WebGPU 在网页里实时复刻 Maxim Zhestkov 的《Computations》：成片的蓝色粒子像潮水一样起伏。",
+    "url": "https://x.com/mlperego/status/2128931421804724249",
+    "imageUrl": "/covers/x-2128931421804724249.jpg",
+    "source": "x",
+    "sourceId": "2128931421804724249",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "particles",
+      "generative"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128699852993483208",
+    "type": "shader",
+    "title": "程序化草地小景（koguGameDev）",
+    "summary": "自己写的程序化资产放进 Three.js：开花草地、石头和远山，风吹草动的户外小景。",
+    "url": "https://x.com/koguGameDev/status/2128699852993483208",
+    "imageUrl": "/covers/x-2128699852993483208.jpg",
+    "source": "x",
+    "sourceId": "2128699852993483208",
+    "tags": [
+      "threejs",
+      "procedural",
+      "grass",
+      "foliage"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128933130480296093",
+    "type": "shader",
+    "title": "pino 的自研 WebGPU 渲染器",
+    "summary": "给 pino_the_bird 的世界自写 WebGPU 渲染器：描边、烘到三维纹理里的光照、神经压缩纹理加 AO，夜里的街角小店很有玩具感。",
+    "url": "https://x.com/3eyes_iii/status/2128933130480296093",
+    "imageUrl": "/covers/x-2128933130480296093.jpg",
+    "source": "x",
+    "sourceId": "2128933130480296093",
+    "tags": [
+      "webgpu",
+      "renderer",
+      "outline",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128867601971306720",
+    "type": "shader",
+    "title": "Godot 4 体积光尘埃",
+    "summary": "Godot 4 的丁达尔光：体积雾、穿窗的阳光阴影、转动的风扇，灰尘只在光柱里亮，屋里其他地方的环境光也能照到浮尘。",
+    "url": "https://x.com/daniel_schemann/status/2128867601971306720",
+    "imageUrl": "/covers/x-2128867601971306720.jpg",
+    "source": "x",
+    "sourceId": "2128867601971306720",
+    "tags": [
+      "godot",
+      "volumetric",
+      "god-rays",
+      "fog"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128838228627099720",
+    "type": "shader",
+    "title": "北欧森林生物群系（UE5）",
+    "summary": "UE5 北欧森林：手工资产加 PCG 系统、Nanite 植被，支持程序化植被编辑器，附一块 2×2 公里示例地图。",
+    "url": "https://x.com/kimmokaunela/status/2128838228627099720",
+    "imageUrl": "/covers/x-2128838228627099720.jpg",
+    "source": "x",
+    "sourceId": "2128838228627099720",
+    "tags": [
+      "ue5",
+      "pcg",
+      "foliage",
+      "nanite",
+      "forest"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128856303091257663",
+    "type": "shader",
+    "title": "夜间电车三版对比",
+    "summary": "同一节夜间电车车厢，左 UE 5.9 Lumen、中 Blender Cycles、右 Three.js（WebGL）。浏览器版在光感上跟得很紧。",
+    "url": "https://x.com/hayashimon1/status/2128856303091257663",
+    "imageUrl": "/covers/x-2128856303091257663.jpg",
+    "source": "x",
+    "sourceId": "2128856303091257663",
+    "tags": [
+      "threejs",
+      "ue5",
+      "blender",
+      "lighting",
+      "comparison"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128908338385883345",
+    "type": "shader",
+    "title": "WebGPU 到 RTX 的光追软体",
+    "summary": "同一套光追抽象，从 WebGPU 计算着色器一路跑到 Vulkan 原生 RTX；拿女儿的捏捏玩具做了软体模拟，彩色方块在粉紫背景里弹来弹去。",
+    "url": "https://x.com/forgeddotbuild/status/2128908338385883345",
+    "imageUrl": "/covers/x-2128908338385883345.jpg",
+    "source": "x",
+    "sourceId": "2128908338385883345",
+    "tags": [
+      "webgpu",
+      "raytracing",
+      "softbody",
+      "vulkan"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128927316247998887",
+    "type": "shader",
+    "title": "莫奈黄昏池塘（ottershrine）",
+    "summary": "受 Maxime Heckel 程序化油画着色器启发，用 WebGL2 做的循环莫奈风黄昏池塘：笔触、变化的落日光，连音效都是代码生成。",
+    "url": "https://x.com/ottershrine/status/2128927316247998887",
+    "imageUrl": "/covers/x-2128927316247998887.jpg",
+    "source": "x",
+    "sourceId": "2128927316247998887",
+    "tags": [
+      "webgl",
+      "painterly",
+      "npr",
+      "procedural"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128919768828678611",
+    "type": "shader",
+    "title": "Singularity 奇点",
+    "summary": "浏览器里放了 260 万颗星和一个黑洞：沿旋臂飞进去，看星光在黑洞旁弯成光环。Three.js + WebGL 2 实时渲染。",
+    "url": "https://x.com/xpcharan/status/2128919768828678611",
+    "imageUrl": "/covers/x-2128919768828678611.jpg",
+    "source": "x",
+    "sourceId": "2128919768828678611",
+    "tags": [
+      "threejs",
+      "webgl",
+      "galaxy",
+      "black-hole"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128865897699856617",
+    "type": "shader",
+    "title": "佛罗里达高脚屋（程序化）",
+    "summary": "浏览器里从零搭的佛州群岛高脚屋：外墙、锈迹、防水布、棕榈和海水全是程序化生成，每个模块不超过 5 千面。three.js 实时渲染。",
+    "url": "https://x.com/BiOne_98/status/2128865897699856617",
+    "imageUrl": "/covers/x-2128865897699856617.jpg",
+    "source": "x",
+    "sourceId": "2128865897699856617",
+    "tags": [
+      "threejs",
+      "procedural",
+      "techart",
+      "environment"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128939752649072926",
+    "type": "shader",
+    "title": "穆尔特岛风暴（filipz）",
+    "summary": "three.js 做的克罗地亚穆尔特岛：黄昏的海面、远山和雷暴，闪电通过 API 同步地球另一边的真实雷电，还能拍照。",
+    "url": "https://x.com/filipz/status/2128939752649072926",
+    "imageUrl": "/covers/x-2128939752649072926.jpg",
+    "source": "x",
+    "sourceId": "2128939752649072926",
+    "tags": [
+      "threejs",
+      "island",
+      "storm",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128897118970503672",
+    "type": "shader",
+    "title": "形状里的小星系（Unity）",
+    "summary": "Fikret Yiğit Kızılarslan 在 Unity 里把一团星系塞进三个几何体内部，转起来像透过窗户看宇宙。",
+    "url": "https://x.com/jettelly/status/2128897118970503672",
+    "imageUrl": "/covers/x-2128897118970503672.jpg",
+    "source": "x",
+    "sourceId": "2128897118970503672",
+    "tags": [
+      "unity",
+      "shader",
+      "galaxy",
+      "parallax"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128671521799561629",
+    "type": "shader",
+    "title": "Godot 全息贴纸",
+    "summary": "Godot 着色器做的镭射贴纸：随视角流动的虹彩光带，贴纸边缘还会翘起来。",
+    "url": "https://x.com/ad_astra_saturn/status/2128671521799561629",
+    "imageUrl": "/covers/x-2128671521799561629.jpg",
+    "source": "x",
+    "sourceId": "2128671521799561629",
+    "tags": [
+      "godot",
+      "iridescent",
+      "holographic",
+      "shader"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128785536118853858",
+    "type": "shader",
+    "title": "雨夜涩谷",
+    "summary": "参考涩谷实景照片、OpenStreetMap 和 PLATEAU 城市模型，用 Three.js 搭的三维街景；自写 GLSL 做雨丝、积水倒影和闪电，运镜用了滑动变焦。",
+    "url": "https://x.com/Jiulinghou92/status/2128785536118853858",
+    "imageUrl": "/covers/x-2128785536118853858.jpg",
+    "source": "x",
+    "sourceId": "2128785536118853858",
+    "tags": [
+      "threejs",
+      "glsl",
+      "rain",
+      "city",
+      "reflections"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128833061169328142",
+    "type": "shader",
+    "title": "Oceanis 2027 程序化星球海洋",
+    "summary": "ARTnGAME 把 Oceanis 2027 海洋和 InfiniGRASS 实例化草接进 ORION 程序化星球：从海面低空掠过，浪和远岸都在算。Unity 资产。",
+    "url": "https://x.com/ARTnGAME/status/2128833061169328142",
+    "imageUrl": "/covers/x-2128833061169328142.jpg",
+    "source": "x",
+    "sourceId": "2128833061169328142",
+    "tags": [
+      "unity",
+      "ocean",
+      "procedural",
+      "planet"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128776758937653652",
+    "type": "shader",
+    "title": "室内泳池焦散（vidar）",
+    "summary": "冬日阳光照进室内泳池：打开焦散层，池底瓷砖就铺满流动的光带。用的是从三个方向投射的程序化图案，不是真的折射，左右对比讲得很清楚。",
+    "url": "https://x.com/vidar_0208/status/2128776758937653652",
+    "imageUrl": "/covers/x-2128776758937653652.jpg",
+    "source": "x",
+    "sourceId": "2128776758937653652",
+    "tags": [
+      "caustics",
+      "water",
+      "lighting",
+      "techart"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128851858563178692",
+    "type": "shader",
+    "title": "清漆层双高光（vidar）",
+    "summary": "左边单层光泽，右边再加一层透明清漆：第二个高光瓣 IOR 1.5，掠射角最明显，像漆木、车漆和圣诞彩球。",
+    "url": "https://x.com/vidar_0208/status/2128851858563178692",
+    "imageUrl": "/covers/x-2128851858563178692.jpg",
+    "source": "x",
+    "sourceId": "2128851858563178692",
+    "tags": [
+      "clearcoat",
+      "car-paint",
+      "pbr",
+      "techart"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128910000785653822",
+    "type": "shader",
+    "title": "three.js 冰球着色器",
+    "summary": "three.js 冰材质：雪地里一颗冰球，内部有裂纹和折射，带调参面板。",
+    "url": "https://x.com/AbdulGafir63276/status/2128910000785653822",
+    "imageUrl": "/covers/x-2128910000785653822.jpg",
+    "source": "x",
+    "sourceId": "2128910000785653822",
+    "tags": [
+      "threejs",
+      "ice",
+      "refraction",
+      "shader"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128844268580065355",
+    "type": "shader",
+    "title": "three.js 微缩泳池",
+    "summary": "一座小方块泳池：水面的光纹在石头上晃，隔着玻璃墙能看到上面的秋千荡过去。场景和配色是美术做的，水着色器由 AI 协助完成。",
+    "url": "https://x.com/learnwithcheer/status/2128844268580065355",
+    "imageUrl": "/covers/x-2128844268580065355.jpg",
+    "source": "x",
+    "sourceId": "2128844268580065355",
+    "tags": [
+      "threejs",
+      "water",
+      "caustics",
+      "diorama"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128998594736787946",
+    "type": "shader",
+    "title": "捕蛾的圆网蛛（WebGPU）",
+    "summary": "three.js + WebGPU 的特写：一只圆网蛛在网上捕飞蛾，蛛丝反光，身体和腿都是程序化动画。",
+    "url": "https://x.com/KarimBeyrouti/status/2128998594736787946",
+    "imageUrl": "/covers/x-2128998594736787946.jpg",
+    "source": "x",
+    "sourceId": "2128998594736787946",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "procedural-animation",
+      "creature"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128867381300887900",
+    "type": "shader",
+    "title": "网页茶角（manuelannabring）",
+    "summary": "小小一角茶室：自写着色器的蒸汽、四种茶、清晨和傍晚两种光，玩具感很强。three.js + R3F。",
+    "url": "https://x.com/manuelannabring/status/2128867381300887900",
+    "imageUrl": "/covers/x-2128867381300887900.jpg",
+    "source": "x",
+    "sourceId": "2128867381300887900",
+    "tags": [
+      "threejs",
+      "r3f",
+      "steam",
+      "cozy",
+      "diorama"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "x-2128673634495742055",
+    "type": "shader",
+    "title": "Hongdeng 红灯",
+    "summary": "可以走进去的 three.js 夜景：红灯笼和天灯、石阶牌坊、香炉大钟、金佛大殿，再走云海上的绳桥到亮灯的塔。先画水彩概念稿，再用 AI 生成和调整。",
+    "url": "https://x.com/moumoubin_inx/status/2128673634495742055",
+    "imageUrl": "/covers/x-2128673634495742055.jpg",
+    "source": "x",
+    "sourceId": "2128673634495742055",
+    "tags": [
+      "threejs",
+      "webgl",
+      "lanterns",
+      "temple",
+      "night"
+    ],
+    "collectedAt": "2026-12-05"
+  },
+  {
+    "id": "steam-5624330",
+    "type": "game",
+    "title": "Accordspire 和约尖塔",
+    "summary": "白天采集、修复废弃要塞，和人类、矮人、精灵结盟；日落钟响，兽潮攻城。三维要塞建造加守城，最多 3 人合作。Steam 12 月 4 日发售，$6.39。",
+    "url": "https://store.steampowered.com/app/5624330/",
+    "imageUrl": "/covers/steam-5624330.jpg",
+    "source": "steam",
+    "sourceId": "5624330",
+    "tags": [
+      "fortress",
+      "base-building",
+      "siege",
+      "coop",
+      "steam",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-4972420",
+    "type": "game",
+    "title": "Zaman 时代",
+    "summary": "卡牌驱动的快节奏 4X：六边形地图上建城、研究科技、带领袖上阵，一局打得很短。三维城市带黄金时刻的光。Steam 抢先体验 12 月 4 日上线，$14.99。",
+    "url": "https://store.steampowered.com/app/4972420/",
+    "imageUrl": "/covers/steam-4972420.jpg",
+    "source": "steam",
+    "sourceId": "4972420",
+    "tags": [
+      "4x",
+      "hex-grid",
+      "cards",
+      "strategy",
+      "steam",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-5315500",
+    "type": "game",
+    "title": "Frostwake: The Last Ember 霜醒：最后的余烬",
+    "summary": "冰原上的生存城建：守住大熔炉，给最后的人类供吃供住、定法律，冰雪消融时还要守住城墙。Steam 12 月 4 日发售，$4.99。",
+    "url": "https://store.steampowered.com/app/5315500/",
+    "imageUrl": "/covers/steam-5315500.jpg",
+    "source": "steam",
+    "sourceId": "5315500",
+    "tags": [
+      "survival",
+      "city-builder",
+      "frost",
+      "laws",
+      "steam",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-4834790",
+    "type": "game",
+    "title": "Theocracy 神权",
+    "summary": "一百年内统一阿兹特克部落、迎战西班牙入侵：RTS、大战略和城建混在一起，发展城镇、练兵、施法、征服行省。Steam，$9.99。",
+    "url": "https://store.steampowered.com/app/4834790/",
+    "imageUrl": "/covers/steam-4834790.jpg",
+    "source": "steam",
+    "sourceId": "4834790",
+    "tags": [
+      "rts",
+      "grand-strategy",
+      "aztec",
+      "city-building",
+      "steam",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "steam-5582390",
+    "type": "game",
+    "title": "Dynasty Divided 三国裂土",
+    "summary": "公元 190 至 208 年的东汉末：治理城池、征枪兵弓骑和投石车，结盟再背叛；回合制大战略加六边形战术会战。Steam 抢先体验，$9.99。",
+    "url": "https://store.steampowered.com/app/5582390/",
+    "imageUrl": "/covers/steam-5582390.jpg",
+    "source": "steam",
+    "sourceId": "5582390",
+    "tags": [
+      "three-kingdoms",
+      "grand-strategy",
+      "hex-battles",
+      "cavalry",
+      "steam",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-battlecouchstudio-potato-demo",
+    "type": "game",
+    "title": "Longbows & Potatoes 长弓与土豆",
+    "summary": "三维中世纪 RTS：雪原上筑起木墙基地，长弓兵和土豆大军对阵，带点幽默的攻城战。试玩免费（Windows）。",
+    "url": "https://battlecouchstudio.itch.io/potato-demo",
+    "imageUrl": "/covers/itch-battlecouchstudio-potato-demo.jpg",
+    "source": "itch",
+    "sourceId": "battlecouchstudio-potato-demo",
+    "tags": [
+      "rts",
+      "medieval",
+      "base-building",
+      "3d",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-csluikidikilest-army-rush",
+    "type": "game",
+    "title": "Army Rush 军队冲锋",
+    "summary": "六边形格子上的低多边形中世纪 RTS：先建城堡，再练兵夺回王冠。地块和小城像玩具一样。免费。",
+    "url": "https://csluikidikilest.itch.io/army-rush",
+    "imageUrl": "/covers/itch-csluikidikilest-army-rush.jpg",
+    "source": "itch",
+    "sourceId": "csluikidikilest-army-rush",
+    "tags": [
+      "rts",
+      "hex-grid",
+      "medieval",
+      "low-poly",
+      "city-builder",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-esquireqq-drone-command-tactical",
+    "type": "game",
+    "title": "Drone Command: Tactical 无人机指挥",
+    "summary": "透过侦察无人机指挥小队：雪地战场上的士兵会自己找掩体、自己判断，你只下战术命令。实时战术试玩，免费。",
+    "url": "https://esquireqq.itch.io/drone-command-tactical",
+    "imageUrl": "/covers/itch-esquireqq-drone-command-tactical.jpg",
+    "source": "itch",
+    "sourceId": "esquireqq-drone-command-tactical",
+    "tags": [
+      "rts",
+      "tactical",
+      "drone",
+      "war",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-phalanxtactical-ratnik",
+    "type": "game",
+    "title": "Ratnik 勇士",
+    "summary": "中世纪军队自动战斗：先编军、摆阵、定计划，然后看三维战场上的混战自己打完。$4.99。",
+    "url": "https://phalanxtactical.itch.io/ratnik",
+    "imageUrl": "/covers/itch-phalanxtactical-ratnik.jpg",
+    "source": "itch",
+    "sourceId": "phalanxtactical-ratnik",
+    "tags": [
+      "medieval",
+      "army",
+      "auto-battle",
+      "tactics",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-marto911-eden-new-civilization",
+    "type": "game",
+    "title": "EDEN: Rise of a New Civilization 伊甸：新文明崛起",
+    "summary": "把一颗死星改造成活的世界：殖民地建造加策略，楼群和管道在网格上一点点长出来。浏览器免费玩，西英双语。",
+    "url": "https://marto911.itch.io/eden-new-civilization",
+    "imageUrl": "/covers/itch-marto911-eden-new-civilization.jpg",
+    "source": "itch",
+    "sourceId": "marto911-eden-new-civilization",
+    "tags": [
+      "colony-sim",
+      "terraforming",
+      "city-builder",
+      "strategy",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-nextfoundry-iron-war",
+    "type": "game",
+    "title": "Iron War 钢铁战争",
+    "summary": "免费的现代战争 RTS：建基地、出兵、按兵种克制打，三维战场上的爆炸烟雾很足。浏览器可玩。",
+    "url": "https://nextfoundry.itch.io/iron-war",
+    "imageUrl": "/covers/itch-nextfoundry-iron-war.jpg",
+    "source": "itch",
+    "sourceId": "nextfoundry-iron-war",
+    "tags": [
+      "rts",
+      "base-building",
+      "modern-war",
+      "browser",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-sandreign-sandreign",
+    "type": "game",
+    "title": "SANDREIGN 沙之统治",
+    "summary": "浏览器多人 RTS：在三维沙漠里建基地、拉部队，和别人实时对战。免费。",
+    "url": "https://sandreign.itch.io/sandreign",
+    "imageUrl": "/covers/itch-sandreign-sandreign.jpg",
+    "source": "itch",
+    "sourceId": "sandreign-sandreign",
+    "tags": [
+      "rts",
+      "multiplayer",
+      "desert",
+      "browser",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-lanouxcompagnie-ski-resort-rising",
+    "type": "game",
+    "title": "Ski Resort Rising 滑雪场崛起",
+    "summary": "低多边形雪山经营：自己画雪道、架缆车、平衡预算，让滑雪客开心。小木屋村落挤在山脚。免费（开发中）。",
+    "url": "https://lanouxcompagnie.itch.io/ski-resort-rising",
+    "imageUrl": "/covers/itch-lanouxcompagnie-ski-resort-rising.jpg",
+    "source": "itch",
+    "sourceId": "lanouxcompagnie-ski-resort-rising",
+    "tags": [
+      "tycoon",
+      "management",
+      "low-poly",
+      "ski",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-varunest-paperplane",
+    "type": "game",
+    "title": "Paper Plane 纸飞机",
+    "summary": "three.js 程序化城市：在黄金时刻的城市上空开一架纸飞机，把一封情书送到。暖光和楼群都很柔。浏览器免费。",
+    "url": "https://varunest.itch.io/paperplane",
+    "imageUrl": "/covers/itch-varunest-paperplane.jpg",
+    "source": "itch",
+    "sourceId": "varunest-paperplane",
+    "tags": [
+      "threejs",
+      "procedural",
+      "golden-hour",
+      "flight",
+      "itch",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-05",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
     "id": "itch-jebu33-medieval-town-mega-pack",
     "type": "inspiration",
     "title": "中世纪城镇大包",
