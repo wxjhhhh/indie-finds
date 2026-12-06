@@ -1,5 +1,1002 @@
 [
   {
+    "id": "x-2129111134703964388",
+    "type": "game",
+    "title": "Cold Command 冷酷指挥",
+    "summary": "Godot 做的 3D 合成兵种 RTS（iPhone/iPad，离线无广告）：在沙漠地图上指挥坦克、武装直升机、飞艇、机甲和步兵，还能随时“跳进”任何一个单位用第一人称开打。X 帖子。",
+    "url": "https://x.com/RealSTAuthor/status/2129111134703964388",
+    "imageUrl": "/covers/x-2129111134703964388.jpg",
+    "source": "x",
+    "sourceId": "2129111134703964388",
+    "tags": [
+      "rts",
+      "godot",
+      "combined-arms",
+      "mobile",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2129226790669619211",
+    "type": "game",
+    "title": "三千士兵大会战（meowthology_SG）",
+    "summary": "three.js 里跑 60 帧：三千名士兵两军对冲，然后一只怪物砸进战场中央；狮鹫骑手端着长枪直插阵线。中世纪大规模会战的味道很足。X 帖子。",
+    "url": "https://x.com/meowthology_SG/status/2129226790669619211",
+    "imageUrl": "/covers/x-2129226790669619211.jpg",
+    "source": "x",
+    "sourceId": "2129226790669619211",
+    "tags": [
+      "medieval",
+      "mass-battle",
+      "threejs",
+      "griffin",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2129129318244626613",
+    "type": "game",
+    "title": "90 年代风格浏览器 RTS（YayDadsHome）",
+    "summary": "免费的浏览器 RTS，89MB，three.js 做的等距雪地战场：基地、建筑、单位都是 90 年代即时战略的样子。Alpha 阶段，开发者正在收反馈。X 帖子。",
+    "url": "https://x.com/YayDadsHome/status/2129129318244626613",
+    "imageUrl": "/covers/x-2129129318244626613.jpg",
+    "source": "x",
+    "sourceId": "2129129318244626613",
+    "tags": [
+      "rts",
+      "threejs",
+      "browser",
+      "retro",
+      "base-building",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2129218855499440213",
+    "type": "game",
+    "title": "Ashi Plays Bazaar 阿希开市集",
+    "summary": "温馨的 3D 集市经营：摆摊、称重、验苹果、招待顾客，用 Google Pillowfort 做、Godot 导出。开发者放了 Mac mini 上六个顾客的实机录像。X 帖子。",
+    "url": "https://x.com/SlimShady2000MF/status/2129218855499440213",
+    "imageUrl": "/covers/x-2129218855499440213.jpg",
+    "source": "x",
+    "sourceId": "2129218855499440213",
+    "tags": [
+      "tycoon",
+      "market",
+      "godot",
+      "cozy",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129196392539377665",
+    "type": "game",
+    "title": "程序化地图上的村落选址（crapthings）",
+    "summary": "three.js 的 48×48 公里地形图：保留河流和海岸，削平三块空地，沿空地边缘布村，再把村门连成路。像在给殖民地做选址规划。X 帖子。",
+    "url": "https://x.com/crapthings/status/2129196392539377665",
+    "imageUrl": "/covers/x-2129196392539377665.jpg",
+    "source": "x",
+    "sourceId": "2129196392539377665",
+    "tags": [
+      "procedural",
+      "settlement",
+      "map",
+      "threejs",
+      "strategy",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129313146540085631",
+    "type": "game",
+    "title": "不用物理的活体体素岛（ottershrine）",
+    "summary": "未公布的等距体素游戏：鸭子游泳、羊吃草、蝴蝶飞，全不靠碰撞体，用五个小循环让静止的体素世界“活”起来，作者在回复里讲了做法。X 帖子。",
+    "url": "https://x.com/ottershrine/status/2129313146540085631",
+    "imageUrl": "/covers/x-2129313146540085631.jpg",
+    "source": "x",
+    "sourceId": "2129313146540085631",
+    "tags": [
+      "voxel",
+      "isometric",
+      "ambient-life",
+      "devlog",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129327666901758329",
+    "type": "game",
+    "title": "魔鬼鱼飞越海面（Vexo200，Godot）",
+    "summary": "“一个 Claude 每天做一步”的第一天：骑着魔鬼鱼掠过海面、潜入水下再冲出水面飞向天空。魔鬼鱼、海、珊瑚礁、鱼群和水花全是 3408 行代码生成，没用 Blender。X 帖子。",
+    "url": "https://x.com/Vexo200/status/2129327666901758329",
+    "imageUrl": "/covers/x-2129327666901758329.jpg",
+    "source": "x",
+    "sourceId": "2129327666901758329",
+    "tags": [
+      "godot",
+      "procedural",
+      "ocean",
+      "code-art",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129189432964088052",
+    "type": "game",
+    "title": "Lone Road 孤路",
+    "summary": "浏览器驾驶模拟，纯 WebGL + three.js，不用引擎：用真实 AWS 10 米高程和 Overture 路网建筑，从摩押到纪念碑谷 127×234 公里分块流式加载，有体积云和实时天气。可游玩。X 帖子。",
+    "url": "https://x.com/HelloMjp/status/2129189432964088052",
+    "imageUrl": "/covers/x-2129189432964088052.jpg",
+    "source": "x",
+    "sourceId": "2129189432964088052",
+    "tags": [
+      "threejs",
+      "driving",
+      "open-world",
+      "real-data",
+      "browser",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129279444074614792",
+    "type": "game",
+    "title": "three.js 冲浪游戏（abduzeedo）",
+    "summary": "可以在像素风和《塞尔达：王国之泪》式手绘赛璐璐之间切换：三段式卡通着色、日光侧暖色边缘光、反向外壳描边；骑手是骨骼模型，两段 IK 程序化驱动。X 帖子。",
+    "url": "https://x.com/abduzeedo/status/2129279444074614792",
+    "imageUrl": "/covers/x-2129279444074614792.jpg",
+    "source": "x",
+    "sourceId": "2129279444074614792",
+    "tags": [
+      "threejs",
+      "npr",
+      "toon",
+      "surfing",
+      "devlog",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129322252332404863",
+    "type": "game",
+    "title": "Trail Floats 单轮野道",
+    "summary": "即将免费发布的浏览器游戏：骑单轮电动板穿过松林和湖岸小路，three.js 做的。画面里林子的光影很舒服。X 帖子。",
+    "url": "https://x.com/TheScoot68/status/2129322252332404863",
+    "imageUrl": "/covers/x-2129322252332404863.jpg",
+    "source": "x",
+    "sourceId": "2129322252332404863",
+    "tags": [
+      "threejs",
+      "onewheel",
+      "forest",
+      "browser",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129202220453499071",
+    "type": "game",
+    "title": "Project K 无限程序化宇宙（Godot）",
+    "summary": "curtisjamesholt 的 Godot 项目：无限的程序化宇宙，月面上看地球。Demo 对 Patreon Silver 以上开放。X 帖子。",
+    "url": "https://x.com/curtisjamesholt/status/2129202220453499071",
+    "imageUrl": "/covers/x-2129202220453499071.jpg",
+    "source": "x",
+    "sourceId": "2129202220453499071",
+    "tags": [
+      "godot",
+      "procedural",
+      "space",
+      "universe",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129143774949294147",
+    "type": "game",
+    "title": "Zarevlia FPV",
+    "summary": "开源的写实 FPV 无人机模拟器（v0.1）：你是操作员，戴着护目镜拿遥控器，旁边有地面站；无人机是刚体，不是跟着鼠标走的相机。虚构战区的真实地形。X 帖子。",
+    "url": "https://x.com/Antonio__Capone/status/2129143774949294147",
+    "imageUrl": "/covers/x-2129143774949294147.jpg",
+    "source": "x",
+    "sourceId": "2129143774949294147",
+    "tags": [
+      "simulation",
+      "drone",
+      "open-source",
+      "physics",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129304809081626661",
+    "type": "game",
+    "title": "The Ninth Vigil 第九守夜",
+    "summary": "浏览器等距动作 RPG，three.js 在运行时生成全部贴图、网格、骨骼、动画和声音：没有图片、模型和音频文件。程序化地形和哥特地穴，带多阶段 Boss。X 帖子。",
+    "url": "https://x.com/dextune/status/2129304809081626661",
+    "imageUrl": "/covers/x-2129304809081626661.jpg",
+    "source": "x",
+    "sourceId": "2129304809081626661",
+    "tags": [
+      "threejs",
+      "procedural",
+      "isometric",
+      "rpg",
+      "browser",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129197291051348043",
+    "type": "shader",
+    "title": "动漫冲击帧（namutree_04）",
+    "summary": "用 shader 加粒子系统程序化做的动漫“冲击帧”：不用手绘，哪里受击就从哪里炸出一帧黑白定格。Unity。X 帖子。",
+    "url": "https://x.com/unity3dvfx/status/2129197291051348043",
+    "imageUrl": "/covers/x-2129197291051348043.jpg",
+    "source": "x",
+    "sourceId": "2129197291051348043",
+    "tags": [
+      "unity",
+      "shader",
+      "anime",
+      "impact-frame",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129221760520208679",
+    "type": "shader",
+    "title": "北欧森林群落（UE5）",
+    "summary": "UE5 的手工资产加 PCG 程序化植被、Nanite 树叶，附 2×2 公里示例世界；阳光穿过松林的雾气很柔。X 帖子。",
+    "url": "https://x.com/kimmokaunela/status/2129221760520208679",
+    "imageUrl": "/covers/x-2129221760520208679.jpg",
+    "source": "x",
+    "sourceId": "2129221760520208679",
+    "tags": [
+      "ue5",
+      "pcg",
+      "nanite",
+      "foliage",
+      "forest"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129307414822269034",
+    "type": "shader",
+    "title": "Godot 里的反光与灯光（heynedim）",
+    "summary": "昏暗仓库里一盏日光灯，墙面和地面的反光很实：Godot 里的光照和反射效果，开发日志。X 帖子。",
+    "url": "https://x.com/heynedim/status/2129307414822269034",
+    "imageUrl": "/covers/x-2129307414822269034.jpg",
+    "source": "x",
+    "sourceId": "2129307414822269034",
+    "tags": [
+      "godot",
+      "lighting",
+      "reflections",
+      "devlog"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129138713556926514",
+    "type": "shader",
+    "title": "月焰咒语（Godot Shaders Bible）",
+    "summary": "一叠平面片，靠 Voronoi 噪声加叠加混合，就烧出一团蓝白的月光火焰。Godot。X 帖子。",
+    "url": "https://x.com/jettelly/status/2129138713556926514",
+    "imageUrl": "/covers/x-2129138713556926514.jpg",
+    "source": "x",
+    "sourceId": "2129138713556926514",
+    "tags": [
+      "godot",
+      "shader",
+      "voronoi",
+      "vfx",
+      "fire"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129121141843194125",
+    "type": "shader",
+    "title": "瓶中天气（sunset_evm）",
+    "summary": "软木塞玻璃瓶里的一个小天气循环：日出、凝露、云、雨、蕨类舒展、彩虹。纯程序化 three.js + GLSL + Web Audio。X 帖子。",
+    "url": "https://x.com/sunset_evm/status/2129121141843194125",
+    "imageUrl": "/covers/x-2129121141843194125.jpg",
+    "source": "x",
+    "sourceId": "2129121141843194125",
+    "tags": [
+      "threejs",
+      "glsl",
+      "procedural",
+      "weather",
+      "glass"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129168928639234510",
+    "type": "shader",
+    "title": "Shader Graph 电弧闪电",
+    "summary": "先在 Shader Graph 里用一条动画曲线，再叠两条，就做出一道会扭动的绿色闪电。Unity。X 帖子。",
+    "url": "https://x.com/jettelly/status/2129168928639234510",
+    "imageUrl": "/covers/x-2129168928639234510.jpg",
+    "source": "x",
+    "sourceId": "2129168928639234510",
+    "tags": [
+      "unity",
+      "shader-graph",
+      "lightning",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129229988725678100",
+    "type": "shader",
+    "title": "PotaToon 毛发 shader 预告",
+    "summary": "PotaToon 的毛发 shader 抢先看：卡通角色的头发有厚度，不是一张平片。Unity 卡通渲染。X 帖子。",
+    "url": "https://x.com/POTA_Toon_/status/2129229988725678100",
+    "imageUrl": "/covers/x-2129229988725678100.jpg",
+    "source": "x",
+    "sourceId": "2129229988725678100",
+    "tags": [
+      "unity",
+      "npr",
+      "toon",
+      "hair",
+      "shader"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129199121655574847",
+    "type": "shader",
+    "title": "浇水长草（geokam）",
+    "summary": "往沙地上浇水，哪里湿了哪里就长出草：靠地形遮罩告诉 shader 草该长在哪。Unity。X 帖子。",
+    "url": "https://x.com/jettelly/status/2129199121655574847",
+    "imageUrl": "/covers/x-2129199121655574847.jpg",
+    "source": "x",
+    "sourceId": "2129199121655574847",
+    "tags": [
+      "unity",
+      "shader",
+      "grass",
+      "terrain-mask"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129289708790489468",
+    "type": "shader",
+    "title": "方块水纹（Delaney Kreidler）",
+    "summary": "用 Voronoi 噪声做出方格状的水面涟漪，低多边形岛屿和木头浮在上面，很像手工模型。Unity。X 帖子。",
+    "url": "https://x.com/jettelly/status/2129289708790489468",
+    "imageUrl": "/covers/x-2129289708790489468.jpg",
+    "source": "x",
+    "sourceId": "2129289708790489468",
+    "tags": [
+      "unity",
+      "water",
+      "voronoi",
+      "low-poly",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129214816422175146",
+    "type": "shader",
+    "title": "一步步叠出 PS1 画面（vidar_0208）",
+    "summary": "把“怀旧主机味”拆成五个硬件限制：顶点吸附、仿射贴图扭曲、15 位色、320×240 缓冲……画面右半边逐个打开，对比夜路。X 帖子。",
+    "url": "https://x.com/vidar_0208/status/2129214816422175146",
+    "imageUrl": "/covers/x-2129214816422175146.jpg",
+    "source": "x",
+    "sourceId": "2129214816422175146",
+    "tags": [
+      "psx",
+      "retro",
+      "shader",
+      "tutorial"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129290259477180732",
+    "type": "shader",
+    "title": "峡谷里的光线反弹（vidar_0208）",
+    "summary": "窄缝峡谷里阳光几乎照不到底，是在墙与墙之间一次次反弹、越来越红才到地面。作者按顶点烘焙了辐射度（参考 mrdoob 的 Erosion），左右对比天空光与反弹光。X 帖子。",
+    "url": "https://x.com/vidar_0208/status/2129290259477180732",
+    "imageUrl": "/covers/x-2129290259477180732.jpg",
+    "source": "x",
+    "sourceId": "2129290259477180732",
+    "tags": [
+      "radiosity",
+      "gi",
+      "threejs",
+      "terrain",
+      "lighting"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129229322581922025",
+    "type": "shader",
+    "title": "Unity 火球与火星（Ovidiu Vladut）",
+    "summary": "火球核心是滚动贴图，命中时另有一层扭曲 shader，撞击后迸出一阵火星。Unity VFX。X 帖子。",
+    "url": "https://x.com/jettelly/status/2129229322581922025",
+    "imageUrl": "/covers/x-2129229322581922025.jpg",
+    "source": "x",
+    "sourceId": "2129229322581922025",
+    "tags": [
+      "unity",
+      "vfx",
+      "fireball",
+      "distortion"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129342907476050176",
+    "type": "shader",
+    "title": "Oceanis 2027：程序化星球上的海与云",
+    "summary": "把 Oceanis 海洋、Sky Master 体积云和 InfiniGRASS 草实例化器套到程序化行星 ORION 上，还加了曲面细分做近地表细节。Unity。X 帖子（附折扣广告）。",
+    "url": "https://x.com/ARTnGAME/status/2129342907476050176",
+    "imageUrl": "/covers/x-2129342907476050176.jpg",
+    "source": "x",
+    "sourceId": "2129342907476050176",
+    "tags": [
+      "unity",
+      "ocean",
+      "volumetric-clouds",
+      "procedural-planet"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129271084465680778",
+    "type": "shader",
+    "title": "威士忌里的一滴水（feedfolioapp）",
+    "summary": "一杯单一麦芽，滴两滴水，两滴水相遇后慢慢旋开的那圈纹路。浏览器实时 three.js，源码开放可 remix。X 帖子。",
+    "url": "https://x.com/feedfolioapp/status/2129271084465680778",
+    "imageUrl": "/covers/x-2129271084465680778.jpg",
+    "source": "x",
+    "sourceId": "2129271084465680778",
+    "tags": [
+      "threejs",
+      "webgl",
+      "fluid",
+      "liquid",
+      "open-source"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129252465912451350",
+    "type": "shader",
+    "title": "宫岛黄昏（feedfolioapp）",
+    "summary": "黄昏的宫岛：一条小船划过海湾，严岛神社的鸟居在潮水里泛起倒影。十二秒 three.js 动画。X 帖子。",
+    "url": "https://x.com/feedfolioapp/status/2129252465912451350",
+    "imageUrl": "/covers/x-2129252465912451350.jpg",
+    "source": "x",
+    "sourceId": "2129252465912451350",
+    "tags": [
+      "threejs",
+      "webgl",
+      "water",
+      "dusk"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129352632288305296",
+    "type": "shader",
+    "title": "让莫奈活起来（uberefurgem）",
+    "summary": "three.js + WebGL shader 把莫奈的画变成会动的风景，画面里的闪光是 Claude 在实时改代码。X 帖子。",
+    "url": "https://x.com/uberefurgem/status/2129352632288305296",
+    "imageUrl": "/covers/x-2129352632288305296.jpg",
+    "source": "x",
+    "sourceId": "2129352632288305296",
+    "tags": [
+      "threejs",
+      "webgl",
+      "painterly",
+      "shader"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129259784419647591",
+    "type": "shader",
+    "title": "撞击碎裂（Leon_Twemlow）",
+    "summary": "碎片数量、噪声、爆炸力和速度继承都能调；碎片靠物理驱动，所以自然地飞散。Unity 程序化。X 帖子。",
+    "url": "https://x.com/Leon_Twemlow/status/2129259784419647591",
+    "imageUrl": "/covers/x-2129259784419647591.jpg",
+    "source": "x",
+    "sourceId": "2129259784419647591",
+    "tags": [
+      "unity",
+      "procedural",
+      "destruction",
+      "physics"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129323597235921229",
+    "type": "shader",
+    "title": "WebGPU 布料 T 台（XAFODIAN）",
+    "summary": "隐形模特走 T 台，实时 WebGPU 布料：6.2 万多模拟顶点、GPU 空间哈希自碰撞、哑光和图案的程序化面料，还能用碰撞球切开。浏览器里实时跑。X 帖子。",
+    "url": "https://x.com/XAFODIAN/status/2129323597235921229",
+    "imageUrl": "/covers/x-2129323597235921229.jpg",
+    "source": "x",
+    "sourceId": "2129323597235921229",
+    "tags": [
+      "webgpu",
+      "cloth",
+      "simulation",
+      "gpu"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129319914272067860",
+    "type": "shader",
+    "title": "无尽蒸汽火车（Prasenjit Nayak）",
+    "summary": "浏览器里一趟没有终点的蒸汽火车旅程，three.js 跑在 WebGPU 上：地形、树、蒸汽、天空乃至声音全是代码，没有图片和模型。X 帖子。",
+    "url": "https://x.com/fixedseed/status/2129319914272067860",
+    "imageUrl": "/covers/x-2129319914272067860.jpg",
+    "source": "x",
+    "sourceId": "2129319914272067860",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "procedural",
+      "train"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129082943121617315",
+    "type": "shader",
+    "title": "Sentinel Eye 哨兵之眼",
+    "summary": "three.js + WebGPU 艺术项目：一只机械眼在仪表盘光环里转动，不同颜色的光点绕着虹膜扫。X 帖子。",
+    "url": "https://x.com/jameskharwood2/status/2129082943121617315",
+    "imageUrl": "/covers/x-2129082943121617315.jpg",
+    "source": "x",
+    "sourceId": "2129082943121617315",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "art",
+      "sci-fi"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "x-2129037713081012512",
+    "type": "shader",
+    "title": "Hillside Days 山坡日常（LanCodevex）",
+    "summary": "可交互的三维悬浮小岛：红瓦木屋、风车、大树、菜畦。可以从早晨光调到萤火虫的星夜，点开藏着的明信片。three.js。X 帖子。",
+    "url": "https://x.com/LanCodevex/status/2129037713081012512",
+    "imageUrl": "/covers/x-2129037713081012512.jpg",
+    "source": "x",
+    "sourceId": "2129037713081012512",
+    "tags": [
+      "threejs",
+      "diorama",
+      "day-night",
+      "cozy"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "steam-5518170",
+    "type": "game",
+    "title": "Hold Then Break: Tanks on the Rhine, 1985 守住，然后击溃：1985 莱茵河坦克战",
+    "summary": "你指挥人数处于劣势的英军战斗群：酋长式坦克守河线，鹞式从林中隐蔽点出击，火炮打碎苏军攻势。手工制作的冷战 RTS，雪地城镇和河谷都是三维。Steam 12 月 5 日发售，$4.99。",
+    "url": "https://store.steampowered.com/app/5518170/",
+    "imageUrl": "/covers/steam-5518170.jpg",
+    "source": "steam",
+    "sourceId": "5518170",
+    "tags": [
+      "rts",
+      "cold-war",
+      "tanks",
+      "wargame",
+      "steam",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "steam-5127260",
+    "type": "game",
+    "title": "Salt of the Earth 大地之盐",
+    "summary": "等距的中世纪城建：从几间破屋把一座庄园养成集镇，居民吃得上饭、喝得上水、有服务才会升级住宅；入冬前要囤粮，后来还要建塔挡住放火的劫掠者。Steam 11 月 19 日发售，$4.99。",
+    "url": "https://store.steampowered.com/app/5127260/",
+    "imageUrl": "/covers/steam-5127260.jpg",
+    "source": "steam",
+    "sourceId": "5127260",
+    "tags": [
+      "city-builder",
+      "medieval",
+      "isometric",
+      "survival",
+      "steam",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-3193990",
+    "type": "game",
+    "title": "Trading Kingdom 贸易王国",
+    "summary": "15 世纪威尼斯：从种地农夫做到大商人，和对手商人抢市场、扩势力；第三人称走在乡间土路和集市里。Steam 抢先体验 12 月 4 日上线，$11.04。",
+    "url": "https://store.steampowered.com/app/3193990/",
+    "imageUrl": "/covers/steam-3193990.jpg",
+    "source": "steam",
+    "sourceId": "3193990",
+    "tags": [
+      "trading",
+      "medieval",
+      "venice",
+      "simulation",
+      "steam",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-5123580",
+    "type": "game",
+    "title": "Alienshire 异星郡",
+    "summary": "免费的战术 RTS：在异星地形上空低空操控无人机作战，四个可重复挑战的场景从简单打到疯狂，比最高分。Steam，免费，11 月 23 日上线。",
+    "url": "https://store.steampowered.com/app/5123580/",
+    "imageUrl": "/covers/steam-5123580.jpg",
+    "source": "steam",
+    "sourceId": "5123580",
+    "tags": [
+      "rts",
+      "drone",
+      "tactical",
+      "free",
+      "steam",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-4993370",
+    "type": "game",
+    "title": "modern crisis 现代危机",
+    "summary": "快节奏现代 RTS：建基地、抢石油和铁矿，出坦克、隐形战机、军舰和弹道导弹，两个不对称阵营打陆海空，带 Steam 联机和地图编辑器。Steam 抢先体验 11 月 22 日上线，$12.99。",
+    "url": "https://store.steampowered.com/app/4993370/",
+    "imageUrl": "/covers/steam-4993370.jpg",
+    "source": "steam",
+    "sourceId": "4993370",
+    "tags": [
+      "rts",
+      "modern-war",
+      "multiplayer",
+      "map-editor",
+      "steam",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-wdweer123-panmunjom-1976",
+    "type": "game",
+    "title": "War Commander 战争指挥官（板门店 1976）",
+    "summary": "Godot 做的架空历史朝鲜战争 RTS：先护送工兵撤出板门店，再打四章战役。三维山地战场上炮火和爆炸很足。浏览器可玩，Windows 也有，免费。",
+    "url": "https://wdweer123.itch.io/panmunjom-1976",
+    "imageUrl": "/covers/itch-wdweer123-panmunjom-1976.jpg",
+    "source": "itch",
+    "sourceId": "wdweer123-panmunjom-1976",
+    "tags": [
+      "rts",
+      "war",
+      "godot",
+      "alternate-history",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-rumiexmachina-hearthmakers",
+    "type": "game",
+    "title": "Hearthmakers 炉火匠",
+    "summary": "温馨的体素沙盒：探索世界、搭自己的领地，还能和朋友一起玩。three.js 做的，Windows、Linux、安卓都有，开发中，免费。",
+    "url": "https://rumiexmachina.itch.io/hearthmakers",
+    "imageUrl": "/covers/itch-rumiexmachina-hearthmakers.jpg",
+    "source": "itch",
+    "sourceId": "rumiexmachina-hearthmakers",
+    "tags": [
+      "voxel",
+      "sandbox",
+      "colony-sim",
+      "threejs",
+      "coop",
+      "itch",
+      "沙盒/探索",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "沙盒/探索",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-makeplutogreatagain-download",
+    "type": "game",
+    "title": "Make Pluto Great Again 让冥王星重回行星",
+    "summary": "殖民地建造加决议生存：建好殖民地，熬过一道道法令，最终让冥王星重新变回行星。Godot + Blender 做的，开发中，免费。",
+    "url": "https://makeplutogreatagain.itch.io/download",
+    "imageUrl": "/covers/itch-makeplutogreatagain-download.jpg",
+    "source": "itch",
+    "sourceId": "makeplutogreatagain-download",
+    "tags": [
+      "colony-sim",
+      "management",
+      "godot",
+      "space",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-sinnedkid-oil-empire",
+    "type": "game",
+    "title": "Oil empire 石油帝国",
+    "summary": "第一人称的低多边形增量经营：在沙漠里一口一口打油井，把石油生意越做越大。试玩免费。",
+    "url": "https://sinnedkid.itch.io/oil-empire",
+    "imageUrl": "/covers/itch-sinnedkid-oil-empire.jpg",
+    "source": "itch",
+    "sourceId": "sinnedkid-oil-empire",
+    "tags": [
+      "tycoon",
+      "management",
+      "low-poly",
+      "incremental",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-optimus-beg-tiny-knights-kingdom",
+    "type": "game",
+    "title": "Tiny Knights Kingdom! 小骑士王国",
+    "summary": "Godot 做的低多边形守城建造：夜里怪物从林子里摸过来，你要在脚步声中把防线搭起来。浏览器、Windows、macOS、安卓都能玩，免费。",
+    "url": "https://optimus-beg.itch.io/tiny-knights-kingdom",
+    "imageUrl": "/covers/itch-optimus-beg-tiny-knights-kingdom.jpg",
+    "source": "itch",
+    "sourceId": "optimus-beg-tiny-knights-kingdom",
+    "tags": [
+      "castle",
+      "base-building",
+      "medieval",
+      "godot",
+      "low-poly",
+      "itch",
+      "城建/殖民/经营",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-avaloncompany-cheonha-demo",
+    "type": "game",
+    "title": "天下争霸 Demo（Avalon 三国）",
+    "summary": "东汉末年的大战略，战斗是实时三维会战，免费两年试玩。Windows、macOS，开发中。",
+    "url": "https://avaloncompany.itch.io/cheonha-demo",
+    "imageUrl": "/covers/itch-avaloncompany-cheonha-demo.jpg",
+    "source": "itch",
+    "sourceId": "avaloncompany-cheonha-demo",
+    "tags": [
+      "grand-strategy",
+      "three-kingdoms",
+      "3d-battles",
+      "war",
+      "itch",
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-massimo74rn-before-cities",
+    "type": "game",
+    "title": "Before Cities 城市之前",
+    "summary": "带领史前部落从第一堆火走到古代文明的诞生：采集、建营地、一步步长成聚落。Unity 做的，开发中，$19.99。",
+    "url": "https://massimo74rn.itch.io/before-cities",
+    "imageUrl": "/covers/itch-massimo74rn-before-cities.jpg",
+    "source": "itch",
+    "sourceId": "massimo74rn-before-cities",
+    "tags": [
+      "colony-sim",
+      "prehistoric",
+      "base-building",
+      "unity",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-06",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-tayorm-aegis-of-ash",
+    "type": "shader",
+    "title": "Aegis of Ash 灰烬之盾",
+    "summary": "浏览器里的 three.js 动作小游戏：在阳光下的大理石屋顶上守住永恒之火，节奏武器、灰烬滑步和盾牌格挡；火盆的光和石面很干净。免费。",
+    "url": "https://tayorm.itch.io/aegis-of-ash",
+    "imageUrl": "/covers/itch-tayorm-aegis-of-ash.jpg",
+    "source": "itch",
+    "sourceId": "tayorm-aegis-of-ash",
+    "tags": [
+      "threejs",
+      "marble",
+      "fire",
+      "browser",
+      "itch"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "itch-tayorm-gilded-gambit",
+    "type": "shader",
+    "title": "Gilded Gambit 镀金赌局",
+    "summary": "烛光里的三维维多利亚桌游：和一个看不见的发条机器人比骰子构筑。three.js 做的，烛光、木桌和黄铜质感很细。浏览器免费。",
+    "url": "https://tayorm.itch.io/gilded-gambit",
+    "imageUrl": "/covers/itch-tayorm-gilded-gambit.jpg",
+    "source": "itch",
+    "sourceId": "tayorm-gilded-gambit",
+    "tags": [
+      "threejs",
+      "candlelight",
+      "tabletop",
+      "3d",
+      "itch"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "itch-tayorm-glass-vector",
+    "type": "shader",
+    "title": "Glass Vector 玻璃矢量",
+    "summary": "时间只在你移动时才走：把钨球从镀铬镜面上弹出去，慢动作击碎水晶人偶。three.js，铬面反射和玻璃碎裂是看点。浏览器免费。",
+    "url": "https://tayorm.itch.io/glass-vector",
+    "imageUrl": "/covers/itch-tayorm-glass-vector.jpg",
+    "source": "itch",
+    "sourceId": "tayorm-glass-vector",
+    "tags": [
+      "threejs",
+      "chrome",
+      "reflections",
+      "glass",
+      "itch"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
+    "id": "itch-benny1388-glow-trees-by-the-lake",
+    "type": "shader",
+    "title": "Glow Trees by the Lake 湖畔发光树",
+    "summary": "天黑前点亮一园巨大的发光树，单指操作的蜂鸟小游戏：深蓝夜里霓虹般的树冠和湖面倒影。手机、平板、桌面都能玩，免费。",
+    "url": "https://benny1388.itch.io/glow-trees-by-the-lake",
+    "imageUrl": "/covers/itch-benny1388-glow-trees-by-the-lake.jpg",
+    "source": "itch",
+    "sourceId": "benny1388-glow-trees-by-the-lake",
+    "tags": [
+      "threejs",
+      "glow",
+      "night",
+      "relaxing",
+      "itch"
+    ],
+    "collectedAt": "2026-12-06"
+  },
+  {
     "id": "itch-tidyforge-hex-terrain-vol-1-free-sample",
     "type": "inspiration",
     "title": "六边形地形图块（免费样本）",
