@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-subtlecorpse-meridians-continental",
+    "type": "inspiration",
+    "title": "Meridians 大陆森林图块 16×16",
+    "summary": "SubtleCorpse 前两天预告的森林图块已经上架：超任 JRPG 风的多层岩壁、树冠和草地过渡，高低差一眼能读。作者声明未用生成式 AI。",
+    "url": "https://subtlecorpse.itch.io/meridians-continental",
+    "imageUrl": "/covers/itch-subtlecorpse-meridians-continental.jpg",
+    "source": "itch",
+    "sourceId": "itch-subtlecorpse-meridians-continental",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-djoker-dungeon-tileset-1616-160-tiles-autotile-and-normal-maps",
+    "type": "inspiration",
+    "title": "16×16 地牢图块 160 块",
+    "summary": "顶视角地牢整套：墙、地面、门和火把，带自动拼接规则和法线贴图，能直接做出动态光照的城堡地下层。作者声明未用生成式 AI。",
+    "url": "https://djoker.itch.io/dungeon-tileset-1616-160-tiles-autotile-and-normal-maps",
+    "imageUrl": "/covers/itch-djoker-dungeon-tileset-1616-160-tiles-autotile-and-normal-maps.jpg",
+    "source": "itch",
+    "sourceId": "itch-djoker-dungeon-tileset-1616-160-tiles-autotile-and-normal-maps",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-myaumya-city-ruins-paralax-background",
+    "type": "inspiration",
+    "title": "城市废墟视差背景",
+    "summary": "暖褐色调的多层废墟远景，断楼、瓦砾和沙尘分层清楚，横版战场或末日关卡的背景层次可以照着拆。作者声明未用生成式 AI。",
+    "url": "https://myaumya.itch.io/city-ruins-paralax-background",
+    "imageUrl": "/covers/itch-myaumya-city-ruins-paralax-background.jpg",
+    "source": "itch",
+    "sourceId": "itch-myaumya-city-ruins-paralax-background",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128878256069681340",
+    "type": "inspiration",
+    "title": "死灵法师肉鸽：沼泽地图",
+    "summary": "TnTGameWorks 的单人死灵法师肉鸽：枯树、绿色沼泽水和稀疏草丛，低饱和的野外地表在大视野下也不乱。",
+    "url": "https://x.com/TnTGameWorks/status/2128878256069681340",
+    "imageUrl": "/covers/x-2128878256069681340.jpg",
+    "source": "x",
+    "sourceId": "x-2128878256069681340",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129184011725439159",
+    "type": "inspiration",
+    "title": "Coppercrumb 六套环境图块",
+    "summary": "Coppercrumb 的六套 16×16 环境包（城镇、农场、室内等）一张总览，全部补上 Godot 4 和 Tiled 示例地图，看同一套配色怎么铺满不同场景。",
+    "url": "https://x.com/CoppercrumbArt/status/2129184011725439159",
+    "imageUrl": "/covers/x-2129184011725439159.jpg",
+    "source": "x",
+    "sourceId": "x-2129184011725439159",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-limes730-psx-nature",
+    "type": "inspiration",
+    "title": "PSX 自然素材 108 件",
+    "summary": "PS1 风的树、灌木和岩石，带四季配色、风动和散布工具，低清贴图野外一下就能铺满。页面写 AI 只用于文本，模型和贴图未用。",
+    "url": "https://limes730.itch.io/psx-nature",
+    "imageUrl": "/covers/itch-limes730-psx-nature.jpg",
+    "source": "itch",
+    "sourceId": "itch-limes730-psx-nature",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-sundrymill-300-psx-retro-textures",
+    "type": "inspiration",
+    "title": "300 张 PSX 复古贴图",
+    "summary": "12 个主题的 256/128 像素无缝 PS1 贴图（砖石、木头、地面、金属），低清 3D 地表和墙面可以直接挑色。作者声明未用生成式 AI。",
+    "url": "https://sundrymill.itch.io/300-psx-retro-textures",
+    "imageUrl": "/covers/itch-sundrymill-300-psx-retro-textures.jpg",
+    "source": "itch",
+    "sourceId": "itch-sundrymill-300-psx-retro-textures",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-sundrymill-psx-skyboxes-free-sampler",
+    "type": "inspiration",
+    "title": "PSX 抖动天空盒（免费 6 张）",
+    "summary": "带抖动的 PS1 风天空：晴天、黄昏、阴天和星空，低清 3D 场景的远景氛围靠它定调。作者声明未用生成式 AI。",
+    "url": "https://sundrymill.itch.io/psx-skyboxes-free-sampler",
+    "imageUrl": "/covers/itch-sundrymill-psx-skyboxes-free-sampler.jpg",
+    "source": "itch",
+    "sourceId": "itch-sundrymill-psx-skyboxes-free-sampler",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2129191818214658407",
+    "type": "inspiration",
+    "title": "体素小场景合集",
+    "summary": "kanatano_mirai 新换的作品总览头图：一格一格的 MagicaVoxel 小岛、房屋和庭院，体块小场景的构图和配色很统一。",
+    "url": "https://x.com/kanatano_mirai/status/2129191818214658407",
+    "imageUrl": "/covers/x-2129191818214658407.jpg",
+    "source": "x",
+    "sourceId": "x-2129191818214658407",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2129190846398689388",
+    "type": "inspiration",
+    "title": "像素化 3D 地下城地图",
+    "summary": "eggeggegg02 在打磨的 DRPG 地图：像素贴图的 3D 森林小径加上 2D 角色与小地图，像素化 3D 野外的做法可以参考。",
+    "url": "https://x.com/eggeggegg02/status/2129190846398689388",
+    "imageUrl": "/covers/x-2129190846398689388.jpg",
+    "source": "x",
+    "sourceId": "x-2129190846398689388",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-deepshallow-eastern-skeleton-2d-pixel-art-skeleton-enemy",
+    "type": "inspiration",
+    "title": "东方足轻骷髅兵",
+    "summary": "戴斗笠、持长枪的骷髅足轻，64×64 带 5 组动画，日式中世纪军队的敌兵剪影很鲜明。作者声明未用生成式 AI。",
+    "url": "https://deepshallow.itch.io/eastern-skeleton-2d-pixel-art-skeleton-enemy",
+    "imageUrl": "/covers/itch-deepshallow-eastern-skeleton-2d-pixel-art-skeleton-enemy.jpg",
+    "source": "itch",
+    "sourceId": "itch-deepshallow-eastern-skeleton-2d-pixel-art-skeleton-enemy",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-djoker-top-down-hero-foes-489-frames-of-pixel-art",
+    "type": "inspiration",
+    "title": "顶视角英雄与敌人 489 帧",
+    "summary": "顶视角 RPG 的主角和多种敌人全套动作，小尺寸下动作读法清楚，地牢场景里直接能用。作者声明未用生成式 AI。",
+    "url": "https://djoker.itch.io/top-down-hero-foes-489-frames-of-pixel-art",
+    "imageUrl": "/covers/itch-djoker-top-down-hero-foes-489-frames-of-pixel-art.jpg",
+    "source": "itch",
+    "sourceId": "itch-djoker-top-down-hero-foes-489-frames-of-pixel-art",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-fatcatgamesstudio-jrpg-monsters-pack",
+    "type": "inspiration",
+    "title": "JRPG 怪物战斗图 30 种",
+    "summary": "手绘的 JRPG 战斗怪物，30 种变体，厚重的明暗和描边适合回合制战斗屏。页面标明非 AI 制作。",
+    "url": "https://fatcatgamesstudio.itch.io/jrpg-monsters-pack",
+    "imageUrl": "/covers/itch-fatcatgamesstudio-jrpg-monsters-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-fatcatgamesstudio-jrpg-monsters-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-gamifiedsoul-nocturne-goth-girl-pixel-pack",
+    "type": "inspiration",
+    "title": "Nocturne 哥特少女",
+    "summary": "48×48 的持镰哥特女主，9 组动画、5 种配色加头像，紫黑配色的角色剪影很干净。作者声明未用生成式 AI。",
+    "url": "https://gamifiedsoul.itch.io/nocturne-goth-girl-pixel-pack",
+    "imageUrl": "/covers/itch-gamifiedsoul-nocturne-goth-girl-pixel-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-gamifiedsoul-nocturne-goth-girl-pixel-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129255755736088962",
+    "type": "inspiration",
+    "title": "精灵少女像素头像",
+    "summary": "aumchh 画的精灵少女头像：暖橙底色、有限色板，用大色块塑造脸部和头发，角色头像的上色方法值得学。",
+    "url": "https://x.com/aumchh/status/2129255755736088962",
+    "imageUrl": "/covers/x-2129255755736088962.jpg",
+    "source": "x",
+    "sourceId": "x-2129255755736088962",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129153054952026354",
+    "type": "inspiration",
+    "title": "Mootstand 兽人鼓场（昼/夜）",
+    "summary": "Saltwarden 里兽人城镇的鼓场广场，白天和夜晚两张对比：中心篝火在夜里照亮整片广场，部落据点的布局和灯光可以参考。",
+    "url": "https://x.com/SaltwardenMMO/status/2129153054952026354",
+    "imageUrl": "/covers/x-2129153054952026354.jpg",
+    "source": "x",
+    "sourceId": "x-2129153054952026354",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-mythrylstudio-pixel-wild-west",
+    "type": "inspiration",
+    "title": "等距像素西部小镇 23 栋",
+    "summary": "等距像素西部边境镇：主街内外、牧场、矿场、车站和堡垒，32/64 像素两档，建筑带室内剖面。作者声明未用生成式 AI。",
+    "url": "https://mythrylstudio.itch.io/pixel-wild-west",
+    "imageUrl": "/covers/itch-mythrylstudio-pixel-wild-west.jpg",
+    "source": "itch",
+    "sourceId": "itch-mythrylstudio-pixel-wild-west",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-catau-games-cozy-farm-16x16-top-down-tileset-characters",
+    "type": "inspiration",
+    "title": "温馨农场 16×16 四季包",
+    "summary": "顶视角农场四季图块，含住宅和谷仓室内、风车和动画农夫，建造经营类的房屋和室内可以照着画。作者声明未用生成式 AI。",
+    "url": "https://catau-games.itch.io/cozy-farm-16x16-top-down-tileset-characters",
+    "imageUrl": "/covers/itch-catau-games-cozy-farm-16x16-top-down-tileset-characters.jpg",
+    "source": "itch",
+    "sourceId": "itch-catau-games-cozy-farm-16x16-top-down-tileset-characters",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129226245741097116",
+    "type": "inspiration",
+    "title": "Coppercrumb 温馨诊所",
+    "summary": "16×16 顶视角诊所、宠物医院和药房，建筑外观加室内病房，小镇功能建筑的门牌和招牌读法清楚。",
+    "url": "https://x.com/CoppercrumbArt/status/2129226245741097116",
+    "imageUrl": "/covers/x-2129226245741097116.jpg",
+    "source": "x",
+    "sourceId": "x-2129226245741097116",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129199140882059585",
+    "type": "inspiration",
+    "title": "《BOOMSIDE》碎石层新城镇",
+    "summary": "扫雷肉鸽 BOOMSIDE 的新城镇：等距像素工地、塔吊和石阶，正在施工中的城镇建设感很强。",
+    "url": "https://x.com/hwantasticgames/status/2129199140882059585",
+    "imageUrl": "/covers/x-2129199140882059585.jpg",
+    "source": "x",
+    "sourceId": "x-2129199140882059585",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-nightshade-forest-pack",
+    "type": "inspiration",
+    "title": "PSX 暗夜龙葵森林 162 件",
+    "summary": "PS1 风暗黑森林：荆棘城堡、城堡大厅、墓地地穴和帐篷营地，中世纪暗黑据点的建筑组合很完整。作者声明未用生成式 AI。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-nightshade-forest-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-nightshade-forest-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-nightshade-forest-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2129229322187931899",
+    "type": "inspiration",
+    "title": "HanX 3D 像素拼装包",
+    "summary": "HanX Games 的 3D 像素素材：中世纪城镇摊位、地牢墙、农场和室内家具，一格一格的像素化 3D 建筑可以直接参考。",
+    "url": "https://x.com/gameassetstr/status/2129229322187931899",
+    "imageUrl": "/covers/x-2129229322187931899.jpg",
+    "source": "x",
+    "sourceId": "x-2129229322187931899",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2129282918979670287",
+    "type": "inspiration",
+    "title": "《Town to City》体素小镇",
+    "summary": "体素城建游戏 Town to City 的圣尼古拉节画面：水边木屋和夕阳暖光，体素建筑的暖光氛围很好。",
+    "url": "https://x.com/GalaxyGrovegame/status/2129282918979670287",
+    "imageUrl": "/covers/x-2129282918979670287.jpg",
+    "source": "x",
+    "sourceId": "x-2129282918979670287",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-romegd-psx-hospital",
+    "type": "inspiration",
+    "title": "PSX 医院道具 213 件",
+    "summary": "PS1 风医院：病房、手术室、X 光、实验室和护士站，旧化的低清贴图把室内建筑的分区做得很清楚。作者声明未用生成式 AI。",
+    "url": "https://romegd.itch.io/psx-hospital",
+    "imageUrl": "/covers/itch-romegd-psx-hospital.jpg",
+    "source": "itch",
+    "sourceId": "itch-romegd-psx-hospital",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-nehibikilabo-midnight-subway-train-psx-horror-3d-asset-pack",
+    "type": "inspiration",
+    "title": "PSX 午夜地铁站",
+    "summary": "40 件模块化 PS1 风地铁站和可进入车厢，含 20 张像素贴图，低清 3D 室内建筑的模块拆法可以参考。作者声明未用生成式 AI。",
+    "url": "https://nehibikilabo.itch.io/midnight-subway-train-psx-horror-3d-asset-pack",
+    "imageUrl": "/covers/itch-nehibikilabo-midnight-subway-train-psx-horror-3d-asset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-nehibikilabo-midnight-subway-train-psx-horror-3d-asset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2129138712231473585",
+    "type": "inspiration",
+    "title": "《GODSHIFT》上帝模拟 HUD",
+    "summary": "2.5D 像素上帝模拟 GODSHIFT：顶栏资源、左侧图标栏、底部地形/生命/文明/战争笔刷面板和右下小地图，和你的上帝视角游戏几乎同一类界面。",
+    "url": "https://x.com/fantome22/status/2129138712231473585",
+    "imageUrl": "/covers/x-2129138712231473585.jpg",
+    "source": "x",
+    "sourceId": "x-2129138712231473585",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-vargostudio-fantasy-inventory-ui-kit",
+    "type": "inspiration",
+    "title": "奇幻背包 UI 160 件",
+    "summary": "RPG 背包整套：物品格、装备栏、稀有度边框和提示框，带九宫格，金边暗底的中世纪风格。作者声明未用生成式 AI。",
+    "url": "https://vargostudio.itch.io/fantasy-inventory-ui-kit",
+    "imageUrl": "/covers/itch-vargostudio-fantasy-inventory-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-vargostudio-fantasy-inventory-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-djoker-pixel-game-gui-kit-5-themes-3-342-frames-keyboardmousegamepad",
+    "type": "inspiration",
+    "title": "像素 GUI 套件 5 主题",
+    "summary": "3342 帧界面元素，5 种主题，含键鼠和手柄提示，木框、石框等同一布局换皮的做法很实用。作者声明未用生成式 AI。",
+    "url": "https://djoker.itch.io/pixel-game-gui-kit-5-themes-3-342-frames-keyboardmousegamepad",
+    "imageUrl": "/covers/itch-djoker-pixel-game-gui-kit-5-themes-3-342-frames-keyboardmousegamepad.jpg",
+    "source": "itch",
+    "sourceId": "itch-djoker-pixel-game-gui-kit-5-themes-3-342-frames-keyboardmousegamepad",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-djoker-200-rpg-item-icons-3232-and-1616-with-rarity-frames",
+    "type": "inspiration",
+    "title": "200 个 RPG 物品图标",
+    "summary": "32×32 和 16×16 两档的武器、药水、宝石和卷轴图标，配稀有度底框，背包分级一眼可辨。作者声明未用生成式 AI。",
+    "url": "https://djoker.itch.io/200-rpg-item-icons-3232-and-1616-with-rarity-frames",
+    "imageUrl": "/covers/itch-djoker-200-rpg-item-icons-3232-and-1616-with-rarity-frames.jpg",
+    "source": "itch",
+    "sourceId": "itch-djoker-200-rpg-item-icons-3232-and-1616-with-rarity-frames",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-marshma11owman-banners-and-bastions",
+    "type": "inspiration",
+    "title": "旗帜与堡垒：300 个纹章",
+    "summary": "300 个带动画的像素盾徽、旗帜和印章，16/32/64 三档 6 种配色，国家列表和阵营标识可以直接参考。作者写明是手写程序生成、人工挑选，未用 AI。",
+    "url": "https://marshma11owman.itch.io/banners-and-bastions",
+    "imageUrl": "/covers/itch-marshma11owman-banners-and-bastions.jpg",
+    "source": "itch",
+    "sourceId": "itch-marshma11owman-banners-and-bastions",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-gazingwatermelon-64-spell-status-effect-icons-16x16-pixel-art-rpg-pack",
+    "type": "inspiration",
+    "title": "64 个法术与状态图标",
+    "summary": "手绘 16×16 增益、减益和元素法术图标，同尺寸里靠颜色和形状区分状态，buff 栏很好读。作者声明未用生成式 AI。",
+    "url": "https://gazingwatermelon.itch.io/64-spell-status-effect-icons-16x16-pixel-art-rpg-pack",
+    "imageUrl": "/covers/itch-gazingwatermelon-64-spell-status-effect-icons-16x16-pixel-art-rpg-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-gazingwatermelon-64-spell-status-effect-icons-16x16-pixel-art-rpg-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lamsstudio-lams-starter-ui-pack",
+    "type": "inspiration",
+    "title": "Lams 入门 UI 包 276 件",
+    "summary": "按钮、面板、图标、光标和标题字，亮色复古街机风，主菜单按钮的状态变化可以参考。作者声明未用生成式 AI。",
+    "url": "https://lamsstudio.itch.io/lams-starter-ui-pack",
+    "imageUrl": "/covers/itch-lamsstudio-lams-starter-ui-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-lamsstudio-lams-starter-ui-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-octave-b-cozy-item-icons-100-pixel-art-rpg-icons",
+    "type": "inspiration",
+    "title": "温馨物品图标 104 个",
+    "summary": "32×32 的药水、宝石、武器、食物和宝箱，暖色描边统一，小尺寸物品图标的高光处理很干净。作者声明未用生成式 AI。",
+    "url": "https://octave-b.itch.io/cozy-item-icons-100-pixel-art-rpg-icons",
+    "imageUrl": "/covers/itch-octave-b-cozy-item-icons-100-pixel-art-rpg-icons.jpg",
+    "source": "itch",
+    "sourceId": "itch-octave-b-cozy-item-icons-100-pixel-art-rpg-icons",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129140370001002552",
+    "type": "inspiration",
+    "title": "四职业技能图标",
+    "summary": "GhastTat 以前工作时画的四个职业技能图标，火焰、冰霜、斩击在圆形底框里统一成一套，技能栏的读法清楚。",
+    "url": "https://x.com/GhastTat/status/2129140370001002552",
+    "imageUrl": "/covers/x-2129140370001002552.jpg",
+    "source": "x",
+    "sourceId": "x-2129140370001002552",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128909832526643264",
+    "type": "inspiration",
+    "title": "采矿生活技能图标 1–4 级",
+    "summary": "J4VART 的 16×16 采矿技能图标，从 1 到 4 级逐级加料，等级递进的视觉提示可以借鉴到科技树。",
+    "url": "https://x.com/J4VART/status/2128909832526643264",
+    "imageUrl": "/covers/x-2128909832526643264.jpg",
+    "source": "x",
+    "sourceId": "x-2128909832526643264",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-06",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2129111134703964388",
     "type": "game",
     "title": "Cold Command 冷酷指挥",
