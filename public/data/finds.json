@@ -671,28 +671,6 @@
     ]
   },
   {
-    "id": "steam-5127260",
-    "type": "game",
-    "title": "Salt of the Earth 大地之盐",
-    "summary": "等距的中世纪城建：从几间破屋把一座庄园养成集镇，居民吃得上饭、喝得上水、有服务才会升级住宅；入冬前要囤粮，后来还要建塔挡住放火的劫掠者。Steam 11 月 19 日发售，$4.99。",
-    "url": "https://store.steampowered.com/app/5127260/",
-    "imageUrl": "/covers/steam-5127260.jpg",
-    "source": "steam",
-    "sourceId": "5127260",
-    "tags": [
-      "city-builder",
-      "medieval",
-      "isometric",
-      "survival",
-      "steam",
-      "城建/殖民/经营"
-    ],
-    "collectedAt": "2026-12-06",
-    "genres": [
-      "城建/殖民/经营"
-    ]
-  },
-  {
     "id": "steam-3193990",
     "type": "game",
     "title": "Trading Kingdom 贸易王国",
@@ -712,28 +690,6 @@
     "collectedAt": "2026-12-06",
     "genres": [
       "城建/殖民/经营"
-    ]
-  },
-  {
-    "id": "steam-5123580",
-    "type": "game",
-    "title": "Alienshire 异星郡",
-    "summary": "免费的战术 RTS：在异星地形上空低空操控无人机作战，四个可重复挑战的场景从简单打到疯狂，比最高分。Steam，免费，11 月 23 日上线。",
-    "url": "https://store.steampowered.com/app/5123580/",
-    "imageUrl": "/covers/steam-5123580.jpg",
-    "source": "steam",
-    "sourceId": "5123580",
-    "tags": [
-      "rts",
-      "drone",
-      "tactical",
-      "free",
-      "steam",
-      "策略/4X/RTS"
-    ],
-    "collectedAt": "2026-12-06",
-    "genres": [
-      "策略/4X/RTS"
     ]
   },
   {
