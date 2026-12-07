@@ -1,5 +1,898 @@
 [
   {
+    "id": "x-2129383901218963538",
+    "type": "game",
+    "title": "Forager: Kingdoms 浮岛王国",
+    "summary": "Forager 系列第二作，改成 3D 增量城建：在小岛上种地、开矿、盖风车和房子，把一座岛慢慢扩成王国。刚公布，2027 年上 PC。X 帖子（nexindie）。",
+    "url": "https://x.com/nexindie/status/2129383901218963538",
+    "imageUrl": "/covers/x-2129383901218963538.jpg",
+    "source": "x",
+    "sourceId": "2129383901218963538",
+    "tags": [
+      "city-builder",
+      "incremental",
+      "3d",
+      "announcement",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129637728732242313",
+    "type": "game",
+    "title": "低多边形海洋生态经营（MorphLandX）",
+    "summary": "低面风格的海洋生态管理游戏：在沙质海床上种珊瑚、养鱼群，维持一片海的生态平衡。开发中。X 帖子。",
+    "url": "https://x.com/MorphLandX/status/2129637728732242313",
+    "imageUrl": "/covers/x-2129637728732242313.jpg",
+    "source": "x",
+    "sourceId": "2129637728732242313",
+    "tags": [
+      "ecosystem",
+      "management",
+      "low-poly",
+      "ocean",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129673715067621559",
+    "type": "game",
+    "title": "Primaterium 奥尼尔圆柱",
+    "summary": "Godot 做的自动化游戏，新造了一座奥尼尔圆柱太空殖民地：圆筒内壁是草地和田野，天空就是对面的地面。开发中。X 帖子。",
+    "url": "https://x.com/okk_cco/status/2129673715067621559",
+    "imageUrl": "/covers/x-2129673715067621559.jpg",
+    "source": "x",
+    "sourceId": "2129673715067621559",
+    "tags": [
+      "automation",
+      "godot",
+      "space-colony",
+      "factory",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129618313928221143",
+    "type": "game",
+    "title": "机甲战车军团（kiyoshi_shin）",
+    "summary": "在 Godot 底子上三天做出来的 3D 战斗：一大群蜘蛛腿机甲战车在沙漠里列阵对轰，作者自己说“停不下来”。开发中原型。X 帖子。",
+    "url": "https://x.com/kiyoshi_shin/status/2129618313928221143",
+    "imageUrl": "/covers/x-2129618313928221143.jpg",
+    "source": "x",
+    "sourceId": "2129618313928221143",
+    "tags": [
+      "mecha",
+      "army",
+      "godot",
+      "battle",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2129628964272382226",
+    "type": "game",
+    "title": "Voidstruck 虚空来客",
+    "summary": "整个游戏只有 299 KB 的 HTML：程序化生成的银河，在星系之间飞行、采矿、交易、建基地；没有任何图片和音频文件，全靠代码生成。浏览器免费玩。",
+    "url": "https://x.com/OzanTRAI/status/2129628964272382226",
+    "imageUrl": "/covers/x-2129628964272382226.jpg",
+    "source": "x",
+    "sourceId": "2129628964272382226",
+    "tags": [
+      "procedural",
+      "space",
+      "browser",
+      "base-building",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129663073640165887",
+    "type": "game",
+    "title": "Borealis 1924 北极 1924",
+    "summary": "3D 北极生存策略：盖营地、派极地探险队、抵御袭击，还有首领战。作者边做边直播开发过程。开发中。X 帖子。",
+    "url": "https://x.com/jony_palino/status/2129663073640165887",
+    "imageUrl": "/covers/x-2129663073640165887.jpg",
+    "source": "x",
+    "sourceId": "2129663073640165887",
+    "tags": [
+      "survival",
+      "strategy",
+      "base-building",
+      "arctic",
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2129690851207196836",
+    "type": "game",
+    "title": "高斯泼溅三连：村庄、六边形、铁路（filharvey）",
+    "summary": "一个高斯泼溅渲染器撑起三款游戏：先做了殖民者式村庄建造，再做六边形地图上的工人物流（Settlers 风），现在在铺铁路大亨。地形、建筑、树木全是 splat。开发中。X 帖子。",
+    "url": "https://x.com/filharvey/status/2129690851207196836",
+    "imageUrl": "/covers/x-2129690851207196836.jpg",
+    "source": "x",
+    "sourceId": "2129690851207196836",
+    "tags": [
+      "gaussian-splat",
+      "village-builder",
+      "hex",
+      "railway-tycoon",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129647269930553383",
+    "type": "game",
+    "title": "驯兽基地战（Eternal_T_Games）",
+    "summary": "Godot 做的 3D 策略：采资源、建基地、驯服野兽当兵，去打败对手；俯视的林地地图挺有桌游感。itch 有试玩版，免费。",
+    "url": "https://x.com/Eternal_T_Games/status/2129647269930553383",
+    "imageUrl": "/covers/x-2129647269930553383.jpg",
+    "source": "x",
+    "sourceId": "2129647269930553383",
+    "tags": [
+      "strategy",
+      "base-building",
+      "godot",
+      "taming",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2129644726207001059",
+    "type": "game",
+    "title": "Aerospace Tycoon 航天大亨",
+    "summary": "经营一家航天公司：发射场是一整片园区，工程部、制造厂、研究所和发射台都随公司成长逐个升级。图为佛罗里达海岸的工程部，Unity 实机。开发中。X 帖子。",
+    "url": "https://x.com/BlurryVisionLLC/status/2129644726207001059",
+    "imageUrl": "/covers/x-2129644726207001059.jpg",
+    "source": "x",
+    "sourceId": "2129644726207001059",
+    "tags": [
+      "tycoon",
+      "management",
+      "space",
+      "unity",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129467427910287810",
+    "type": "game",
+    "title": "Wylls 维尔斯",
+    "summary": "文明式策略：所有国家挤在同一张六边形地图上争夺要塞，边界只有在有人攻下据点时才会移动。羊皮纸风地图很好看。开发中。X 帖子。",
+    "url": "https://x.com/wyllsOS/status/2129467427910287810",
+    "imageUrl": "/covers/x-2129467427910287810.jpg",
+    "source": "x",
+    "sourceId": "2129467427910287810",
+    "tags": [
+      "4x",
+      "hex",
+      "civ-like",
+      "strategy",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2129645966890283459",
+    "type": "game",
+    "title": "Last Signal 最后的信号",
+    "summary": "中亚六边形地图上的独立 RTS：5 个派系，小队会锁进 5 秒的近身缠斗，一步走错就是二打一——拼的是站位不是手速。开发中。X 帖子。",
+    "url": "https://x.com/LastSignalGame/status/2129645966890283459",
+    "imageUrl": "/covers/x-2129645966890283459.jpg",
+    "source": "x",
+    "sourceId": "2129645966890283459",
+    "tags": [
+      "rts",
+      "hex",
+      "central-asia",
+      "tactics",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2129674448470958464",
+    "type": "game",
+    "title": "Kindlewood 烛木村",
+    "summary": "Unity 做的殖民地模拟 × 地牢探险：地面上开田、建村，地下下副本；新做了田地覆盖层。itch 上有。X 帖子。",
+    "url": "https://x.com/wolfheadio/status/2129674448470958464",
+    "imageUrl": "/covers/x-2129674448470958464.jpg",
+    "source": "x",
+    "sourceId": "2129674448470958464",
+    "tags": [
+      "colony-sim",
+      "dungeon-crawler",
+      "unity",
+      "farming",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129684376497881286",
+    "type": "game",
+    "title": "水熊虫生活模拟（azakhary）",
+    "summary": "three.js + WebGPU 做的水熊虫生活模拟：在显微镜般的水体里看几只水熊虫游动、觅食。作者说会登陆全平台。开发中。X 帖子。",
+    "url": "https://x.com/azakhary/status/2129684376497881286",
+    "imageUrl": "/covers/x-2129684376497881286.jpg",
+    "source": "x",
+    "sourceId": "2129684376497881286",
+    "tags": [
+      "life-sim",
+      "threejs",
+      "webgpu",
+      "micro",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129601629477306616",
+    "type": "game",
+    "title": "Due Mari 两海",
+    "summary": "three.js 浏览器游戏：开一架喷气水上飞机，在真实地形的塔兰托湾上航行、起飞、潜水，低面风格，手柄更好开。浏览器免费玩。",
+    "url": "https://x.com/luigismith/status/2129601629477306616",
+    "imageUrl": "/covers/x-2129601629477306616.jpg",
+    "source": "x",
+    "sourceId": "2129601629477306616",
+    "tags": [
+      "threejs",
+      "browser",
+      "seaplane",
+      "low-poly",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2129657139907924382",
+    "type": "shader",
+    "title": "会躲开你的常春藤流体（kev0block）",
+    "summary": "把常春藤做成了流体：Unity 6 里 GPU MLS-MPM 模拟，最多 13.1 万粒子全跑在 compute shader 上，人走过会分开，还会往石头上爬。",
+    "url": "https://x.com/kev0block/status/2129657139907924382",
+    "imageUrl": "/covers/x-2129657139907924382.jpg",
+    "source": "x",
+    "sourceId": "2129657139907924382",
+    "tags": [
+      "unity",
+      "mls-mpm",
+      "compute-shader",
+      "foliage"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129727957706879484",
+    "type": "shader",
+    "title": "雨夜湿街（vidar_0208）",
+    "summary": "同一条霓虹街，干与湿的对比：下雨后多孔石头变暗、沥青变光滑、低洼积水，霓虹倒影被涟漪打碎。按 Lagarde 的湿表面论文实现，Unity。",
+    "url": "https://x.com/vidar_0208/status/2129727957706879484",
+    "imageUrl": "/covers/x-2129727957706879484.jpg",
+    "source": "x",
+    "sourceId": "2129727957706879484",
+    "tags": [
+      "unity",
+      "wet-surface",
+      "rain",
+      "reflections"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129425603052851655",
+    "type": "shader",
+    "title": "Godot 像素海滩水",
+    "summary": "Godot 4 开源系统：水和沙在 3D 里模拟、再渲染成像素画。浪会碎成泡沫冲上沙滩，水流会冲走沙子、冲出河道，还能用手指往下倒水。MIT 开源。",
+    "url": "https://x.com/dextune/status/2129425603052851655",
+    "imageUrl": "/covers/x-2129425603052851655.jpg",
+    "source": "x",
+    "sourceId": "2129425603052851655",
+    "tags": [
+      "godot",
+      "water",
+      "sand",
+      "pixel-art",
+      "open-source"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129414556787122227",
+    "type": "shader",
+    "title": "Godot 水墨后处理",
+    "summary": "水墨（sumi-e）风后处理：画面亮度压成三层灰墨，笔触线条的粗细随压力噪声变化，白雾营造朦胧感。Godot。",
+    "url": "https://x.com/ad_astra_saturn/status/2129414556787122227",
+    "imageUrl": "/covers/x-2129414556787122227.jpg",
+    "source": "x",
+    "sourceId": "2129414556787122227",
+    "tags": [
+      "godot",
+      "npr",
+      "post-processing",
+      "ink"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129621898162266392",
+    "type": "shader",
+    "title": "Dreamcore 风吹草（Ankoku）",
+    "summary": "《Dreamcore: Rabbit Hole》的草：两张噪声图驱动风，再用 compute shader 铺草，配合视锥剔除。Unity。",
+    "url": "https://x.com/jettelly/status/2129621898162266392",
+    "imageUrl": "/covers/x-2129621898162266392.jpg",
+    "source": "x",
+    "sourceId": "2129621898162266392",
+    "tags": [
+      "unity",
+      "grass",
+      "compute-shader",
+      "wind"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129652092398960932",
+    "type": "shader",
+    "title": "Compute Shader 火球与液弧（DarkyPaky）",
+    "summary": "先是一团火球，然后甩出一道道液体弧线：火焰全用 compute shader 在 Unity 里模拟。",
+    "url": "https://x.com/jettelly/status/2129652092398960932",
+    "imageUrl": "/covers/x-2129652092398960932.jpg",
+    "source": "x",
+    "sourceId": "2129652092398960932",
+    "tags": [
+      "unity",
+      "fire",
+      "compute-shader",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129524779481002334",
+    "type": "shader",
+    "title": "Unity 积雪着色器（hennnatomato）",
+    "summary": "粒子系统下雪，再用 URP 着色器让雪一点点在地面上积起来，最后铺成一片白。Unity HLSL 学习作品。",
+    "url": "https://x.com/hennnatomato/status/2129524779481002334",
+    "imageUrl": "/covers/x-2129524779481002334.jpg",
+    "source": "x",
+    "sourceId": "2129524779481002334",
+    "tags": [
+      "unity",
+      "snow",
+      "urp",
+      "hlsl"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129720579137888416",
+    "type": "shader",
+    "title": "体素水与土壤吸水（EmanueleUngaro）",
+    "summary": "体素游戏的水模拟引擎：水会顺地形流、积成水塘，还会被土壤吸收——有了湿度才能长植物、地形才真实。",
+    "url": "https://x.com/EmanueleUngaro_/status/2129720579137888416",
+    "imageUrl": "/covers/x-2129720579137888416.jpg",
+    "source": "x",
+    "sourceId": "2129720579137888416",
+    "tags": [
+      "voxel",
+      "water",
+      "simulation",
+      "terrain"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129728042687967391",
+    "type": "shader",
+    "title": "神经渲染玻璃弹珠（lukevanin）",
+    "summary": "用神经渲染加光线追踪实时画出体积感玻璃弹珠，做成了一个小游戏。three.js，浏览器可玩。",
+    "url": "https://x.com/lukevanin/status/2129728042687967391",
+    "imageUrl": "/covers/x-2129728042687967391.jpg",
+    "source": "x",
+    "sourceId": "2129728042687967391",
+    "tags": [
+      "threejs",
+      "neural-rendering",
+      "ray-tracing",
+      "glass"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129674177443766780",
+    "type": "shader",
+    "title": "TSL 程序化 SDF 生物（ksmhere）",
+    "summary": "three.js WebGPU + TSL：用程序化 SDF 和 Web Workers 生成珊瑚、海葵似的奇异生物。有在线 demo，开源。",
+    "url": "https://x.com/ksmhere/status/2129674177443766780",
+    "imageUrl": "/covers/x-2129674177443766780.jpg",
+    "source": "x",
+    "sourceId": "2129674177443766780",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "tsl",
+      "sdf",
+      "open-source"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129657864830550472",
+    "type": "shader",
+    "title": "WebGPU 实时训练神经模型（DVLPLONDON）",
+    "summary": "在浏览器里用 WebGPU 从任意 3D 网格实时训练一个神经模型：结果不是网格、不是高斯泼溅、也不是 SDF，而是一堆神经权重。",
+    "url": "https://x.com/DVLPLONDON/status/2129657864830550472",
+    "imageUrl": "/covers/x-2129657864830550472.jpg",
+    "source": "x",
+    "sourceId": "2129657864830550472",
+    "tags": [
+      "webgpu",
+      "neural",
+      "research"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129459301312077942",
+    "type": "shader",
+    "title": "three.js 海啸港口（akiraxtwo）",
+    "summary": "虚构的港口小镇被一道虚构的海啸吞没：GeoClaw 算水，Genesis 算浪花和碎片特写，three.js 逐帧渲染。",
+    "url": "https://x.com/akiraxtwo/status/2129459301312077942",
+    "imageUrl": "/covers/x-2129459301312077942.jpg",
+    "source": "x",
+    "sourceId": "2129459301312077942",
+    "tags": [
+      "threejs",
+      "tsunami",
+      "simulation",
+      "water"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129702049667231905",
+    "type": "shader",
+    "title": "Submechanophobia 深海机械恐惧",
+    "summary": "javpixel_art 的全 3D 沉浸作品：90 秒的 three.js 体验，昏暗的深水舱室和巨型机械，主打氛围和画面上限。",
+    "url": "https://x.com/javpixel_art/status/2129702049667231905",
+    "imageUrl": "/covers/x-2129702049667231905.jpg",
+    "source": "x",
+    "sourceId": "2129702049667231905",
+    "tags": [
+      "threejs",
+      "immersive",
+      "underwater",
+      "atmosphere"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129594772654526586",
+    "type": "shader",
+    "title": "Niagara 特效 WIP（seoyhann）",
+    "summary": "UE5 Niagara 实时特效进行中的作品：角色挥出一道红色弧形刀光，带着拖尾和冲击粒子。",
+    "url": "https://x.com/seoyhann/status/2129594772654526586",
+    "imageUrl": "/covers/x-2129594772654526586.jpg",
+    "source": "x",
+    "sourceId": "2129594772654526586",
+    "tags": [
+      "ue5",
+      "niagara",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129684208561885552",
+    "type": "shader",
+    "title": "Godot 眼镜真实反射（soup_o_stat）",
+    "summary": "终于给游戏里的眼镜做了真正的反射：窗外夜景映在镜片上。Godot 着色器，作者愿意分享。",
+    "url": "https://x.com/soup_o_stat/status/2129684208561885552",
+    "imageUrl": "/covers/x-2129684208561885552.jpg",
+    "source": "x",
+    "sourceId": "2129684208561885552",
+    "tags": [
+      "godot",
+      "reflection",
+      "shader"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129531302982353393",
+    "type": "shader",
+    "title": "方程画出的药水瓶（Jettelly）",
+    "summary": "瓶子和眼球都是用数学方程画出来的，再用 HLSL 在 Unity 里让药水动起来。程序化形状着色器。",
+    "url": "https://x.com/jettelly/status/2129531302982353393",
+    "imageUrl": "/covers/x-2129531302982353393.jpg",
+    "source": "x",
+    "sourceId": "2129531302982353393",
+    "tags": [
+      "unity",
+      "hlsl",
+      "sdf",
+      "procedural"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129402663351816318",
+    "type": "shader",
+    "title": "three.js ImpostorAtlas 烘焙替身",
+    "summary": "three.js 合并了 ImpostorAtlas 与 Impostor（PR #35803）：把物体多角度烘焙成反照率+法线图集，远处用朝向相机的卡片代替模型，可当 LOD。",
+    "url": "https://x.com/crapthings/status/2129402663351816318",
+    "imageUrl": "/covers/x-2129402663351816318.jpg",
+    "source": "x",
+    "sourceId": "2129402663351816318",
+    "tags": [
+      "threejs",
+      "impostor",
+      "lod",
+      "optimization"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129652709947019271",
+    "type": "shader",
+    "title": "TVSO 自适应阴影级联（vidar_0208）",
+    "summary": "左：Unity 固定的阴影级联切分；右：TVSO 脚本采样阴影图后自己挪动切分位置。彩色色带直观对比。",
+    "url": "https://x.com/vidar_0208/status/2129652709947019271",
+    "imageUrl": "/covers/x-2129652709947019271.jpg",
+    "source": "x",
+    "sourceId": "2129652709947019271",
+    "tags": [
+      "unity",
+      "shadows",
+      "cascades"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129577014776455479",
+    "type": "shader",
+    "title": "烘焙光照一键换（vidar_0208）",
+    "summary": "同一个房间两套离线烘焙光：节日夜景和白天，运行时整套切换只要 0.21 ms。Unity。",
+    "url": "https://x.com/vidar_0208/status/2129577014776455479",
+    "imageUrl": "/covers/x-2129577014776455479.jpg",
+    "source": "x",
+    "sourceId": "2129577014776455479",
+    "tags": [
+      "unity",
+      "lightmap",
+      "baked-lighting"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129651226308726996",
+    "type": "shader",
+    "title": "Anime Volumetric Sky 动漫体积天空",
+    "summary": "UE5.8 的动漫风天空：体积云、昼夜循环、晴/多云/雨/雪/暴风 5 种天气、4 套配色，一个 Actor 拖进关卡即可。Fab 上架。",
+    "url": "https://x.com/CoznsSoft/status/2129651226308726996",
+    "imageUrl": "/covers/x-2129651226308726996.jpg",
+    "source": "x",
+    "sourceId": "2129651226308726996",
+    "tags": [
+      "ue5",
+      "sky",
+      "volumetric-clouds",
+      "anime"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129573959654134230",
+    "type": "shader",
+    "title": "中世纪暮光宫殿（UE5）",
+    "summary": "金色黄昏下的穹顶宫殿：雕花装饰、荒芜的花园和静水，UE5 实时环境美术。",
+    "url": "https://x.com/sangyun538763/status/2129573959654134230",
+    "imageUrl": "/covers/x-2129573959654134230.jpg",
+    "source": "x",
+    "sourceId": "2129573959654134230",
+    "tags": [
+      "ue5",
+      "environment-art",
+      "medieval"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129630649476907235",
+    "type": "shader",
+    "title": "Godot 余烬燃烧溶解",
+    "summary": "免费 Godot 4 着色器：让模型从边缘烧掉，边缘带发光的余烬，可商用。",
+    "url": "https://x.com/ArtiguesShop/status/2129630649476907235",
+    "imageUrl": "/covers/x-2129630649476907235.jpg",
+    "source": "x",
+    "sourceId": "2129630649476907235",
+    "tags": [
+      "godot",
+      "dissolve",
+      "burn",
+      "free"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129562280153252176",
+    "type": "shader",
+    "title": "分形噪声程序化地形（monoshrimp）",
+    "summary": "Unity 里用分形噪声生成程序化地形：起伏草地、树木与低面角色。",
+    "url": "https://x.com/monoshrimp/status/2129562280153252176",
+    "imageUrl": "/covers/x-2129562280153252176.jpg",
+    "source": "x",
+    "sourceId": "2129562280153252176",
+    "tags": [
+      "unity",
+      "procedural",
+      "terrain",
+      "noise"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "x-2129629618886029412",
+    "type": "shader",
+    "title": "耶利哥城（three.js WebGPU）",
+    "summary": "《约书亚记》第 6 章的耶利哥：城墙、七个吹羊角的祭司、绕城行军，全部 three.js WebGPU 实时渲染，点任意物体镜头就飞过去。",
+    "url": "https://x.com/Deku_labs/status/2129629618886029412",
+    "imageUrl": "/covers/x-2129629618886029412.jpg",
+    "source": "x",
+    "sourceId": "2129629618886029412",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "history",
+      "interactive"
+    ],
+    "collectedAt": "2026-12-07"
+  },
+  {
+    "id": "steam-5338610",
+    "type": "game",
+    "title": "Geostrategy 地缘战略",
+    "summary": "在一颗可旋转的 3D 地球上玩即时多人大战略：和朋友结盟瓜分星球，或者把邻国一个个吞掉；经济、科研、外交、军事都在侧栏里管。Steam 12 月 5 日发售，$6.00。",
+    "url": "https://store.steampowered.com/app/5338610/",
+    "imageUrl": "/covers/steam-5338610.jpg",
+    "source": "steam",
+    "sourceId": "5338610",
+    "tags": [
+      "grand-strategy",
+      "globe",
+      "multiplayer",
+      "real-time",
+      "steam",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-reefworks-atoll-rising",
+    "type": "game",
+    "title": "Atoll Rising 环礁崛起",
+    "summary": "小小海洋星球上的即时战略：在弯曲的球面上建基地、扩张、开战，可打电脑也可最多四方联机。three.js 做的，浏览器免费玩。",
+    "url": "https://reefworks.itch.io/atoll-rising",
+    "imageUrl": "/covers/itch-reefworks-atoll-rising.jpg",
+    "source": "itch",
+    "sourceId": "reefworks-atoll-rising",
+    "tags": [
+      "rts",
+      "threejs",
+      "planet",
+      "multiplayer",
+      "browser",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-npanh89-rice-sword-lam-son",
+    "type": "game",
+    "title": "Rice & Sword: Lam Son 稻与剑：蓝山",
+    "summary": "15 世纪越南的城建 RTS：建起义军村庄，种稻、养人、打造兵器，最后把明军赶出去。浏览器可玩，开发中，免费。",
+    "url": "https://npanh89.itch.io/rice-sword-lam-son",
+    "imageUrl": "/covers/itch-npanh89-rice-sword-lam-son.jpg",
+    "source": "itch",
+    "sourceId": "npanh89-rice-sword-lam-son",
+    "tags": [
+      "city-builder",
+      "rts",
+      "medieval",
+      "vietnam",
+      "browser",
+      "itch",
+      "城建/殖民/经营",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-anaisoob-to-the-unknown",
+    "type": "game",
+    "title": "To The Unknown 驶向未知",
+    "summary": "从一艘船开始建殖民地，一路长成有市民的城市：贸易、航海、打海盗。3D 海岸城镇很有《纪元》味。Windows/Linux，开发中，免费。",
+    "url": "https://anaisoob.itch.io/to-the-unknown",
+    "imageUrl": "/covers/itch-anaisoob-to-the-unknown.jpg",
+    "source": "itch",
+    "sourceId": "anaisoob-to-the-unknown",
+    "tags": [
+      "colony",
+      "city-builder",
+      "trading",
+      "naval",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-datrixgaming-eldravar",
+    "type": "game",
+    "title": "Eldravar 艾德拉瓦",
+    "summary": "中世纪奇幻王国：建村庄、出兵，带军队打即时战斗，经典帝国时代式 3D 画面。Windows/安卓，开发中，免费。",
+    "url": "https://datrixgaming.itch.io/eldravar",
+    "imageUrl": "/covers/itch-datrixgaming-eldravar.jpg",
+    "source": "itch",
+    "sourceId": "datrixgaming-eldravar",
+    "tags": [
+      "rts",
+      "medieval",
+      "kingdom",
+      "fantasy",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-devboymcsaggy-hold-out",
+    "type": "game",
+    "title": "Hold Out! 坚守！",
+    "summary": "第一人称的历史大军团战：跟着成排的士兵冲锋、抢旗，“每面旗都是你的”。骑砍式的阵线混战，Windows，抢先体验，免费。",
+    "url": "https://devboymcsaggy.itch.io/hold-out",
+    "imageUrl": "/covers/itch-devboymcsaggy-hold-out.jpg",
+    "source": "itch",
+    "sourceId": "devboymcsaggy-hold-out",
+    "tags": [
+      "army-battle",
+      "first-person",
+      "history",
+      "war",
+      "itch",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-sumchi-moundkeeper",
+    "type": "game",
+    "title": "MoundKeeper 蚁丘守护者",
+    "summary": "从一只蚁后开始养蚁群：挖巢、在整个后院里以蚂蚁的高度觅食，草叶比树还高，景深很美。浏览器免费玩，开发中。",
+    "url": "https://sumchi.itch.io/moundkeeper",
+    "imageUrl": "/covers/itch-sumchi-moundkeeper.jpg",
+    "source": "itch",
+    "sourceId": "sumchi-moundkeeper",
+    "tags": [
+      "colony-sim",
+      "ants",
+      "base-building",
+      "browser",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-cantindebrunoy-ceionia",
+    "type": "game",
+    "title": "Ceionia 塞欧尼亚",
+    "summary": "低面风上帝视角城建：塑造地形、建村庄，带着它从史前一路发展到星际时代。浏览器免费玩。",
+    "url": "https://cantindebrunoy.itch.io/ceionia",
+    "imageUrl": "/covers/itch-cantindebrunoy-ceionia.jpg",
+    "source": "itch",
+    "sourceId": "cantindebrunoy-ceionia",
+    "tags": [
+      "city-builder",
+      "god-game",
+      "low-poly",
+      "terraforming",
+      "browser",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-07",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
     "id": "itch-subtlecorpse-meridians-continental",
     "type": "inspiration",
     "title": "Meridians 大陆森林图块 16×16",
