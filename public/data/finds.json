@@ -1,5 +1,665 @@
 [
   {
+    "id": "itch-kelano-studio-winter-textures",
+    "type": "inspiration",
+    "title": "冬季无缝贴图 32×32（30 张）",
+    "summary": "免费的 30 张 32×32 无缝冬季贴图：雪、冰、针织和糖果，雪地和冰面的像素纹理可以直接铺成冬季地表，作者标注 No AI。",
+    "url": "https://kelano-studio.itch.io/winter-textures",
+    "imageUrl": "/covers/itch-kelano-studio-winter-textures.jpg",
+    "source": "itch",
+    "sourceId": "itch-kelano-studio-winter-textures",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lowbitlab-pixelart-free-cozy-nature-sample-honeyfield",
+    "type": "inspiration",
+    "title": "Honeyfield 温馨自然样本 16×16",
+    "summary": "免费的春季自然素材：橡树、松树、花、岩石和池塘，两种地面风格加 13 个动画，小池塘的水边过渡值得拆来看。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://lowbitlab-pixelart.itch.io/free-cozy-nature-sample-honeyfield",
+    "imageUrl": "/covers/itch-lowbitlab-pixelart-free-cozy-nature-sample-honeyfield.jpg",
+    "source": "itch",
+    "sourceId": "itch-lowbitlab-pixelart-free-cozy-nature-sample-honeyfield",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129546884700139975",
+    "type": "inspiration",
+    "title": "SunnyLand 魔法森林图块",
+    "summary": "ansimuz 的 SunnyLand 森林扩展：可循环的森林背景和地面图块，外加魔法森林图块组，横版野外场景的层次分明。",
+    "url": "https://x.com/ansimuz/status/2129546884700139975",
+    "imageUrl": "/covers/x-2129546884700139975.jpg",
+    "source": "x",
+    "sourceId": "x-2129546884700139975",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129201157277163794",
+    "type": "inspiration",
+    "title": "武侠山门平台图块",
+    "summary": "xcyds8 的 16 块图块、3 层视差背景和 12 个道具：石阶、云雾山崖、竹林和练武场，东方山地地表的拼法很集中。",
+    "url": "https://x.com/xcyds8/status/2129201157277163794",
+    "imageUrl": "/covers/x-2129201157277163794.jpg",
+    "source": "x",
+    "sourceId": "x-2129201157277163794",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tidyforge-terrain-props-megabundle-free-sample",
+    "type": "inspiration",
+    "title": "六边形地形与道具大礼包（免费样本）",
+    "summary": "一整张六边形格子：森林、沙漠、雪地、水面、火山等地块带小道具，一眼就能对照六边形大地图的地块图例。作者声明未用生成式 AI。",
+    "url": "https://tidyforge.itch.io/terrain-props-megabundle-free-sample",
+    "imageUrl": "/covers/itch-tidyforge-terrain-props-megabundle-free-sample.jpg",
+    "source": "itch",
+    "sourceId": "itch-tidyforge-terrain-props-megabundle-free-sample",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-leonacratus-dungeon-retro-psx-textures-vol-2",
+    "type": "inspiration",
+    "title": "地牢 PSX 复古贴图 Vol.2",
+    "summary": "16 张 PS1 风无缝贴图（石砖、金属、木板），128/256/512 px 并带法线和高度图，做低分辨率 3D 地牢地面墙面直接可用。作者声明未用生成式 AI。",
+    "url": "https://leonacratus.itch.io/dungeon-retro-psx-textures-vol-2",
+    "imageUrl": "/covers/itch-leonacratus-dungeon-retro-psx-textures-vol-2.jpg",
+    "source": "itch",
+    "sourceId": "itch-leonacratus-dungeon-retro-psx-textures-vol-2",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-leonacratus-dungeon-retro-psx-textures-vol-1",
+    "type": "inspiration",
+    "title": "地牢 PSX 复古贴图 Vol.1",
+    "summary": "同系列第一集：红砖、灰石、铁板等 16 张 PS1 风无缝贴图，和 Vol.2 凑起来能铺出一整座复古城堡地下层。作者声明未用生成式 AI。",
+    "url": "https://leonacratus.itch.io/dungeon-retro-psx-textures-vol-1",
+    "imageUrl": "/covers/itch-leonacratus-dungeon-retro-psx-textures-vol-1.jpg",
+    "source": "itch",
+    "sourceId": "itch-leonacratus-dungeon-retro-psx-textures-vol-1",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-sundrymill-60-psx-skyboxes",
+    "type": "inspiration",
+    "title": "60 张 PSX 天空盒",
+    "summary": "60 张带抖动的 PS1 风天空，日落、极光、星球都有，立方体和等距柱状两种格式，给低模 3D 地形配天色很方便。作者声明未用生成式 AI。",
+    "url": "https://sundrymill.itch.io/60-psx-skyboxes",
+    "imageUrl": "/covers/itch-sundrymill-60-psx-skyboxes.jpg",
+    "source": "itch",
+    "sourceId": "itch-sundrymill-60-psx-skyboxes",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-naonaonnao-free-sample-psx-horror-texture-pack-12-seamless-retro-textures",
+    "type": "inspiration",
+    "title": "PSX 复古无缝贴图免费样本（12 张）",
+    "summary": "从 134 张整包里抽出的 12 张免费 PSX 无缝贴图，砖墙、混凝土、地砖的低分辨率颗粒感一致。作者声明未用生成式 AI。",
+    "url": "https://naonaonnao.itch.io/free-sample-psx-horror-texture-pack-12-seamless-retro-textures",
+    "imageUrl": "/covers/itch-naonaonnao-free-sample-psx-horror-texture-pack-12-seamless-retro-textures.jpg",
+    "source": "itch",
+    "sourceId": "itch-naonaonnao-free-sample-psx-horror-texture-pack-12-seamless-retro-textures",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-gregohq-16-bit-caveman-hero-mounts-tribe-pack-116-animations",
+    "type": "inspiration",
+    "title": "16 位穴居英雄、坐骑与部落包",
+    "summary": "116 个动画：穴居英雄、恐龙坐骑和部落成员，骑乘单位的动作拆分可以参考到骑砍式骑兵上。作者声明未用生成式 AI。",
+    "url": "https://gregohq.itch.io/16-bit-caveman-hero-mounts-tribe-pack-116-animations",
+    "imageUrl": "/covers/itch-gregohq-16-bit-caveman-hero-mounts-tribe-pack-116-animations.jpg",
+    "source": "itch",
+    "sourceId": "itch-gregohq-16-bit-caveman-hero-mounts-tribe-pack-116-animations",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-skywieldgames-folklore-creatures-ember-frost-pixel-sprites-64px",
+    "type": "inspiration",
+    "title": "民间传说生物：烈焰与霜冻 64px",
+    "summary": "12 种生物各有烈焰和霜冻两个版本，64px 动画精灵，同一轮廓换元素配色的思路适合做兵种变体。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://skywieldgames.itch.io/folklore-creatures-ember-frost-pixel-sprites-64px",
+    "imageUrl": "/covers/itch-skywieldgames-folklore-creatures-ember-frost-pixel-sprites-64px.jpg",
+    "source": "itch",
+    "sourceId": "itch-skywieldgames-folklore-creatures-ember-frost-pixel-sprites-64px",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-the-pixel-game-healer-evolution-pixel-art-player",
+    "type": "inspiration",
+    "title": "治疗者进化像素玩家",
+    "summary": "牧师、鸦嘴医生和鹿角精灵等多个职业的进化形态，同一框内看角色成长前后的剪影变化。作者声明未用生成式 AI。",
+    "url": "https://the-pixel-game.itch.io/healer-evolution-pixel-art-player",
+    "imageUrl": "/covers/itch-the-pixel-game-healer-evolution-pixel-art-player.jpg",
+    "source": "itch",
+    "sourceId": "itch-the-pixel-game-healer-evolution-pixel-art-player",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129650003610329575",
+    "type": "inspiration",
+    "title": "SNES 风双人精灵委托",
+    "summary": "Ramen__Pixel 完成的两个精灵：绿发法师和紫发持杖角色，参考超任 Live A Live 的小体型高细节上色。",
+    "url": "https://x.com/Ramen__Pixel/status/2129650003610329575",
+    "imageUrl": "/covers/x-2129650003610329575.jpg",
+    "source": "x",
+    "sourceId": "x-2129650003610329575",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-dead-pixelsz-elf-archer",
+    "type": "inspiration",
+    "title": "精灵弓手",
+    "summary": "Dead Pixelsz 的精灵弓手角色，绿衣红发配金色饰边，一个中世纪远程兵种的轮廓和配色参考。作者声明未用生成式 AI。",
+    "url": "https://dead-pixelsz.itch.io/elf-archer",
+    "imageUrl": "/covers/itch-dead-pixelsz-elf-archer.jpg",
+    "source": "itch",
+    "sourceId": "itch-dead-pixelsz-elf-archer",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-pointclair-imperivm-roman-architecture",
+    "type": "inspiration",
+    "title": "IMPERIVM 罗马建筑",
+    "summary": "24 座罗马建筑加两种功能状态，共用一套等距网格，带占地和锚点图集，城市经营游戏的建筑图鉴可以照这个排。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://pointclair.itch.io/imperivm-roman-architecture",
+    "imageUrl": "/covers/itch-pointclair-imperivm-roman-architecture.jpg",
+    "source": "itch",
+    "sourceId": "itch-pointclair-imperivm-roman-architecture",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-skywieldgames-cozy-farm-pixel-art-pack-32px",
+    "type": "inspiration",
+    "title": "温馨农场像素包 32px",
+    "summary": "农舍、季节地块、室内和作物一整套 32px 素材，四季换色的农场小屋读起来很舒服。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://skywieldgames.itch.io/cozy-farm-pixel-art-pack-32px",
+    "imageUrl": "/covers/itch-skywieldgames-cozy-farm-pixel-art-pack-32px.jpg",
+    "source": "itch",
+    "sourceId": "itch-skywieldgames-cozy-farm-pixel-art-pack-32px",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-alexdotcodes-modern-factory-warehouse",
+    "type": "inspiration",
+    "title": "现代工厂与仓库 16×16 图块",
+    "summary": "带黄黑警示线的工厂地面、传送线和仓库货架，工业经营类游戏的设施读法清楚。作者声明未用生成式 AI。",
+    "url": "https://alexdotcodes.itch.io/modern-factory-warehouse",
+    "imageUrl": "/covers/itch-alexdotcodes-modern-factory-warehouse.jpg",
+    "source": "itch",
+    "sourceId": "itch-alexdotcodes-modern-factory-warehouse",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-maru-98-school-classroom-tileset-16x16-pixel-art-top-down-classroom-interior",
+    "type": "inspiration",
+    "title": "学校教室图块 16×16",
+    "summary": "顶视角教室：课桌、黑板、讲台和木地板，作者标注 No AI，室内小场景的摆放密度可以参考。",
+    "url": "https://maru-98.itch.io/school-classroom-tileset-16x16-pixel-art-top-down-classroom-interior",
+    "imageUrl": "/covers/itch-maru-98-school-classroom-tileset-16x16-pixel-art-top-down-classroom-interior.jpg",
+    "source": "itch",
+    "sourceId": "itch-maru-98-school-classroom-tileset-16x16-pixel-art-top-down-classroom-interior",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tfstudiogames-night-city-free-demo",
+    "type": "inspiration",
+    "title": "Night City 2:1 等距夜城（免费样本）",
+    "summary": "街角图块、亮灯的商店、蛇头路灯和两件道具，2:1 等距的夜景灯光处理很集中，作者标注 No AI。",
+    "url": "https://tfstudiogames.itch.io/night-city-free-demo",
+    "imageUrl": "/covers/itch-tfstudiogames-night-city-free-demo.jpg",
+    "source": "itch",
+    "sourceId": "itch-tfstudiogames-night-city-free-demo",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-destroyerkoval-psx-dungeon-tavern-kit",
+    "type": "inspiration",
+    "title": "PSX 地牢与酒馆套件",
+    "summary": "57 件 PS1 风中世纪道具加 22 张石砖木贴图：木桶、盾牌、酒馆家具，中世纪低多边形室内正好是骑砍气质。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://destroyerkoval.itch.io/psx-dungeon-tavern-kit",
+    "imageUrl": "/covers/itch-destroyerkoval-psx-dungeon-tavern-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-destroyerkoval-psx-dungeon-tavern-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-rizzwizardsstudios-low-poly-dark-frozen-rimewall-pack",
+    "type": "inspiration",
+    "title": "PSX 暗冻结冰墙包",
+    "summary": "170 个冰封低模：巨型冰厅、冰川、冻村和商人大厅，带水与冰面，北境据点的整体造型可以整套看。作者声明未用生成式 AI。",
+    "url": "https://rizzwizardsstudios.itch.io/low-poly-dark-frozen-rimewall-pack",
+    "imageUrl": "/covers/itch-rizzwizardsstudios-low-poly-dark-frozen-rimewall-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rizzwizardsstudios-low-poly-dark-frozen-rimewall-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2129501112600588738",
+    "type": "inspiration",
+    "title": "3D 像素农场与村庄包",
+    "summary": "108 个体素模型：谷仓、风车、三阶段作物、16 种动物姿势、拖拉机和村民，体素农庄的小建筑体量统一。",
+    "url": "https://x.com/gameassetstr/status/2129501112600588738",
+    "imageUrl": "/covers/x-2129501112600588738.jpg",
+    "source": "x",
+    "sourceId": "x-2129501112600588738",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-lowbitlab-psx-night-bus-depot",
+    "type": "inspiration",
+    "title": "PSX 夜间公交站场",
+    "summary": "148 个 PS1 低模：能走进去的夜班公交、车站、带地沟的车库和候车亭，附演示关卡，看低分辨率 3D 怎么搭一个完整场地。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://lowbitlab.itch.io/psx-night-bus-depot",
+    "imageUrl": "/covers/itch-lowbitlab-psx-night-bus-depot.jpg",
+    "source": "itch",
+    "sourceId": "itch-lowbitlab-psx-night-bus-depot",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-decaz-scriptorium-ui-kit-medieval-pixel-art-interface",
+    "type": "inspiration",
+    "title": "Scriptorium 中世纪像素界面包",
+    "summary": "42 个木头加羊皮纸风格的 UI 精灵，九宫格可拉伸，主菜单和按钮读起来就是手抄本气质，作者标注未用 AI。",
+    "url": "https://decaz.itch.io/scriptorium-ui-kit-medieval-pixel-art-interface",
+    "imageUrl": "/covers/itch-decaz-scriptorium-ui-kit-medieval-pixel-art-interface.jpg",
+    "source": "itch",
+    "sourceId": "itch-decaz-scriptorium-ui-kit-medieval-pixel-art-interface",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-luminescence-studios-tavernlight-pixel-ui",
+    "type": "inspiration",
+    "title": "Tavernlight 奇幻像素 UI 套件",
+    "summary": "五套主题的面板、按钮、血条、物品格、45 个图标和光标，九宫格可用，深蓝底配红心血条和金色图标，可以对照主题切换的做法。作者声明未用生成式 AI。",
+    "url": "https://luminescence-studios.itch.io/tavernlight-pixel-ui",
+    "imageUrl": "/covers/itch-luminescence-studios-tavernlight-pixel-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-luminescence-studios-tavernlight-pixel-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-pointclair-imperivm-roman-economy-resources",
+    "type": "inspiration",
+    "title": "IMPERIVM 罗马经济与资源图标",
+    "summary": "64 种罗马资源图标加 16 个功能变体：钱币、陶罐、粮食、矿料，资源栏和贸易面板可以直接参考分类。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://pointclair.itch.io/imperivm-roman-economy-resources",
+    "imageUrl": "/covers/itch-pointclair-imperivm-roman-economy-resources.jpg",
+    "source": "itch",
+    "sourceId": "itch-pointclair-imperivm-roman-economy-resources",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-marshma11owman-banners-and-bastions-free",
+    "type": "inspiration",
+    "title": "旗帜与堡垒：免费像素纹章",
+    "summary": "30 个像素盾牌、旗帜和印章，16/32/64 三种尺寸六套配色，阵营标识和战旗图标可以照着出。作者声明未用生成式 AI。",
+    "url": "https://marshma11owman.itch.io/banners-and-bastions-free",
+    "imageUrl": "/covers/itch-marshma11owman-banners-and-bastions-free.jpg",
+    "source": "itch",
+    "sourceId": "itch-marshma11owman-banners-and-bastions-free",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-double-e-yay-free-pixel-deckbuilder-card-ui",
+    "type": "inspiration",
+    "title": "免费像素卡牌界面（暗色与羊皮纸）",
+    "summary": "74 个手绘 64×88 卡框，6 种稀有度、8 张卡背和箔光效果，两套主题可切换，作者标注 No AI。",
+    "url": "https://double-e-yay.itch.io/free-pixel-deckbuilder-card-ui",
+    "imageUrl": "/covers/itch-double-e-yay-free-pixel-deckbuilder-card-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-double-e-yay-free-pixel-deckbuilder-card-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-skywieldgames-fantasy-ui-icons-pack",
+    "type": "inspiration",
+    "title": "奇幻 UI 与图标包",
+    "summary": "145 个图标加血条、栏位和按钮面板，剑、盾、药水的符号语言统一，RPG 装备栏参考。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://skywieldgames.itch.io/fantasy-ui-icons-pack",
+    "imageUrl": "/covers/itch-skywieldgames-fantasy-ui-icons-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-skywieldgames-fantasy-ui-icons-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-kibbitz-tavern-cooking-kit",
+    "type": "inspiration",
+    "title": "奇幻酒馆与烹饪套件",
+    "summary": "菜肴、动画炉火和酒馆小物件，暖黄色调的场景配上物品图标，酒馆经营的氛围图很到位。作者声明未用生成式 AI。",
+    "url": "https://kibbitz.itch.io/tavern-cooking-kit",
+    "imageUrl": "/covers/itch-kibbitz-tavern-cooking-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-kibbitz-tavern-cooking-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-kibbitz-travel-camp-kit",
+    "type": "inspiration",
+    "title": "旅行营地与篝火套件",
+    "summary": "帐篷、篝火、休息动画和夜色背景，行军扎营一类的场景素材，适合中世纪远征题材。作者声明未用生成式 AI。",
+    "url": "https://kibbitz.itch.io/travel-camp-kit",
+    "imageUrl": "/covers/itch-kibbitz-travel-camp-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-kibbitz-travel-camp-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-cairoscreatives-chinese-mythology-rpg-icon-megapack",
+    "type": "inspiration",
+    "title": "天朝：中国神话 RPG 图标大礼包",
+    "summary": "520 个图标、28 个分类，覆盖法宝、丹药、神兽，东方题材的图标配色和轮廓可以参考。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://cairoscreatives.itch.io/chinese-mythology-rpg-icon-megapack",
+    "imageUrl": "/covers/itch-cairoscreatives-chinese-mythology-rpg-icon-megapack.jpg",
+    "source": "itch",
+    "sourceId": "itch-cairoscreatives-chinese-mythology-rpg-icon-megapack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-cozycornergames-studio-honeycrumb-ui",
+    "type": "inspiration",
+    "title": "Honeycrumb 温馨像素 UI（网页游戏）",
+    "summary": "奶油色面板配蜂蜜色按钮、开关、血条和对话框，柔和的暖色调很贴近你锁定的沙色加蓝色按钮风格。作者声明未用生成式 AI。",
+    "url": "https://cozycornergames-studio.itch.io/honeycrumb-ui",
+    "imageUrl": "/covers/itch-cozycornergames-studio-honeycrumb-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-cozycornergames-studio-honeycrumb-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-07",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2129383901218963538",
     "type": "game",
     "title": "Forager: Kingdoms 浮岛王国",
