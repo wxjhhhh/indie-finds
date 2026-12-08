@@ -1,5 +1,672 @@
 [
   {
+    "id": "x-2129464731778056291",
+    "type": "game",
+    "title": "步兵试关（hamsteroforion）",
+    "summary": "在较简单的关卡里试新的步兵单位：低面三维战场上队伍站成一排推进，作者还在调单位表现。开发中。X 收藏。",
+    "url": "https://x.com/hamsteroforion/status/2129464731778056291",
+    "imageUrl": "/covers/x-2129464731778056291.jpg",
+    "source": "x",
+    "sourceId": "2129464731778056291",
+    "tags": [
+      "rts",
+      "infantry",
+      "low-poly",
+      "devlog",
+      "x-bookmark",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2129717728814432479",
+    "type": "shader",
+    "title": "Normal Map Studio 法线贴图工坊",
+    "summary": "veezen3d 的另一套工具：在三维模型上直接画、雕法线细节，用在个人项目里。演示里笔刷一扫，装甲表面就多出凸起。X 收藏。",
+    "url": "https://x.com/veezen3d/status/2129717728814432479",
+    "imageUrl": "/covers/x-2129717728814432479.jpg",
+    "source": "x",
+    "sourceId": "2129717728814432479",
+    "tags": [
+      "normal-map",
+      "tool",
+      "tech-art",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129596776453984739",
+    "type": "shader",
+    "title": "Miso Editor 精灵堆叠",
+    "summary": "把三维物体转成 8～64 个方向的堆叠精灵（sprite stacking），像素风编辑器 Miso 的附加功能，还在 beta。X 收藏。",
+    "url": "https://x.com/Fnao32978420/status/2129596776453984739",
+    "imageUrl": "/covers/x-2129596776453984739.jpg",
+    "source": "x",
+    "sourceId": "2129596776453984739",
+    "tags": [
+      "sprite-stacking",
+      "pixel",
+      "tool",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129305467604386137",
+    "type": "shader",
+    "title": "Dopeness 布尔运算",
+    "summary": "vapgames 给自己的 Dopeness 建模系统加了布尔：在干净拓扑上做差集/并集，专门避开 T 形接缝。演示里切开的网格很清楚。X 收藏。",
+    "url": "https://x.com/vapgames/status/2129305467604386137",
+    "imageUrl": "/covers/x-2129305467604386137.jpg",
+    "source": "x",
+    "sourceId": "2129305467604386137",
+    "tags": [
+      "boolean",
+      "modeling",
+      "tech-art",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129791340682854813",
+    "type": "game",
+    "title": "Kartboard 纸箱卡丁",
+    "summary": "makio64 用 3D Garden 资产做的 three.js + WebGPU 卡丁：纸箱火箭和胶带坦克在赛道上飙，零件还会标三角形数。浏览器可玩。",
+    "url": "https://x.com/WebGL_WebGPU/status/2129791340682854813",
+    "imageUrl": "/covers/x-2129791340682854813.jpg",
+    "source": "x",
+    "sourceId": "2129791340682854813",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "racing",
+      "browser",
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "沙盒/探索"
+    ]
+  },
+  {
+    "id": "x-2130035600413843582",
+    "type": "game",
+    "title": "虚构陆块大战略（ShimazuSystems）",
+    "summary": "把真实世界改成虚构陆块的复杂模拟：不是单纯的军事 RTS，还带时代议题与仿真层。开发中。X 帖子。",
+    "url": "https://x.com/ShimazuSystems/status/2130035600413843582",
+    "imageUrl": "/covers/x-2130035600413843582.jpg",
+    "source": "x",
+    "sourceId": "2130035600413843582",
+    "tags": [
+      "grand-strategy",
+      "simulation",
+      "rts",
+      "map",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2129931562779074614",
+    "type": "game",
+    "title": "程序化建造系统（OfficialVoldar）",
+    "summary": "Unity 程序化游戏里的建造系统改进：在起伏地形上拉起建筑与道路，俯视里整片聚落在长。开发中。",
+    "url": "https://x.com/OfficialVoldar/status/2129931562779074614",
+    "imageUrl": "/covers/x-2129931562779074614.jpg",
+    "source": "x",
+    "sourceId": "2129931562779074614",
+    "tags": [
+      "procedural",
+      "building",
+      "unity",
+      "city-builder",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2130037286880550930",
+    "type": "game",
+    "title": "日落红杉世界（bit_byte_bit_）",
+    "summary": "Godot 里画大陆、种巨型红杉：日落光照把树冠和地平线染成暖色，偏治愈的世界搭建。开发中。",
+    "url": "https://x.com/bit_byte_bit_/status/2130037286880550930",
+    "imageUrl": "/covers/x-2130037286880550930.jpg",
+    "source": "x",
+    "sourceId": "2130037286880550930",
+    "tags": [
+      "godot",
+      "worldbuilding",
+      "cozy",
+      "trees",
+      "沙盒/探索",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "沙盒/探索",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129992004600037526",
+    "type": "game",
+    "title": "月球即时战略（ChipkenBeak）",
+    "summary": "Godot 做的月球 RTS 片段：灰色月面、单位与建筑在俯视战场上交火。开发中。",
+    "url": "https://x.com/ChipkenBeak/status/2129992004600037526",
+    "imageUrl": "/covers/x-2129992004600037526.jpg",
+    "source": "x",
+    "sourceId": "2129992004600037526",
+    "tags": [
+      "godot",
+      "rts",
+      "moon",
+      "indie",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2129781349699420442",
+    "type": "game",
+    "title": "Medieval Kingdoms II 中世纪王国 II",
+    "summary": "Godot 单人做的大型策略：中世纪王国经营与征战，地图和界面都是三维/立体感布局。开发中。",
+    "url": "https://x.com/ABRH110/status/2129781349699420442",
+    "imageUrl": "/covers/x-2129781349699420442.jpg",
+    "source": "x",
+    "sourceId": "2129781349699420442",
+    "tags": [
+      "godot",
+      "strategy",
+      "medieval",
+      "kingdom",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "x-2129870321536860383",
+    "type": "game",
+    "title": "Arcana Tycoon 奥秘大亨",
+    "summary": "把大富翁骰子换成 78 张塔罗：阳光桌面上的三维桌游肉鸽，换一块同音路牌就会改写现实。独立开发中。",
+    "url": "https://x.com/snowwolf918/status/2129870321536860383",
+    "imageUrl": "/covers/x-2129870321536860383.jpg",
+    "source": "x",
+    "sourceId": "2129870321536860383",
+    "tags": [
+      "tycoon",
+      "tabletop",
+      "roguelike",
+      "3d",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2129942883021304316",
+    "type": "shader",
+    "title": "Small Magic 首领 Hyperion",
+    "summary": "浏览器可玩的 Small Magic 里第一个首领 Hyperion：从概念到上线三天，特效与模型都在标签页里跑。作者拆了制作流程。",
+    "url": "https://x.com/BlendiByl/status/2129942883021304316",
+    "imageUrl": "/covers/x-2129942883021304316.jpg",
+    "source": "x",
+    "sourceId": "2129942883021304316",
+    "tags": [
+      "boss",
+      "vfx",
+      "browser",
+      "gamedev"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129863504048128469",
+    "type": "shader",
+    "title": "maneki-vfx：用 JSON 写 Godot 特效",
+    "summary": "开源 maneki-vfx：用自然语言或截图描述特效，写成 JSON 再编译成 Godot 着色器。演示是夜林里一颗拖火尾的流星砸下。",
+    "url": "https://x.com/8x8x8_x/status/2129863504048128469",
+    "imageUrl": "/covers/x-2129863504048128469.jpg",
+    "source": "x",
+    "sourceId": "2129863504048128469",
+    "tags": [
+      "godot",
+      "vfx",
+      "shader",
+      "open-source",
+      "agent"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129907957341041056",
+    "type": "shader",
+    "title": "Sky Plus 天空引擎重写",
+    "summary": "SMOUSE 把 Sky Plus 天空引擎推倒重写：程序化云与大气能做出更大幅度的体积光和云海翻涌。UE 向插件。",
+    "url": "https://x.com/SMOUSE_CG/status/2129907957341041056",
+    "imageUrl": "/covers/x-2129907957341041056.jpg",
+    "source": "x",
+    "sourceId": "2129907957341041056",
+    "tags": [
+      "sky",
+      "volumetric",
+      "clouds",
+      "unreal"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129914500610761079",
+    "type": "shader",
+    "title": "手写 WGSL 的 WebGPU 渲染器（KanaWorks）",
+    "summary": "不用 three.js，TypeScript + 手写 WGSL 直接喂 WebGPU：约 93 万多边形一次绘制，配 Uber Shader。底层吞吐演示。",
+    "url": "https://x.com/KanaWorks_AI/status/2129914500610761079",
+    "imageUrl": "/covers/x-2129914500610761079.jpg",
+    "source": "x",
+    "sourceId": "2129914500610761079",
+    "tags": [
+      "webgpu",
+      "wgsl",
+      "renderer",
+      "performance"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129923883184882079",
+    "type": "shader",
+    "title": "顶点色驱动的开关旋钮（fffffrolov）",
+    "summary": "Unity 里用顶点色标出哪些顶点能动，着色器让开关旋钮跟着转。Jettelly 转发的小技巧。",
+    "url": "https://x.com/jettelly/status/2129923883184882079",
+    "imageUrl": "/covers/x-2129923883184882079.jpg",
+    "source": "x",
+    "sourceId": "2129923883184882079",
+    "tags": [
+      "unity",
+      "shader",
+      "vertex-color",
+      "animation"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129803088546414932",
+    "type": "shader",
+    "title": "随相机偏移 UV 的假宝石反射",
+    "summary": "Unity 宝石着色器：相机一动就挪 UV，假装宝石内部有反射。Jettelly 拆解。",
+    "url": "https://x.com/jettelly/status/2129803088546414932",
+    "imageUrl": "/covers/x-2129803088546414932.jpg",
+    "source": "x",
+    "sourceId": "2129803088546414932",
+    "tags": [
+      "unity",
+      "shader",
+      "gem",
+      "uv",
+      "fake-reflection"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2130069733345288200",
+    "type": "shader",
+    "title": "Godot 螃蟹扫描仪（射线行进）",
+    "summary": "拖动滑条，射线行进着色器一层层剖开一只螃蟹，看清内部结构。Godot 教学小品。",
+    "url": "https://x.com/jettelly/status/2130069733345288200",
+    "imageUrl": "/covers/x-2130069733345288200.jpg",
+    "source": "x",
+    "sourceId": "2130069733345288200",
+    "tags": [
+      "godot",
+      "raymarching",
+      "shader",
+      "sdf"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129893690252710286",
+    "type": "shader",
+    "title": "Compute Shader 雷达 HUD（Nik Lever）",
+    "summary": "用 compute shader 把雷达式 HUD 叠在相机画面上，像飞机座舱。Unity 教程项目。",
+    "url": "https://x.com/jettelly/status/2129893690252710286",
+    "imageUrl": "/covers/x-2129893690252710286.jpg",
+    "source": "x",
+    "sourceId": "2129893690252710286",
+    "tags": [
+      "unity",
+      "compute-shader",
+      "hud",
+      "radar"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2130091460364304533",
+    "type": "shader",
+    "title": "Unity VFX 第四天（L0BA90567）",
+    "summary": "连续练 Unity 特效的第四天：作者说终于开始有“特效脑”，画面里是进行中的粒子与光效实验。",
+    "url": "https://x.com/L0BA90567/status/2130091460364304533",
+    "imageUrl": "/covers/x-2130091460364304533.jpg",
+    "source": "x",
+    "sourceId": "2130091460364304533",
+    "tags": [
+      "unity",
+      "vfx",
+      "learning",
+      "particles"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129821300390842864",
+    "type": "shader",
+    "title": "可走进的房间重建（PsudoKit）",
+    "summary": "同一间卧室两张照片对比：右边用 AI+代码建成可走进的三维房间，灯、吉他、琴键都能点。浏览器交互。",
+    "url": "https://x.com/PsudoKit/status/2129821300390842864",
+    "imageUrl": "/covers/x-2129821300390842864.jpg",
+    "source": "x",
+    "sourceId": "2129821300390842864",
+    "tags": [
+      "threejs",
+      "room",
+      "interactive",
+      "reconstruction"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129901241073385846",
+    "type": "shader",
+    "title": "hypbr：给 Agent 用的无缝 PBR 材质库",
+    "summary": "500 套可平铺 PBR 材质，带规格卡给 AI agent：任意分辨率无接缝，400 套对着真实 CC0 扫描校准。",
+    "url": "https://x.com/dextune/status/2129901241073385846",
+    "imageUrl": "/covers/x-2129901241073385846.jpg",
+    "source": "x",
+    "sourceId": "2129901241073385846",
+    "tags": [
+      "pbr",
+      "materials",
+      "tooling",
+      "ai-agent"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "x-2129946817249095994",
+    "type": "shader",
+    "title": "WGSL Uber Shader 单次绘制（VedaAI）",
+    "summary": "同样绕过 three.js、手写 WGSL 驱动 WebGPU 的吞吐向分享：单次 draw call 塞进海量多边形与 Uber Shader。",
+    "url": "https://x.com/VedaAI00/status/2129946817249095994",
+    "imageUrl": "/covers/x-2129946817249095994.jpg",
+    "source": "x",
+    "sourceId": "2129946817249095994",
+    "tags": [
+      "webgpu",
+      "wgsl",
+      "uber-shader",
+      "performance"
+    ],
+    "collectedAt": "2026-12-08"
+  },
+  {
+    "id": "steam-5419920",
+    "type": "game",
+    "title": "Pyreroad 焰途",
+    "summary": "两座要塞、一条必经之路：在六边形浮岛上摆攻城器械迷宫守住进路，再集结骑兵、攻城锤与塔楼去拔对方的城。三维低面风。Steam，$8.49。",
+    "url": "https://store.steampowered.com/app/5419920/",
+    "imageUrl": "/covers/steam-5419920.jpg",
+    "source": "steam",
+    "sourceId": "5419920",
+    "tags": [
+      "strategy",
+      "hex",
+      "siege",
+      "low-poly",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "steam-5112150",
+    "type": "game",
+    "title": "Steel Wolverines: Modern Armored Combat",
+    "summary": "偏经典 90 年代风的现代装甲战回合战术：自组战斗群，在树林与村镇地形上侦察、交火。Early Access。Steam，$12.59。",
+    "url": "https://store.steampowered.com/app/5112150/",
+    "imageUrl": "/covers/steam-5112150.jpg",
+    "source": "steam",
+    "sourceId": "5112150",
+    "tags": [
+      "tactics",
+      "wargame",
+      "modern",
+      "tanks",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-sumchi-heromarch",
+    "type": "game",
+    "title": "HeroMarch 英雄行军",
+    "summary": "在真实历史战场上指挥一支真实编制的军队：三维像素风战场，浏览器免费玩。开发中，AI 辅助建模与代码。",
+    "url": "https://sumchi.itch.io/heromarch",
+    "imageUrl": "/covers/itch-sumchi-heromarch.jpg",
+    "source": "itch",
+    "sourceId": "sumchi-heromarch",
+    "tags": [
+      "rts",
+      "historical",
+      "3d",
+      "browser",
+      "medieval",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-makeen-technology-ash-and-rime",
+    "type": "game",
+    "title": "Ash & Rime 灰烬与霜",
+    "summary": "带领少量定居者熬过北方严冬：低面三维殖民地，建屋、囤粮、撑过暴雪。浏览器免费。",
+    "url": "https://makeen-technology.itch.io/ash-and-rime",
+    "imageUrl": "/covers/itch-makeen-technology-ash-and-rime.jpg",
+    "source": "itch",
+    "sourceId": "makeen-technology-ash-and-rime",
+    "tags": [
+      "colony-sim",
+      "city-builder",
+      "low-poly",
+      "winter",
+      "browser",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-inferno7-broken-union",
+    "type": "game",
+    "title": "Broken Union 破裂联邦",
+    "summary": "老派等距三维 RTS：建基地、造单位，可单人、合作或对战。浏览器免费。",
+    "url": "https://inferno7.itch.io/broken-union",
+    "imageUrl": "/covers/itch-inferno7-broken-union.jpg",
+    "source": "itch",
+    "sourceId": "inferno7-broken-union",
+    "tags": [
+      "rts",
+      "isometric",
+      "base-building",
+      "browser",
+      "multiplayer",
+      "itch",
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-neakreach-golden-land",
+    "type": "game",
+    "title": "Golden Land 金色大地（试玩）",
+    "summary": "东南亚中世纪低面三维 RTS：建基地、征战，历史题材。试玩版免费。",
+    "url": "https://neakreach.itch.io/golden-land",
+    "imageUrl": "/covers/itch-neakreach-golden-land.jpg",
+    "source": "itch",
+    "sourceId": "neakreach-golden-land",
+    "tags": [
+      "rts",
+      "low-poly",
+      "medieval",
+      "southeast-asia",
+      "demo",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-forge88-burg-mud-and-majest",
+    "type": "game",
+    "title": "BURG — Mud and Majesty",
+    "summary": "从第一堆篝火把中世纪市镇养成热闹集市：泥泞街道、木屋与桥上的人来人往。城建经营，开发中。",
+    "url": "https://forge88.itch.io/burg-mud-and-majest",
+    "imageUrl": "/covers/itch-forge88-burg-mud-and-majest.jpg",
+    "source": "itch",
+    "sourceId": "forge88-burg-mud-and-majest",
+    "tags": [
+      "city-builder",
+      "medieval",
+      "management",
+      "itch",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-dborta1-intergalactic-war-ground-war",
+    "type": "game",
+    "title": "Intergalactic War: Ground War",
+    "summary": "科幻地面大战原型：可指挥上万士兵、坦克与炮艇，也能切到第一人称。三维战场。",
+    "url": "https://dborta1.itch.io/intergalactic-war-ground-war",
+    "imageUrl": "/covers/itch-dborta1-intergalactic-war-ground-war.jpg",
+    "source": "itch",
+    "sourceId": "dborta1-intergalactic-war-ground-war",
+    "tags": [
+      "rts",
+      "sci-fi",
+      "large-scale",
+      "prototype",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "itch-kuklam-kuklams-trench-line",
+    "type": "game",
+    "title": "Kuklam's Trench Line 战壕线",
+    "summary": "一战战壕经营：挖壕、补给、挡住一波波进攻。基地建设 × 防守。",
+    "url": "https://kuklam.itch.io/kuklams-trench-line",
+    "imageUrl": "/covers/itch-kuklam-kuklams-trench-line.jpg",
+    "source": "itch",
+    "sourceId": "kuklam-kuklams-trench-line",
+    "tags": [
+      "trench",
+      "ww1",
+      "base-building",
+      "tower-defense",
+      "itch",
+      "骑砍/战争",
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "骑砍/战争",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-ageofmamut-mamuts-y-coronas",
+    "type": "game",
+    "title": "Mamuts y Coronas 猛犸与王冠",
+    "summary": "卡通低面即时战略：从猎猛犸一路打到建国为王。可单人也可多人。",
+    "url": "https://ageofmamut.itch.io/mamuts-y-coronas",
+    "imageUrl": "/covers/itch-ageofmamut-mamuts-y-coronas.jpg",
+    "source": "itch",
+    "sourceId": "ageofmamut-mamuts-y-coronas",
+    "tags": [
+      "rts",
+      "low-poly",
+      "cartoon",
+      "historical",
+      "itch",
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-08",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
     "id": "itch-kelano-studio-winter-textures",
     "type": "inspiration",
     "title": "冬季无缝贴图 32×32（30 张）",
