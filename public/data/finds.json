@@ -1,5 +1,547 @@
 [
   {
+    "id": "x-2130420920611201126",
+    "type": "game",
+    "title": "Kresy w mroku 黑暗边境（szymon_rozek）",
+    "summary": "Unity 做的黑暗斯拉夫风 RTS：低面林地里木栅、木屋和池塘围成小村，士兵在泥路上交火，法师蓄力放出绿色法术圈。开发中。",
+    "url": "https://x.com/szymon_rozek/status/2130420920611201126",
+    "imageUrl": "/covers/x-2130420920611201126.jpg",
+    "source": "x",
+    "sourceId": "2130420920611201126",
+    "tags": [
+      "unity",
+      "rts",
+      "slavic",
+      "low-poly"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2130431793543168277",
+    "type": "game",
+    "title": "Veni, Vidi, Vici 战术棋盘 RTS（miojao_design）",
+    "summary": "把动画短片 Veni, Vidi, Vici 的世界观做成 Godot 回合制战术棋盘 + RTS：黄白格棋盘上摆着红色低面棋子和神庙，正在测网格、资源和 3D 视觉。早期。",
+    "url": "https://x.com/miojao_design/status/2130431793543168277",
+    "imageUrl": "/covers/x-2130431793543168277.jpg",
+    "source": "x",
+    "sourceId": "2130431793543168277",
+    "tags": [
+      "godot",
+      "rts",
+      "chess",
+      "turn-based",
+      "3d"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "x-2130006078847078826",
+    "type": "game",
+    "title": "中世纪攻城模拟（Marlenuii）",
+    "summary": "作者用手机 + AI 做的浏览器三维攻城模拟：three.js 渲染 + Rapier 物理，投石机会动、石弹飞出，城堡逐步被砸塌、碎石四散，还有火、烟和尘。手机浏览器可交互。",
+    "url": "https://x.com/Marlenuii/status/2130006078847078826",
+    "imageUrl": "/covers/x-2130006078847078826.jpg",
+    "source": "x",
+    "sourceId": "2130006078847078826",
+    "tags": [
+      "threejs",
+      "rapier",
+      "physics",
+      "siege",
+      "destruction"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "骑砍/战争",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-markeyev-sunny-settlers",
+    "type": "game",
+    "title": "Sunny Settlers 阳光定居者",
+    "summary": "Unity 低面中世纪城建 / RTS：草坡上铺田垄和道路，石塔、木屋、村民散布，支持 1v1。HTML5 / Windows / macOS，免费。",
+    "url": "https://markeyev.itch.io/sunny-settlers",
+    "imageUrl": "/covers/itch-markeyev-sunny-settlers.jpg",
+    "source": "itch",
+    "sourceId": "markeyev-sunny-settlers",
+    "tags": [
+      "unity",
+      "city-builder",
+      "rts",
+      "low-poly",
+      "medieval",
+      "itch"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-ohmcodes-frozencore",
+    "type": "game",
+    "title": "Frozen Core 冰封核心",
+    "summary": "冬日村庄生存 / 城建：雪原上围着篝火的小聚落，要撑住火堆直到解冻。标签为 3D、基地建设、城建、Unreal Engine。HTML5 免费。",
+    "url": "https://ohmcodes.itch.io/frozencore",
+    "imageUrl": "/covers/itch-ohmcodes-frozencore.jpg",
+    "source": "itch",
+    "sourceId": "ohmcodes-frozencore",
+    "tags": [
+      "unreal",
+      "winter",
+      "survival",
+      "city-builder",
+      "base-building",
+      "itch"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "itch-piruxgames-little-stronghold",
+    "type": "game",
+    "title": "Little Stronghold 小要塞",
+    "summary": "体素地图上的回合制 4X：铺路、养军队、争夺王冠，地图上城堡、河流、农田和森林分块清楚。开发中，Windows / macOS，$12.99。",
+    "url": "https://piruxgames.itch.io/little-stronghold",
+    "imageUrl": "/covers/itch-piruxgames-little-stronghold.jpg",
+    "source": "itch",
+    "sourceId": "piruxgames-little-stronghold",
+    "tags": [
+      "voxel",
+      "4x",
+      "turn-based",
+      "medieval",
+      "itch"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "itch-fabszzz-mortal-ascent",
+    "type": "game",
+    "title": "Mortal Ascent 凡人飞升",
+    "summary": "Godot 像素 3D 仙侠 RTS：带门派、培养弟子渡劫，摧毁魔坛。等距视角里中式殿宇、石塔和青色法阵，原型阶段，Windows / Linux 免费。",
+    "url": "https://fabszzz.itch.io/mortal-ascent",
+    "imageUrl": "/covers/itch-fabszzz-mortal-ascent.jpg",
+    "source": "itch",
+    "sourceId": "fabszzz-mortal-ascent",
+    "tags": [
+      "godot",
+      "pixel-3d",
+      "xianxia",
+      "rts",
+      "isometric",
+      "itch"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-4010050",
+    "type": "game",
+    "title": "Rule of Iron: Dark Age 铁之律：黑暗时代",
+    "summary": "两层结构的中世纪策略：回合制大地图经营城市、人口和军队，实时战斗里指挥数万个单独模拟的士兵。尽量用模拟而不是数值决定结果。Steam，$29.74。",
+    "url": "https://store.steampowered.com/app/4010050/",
+    "imageUrl": "/covers/steam-4010050.jpg",
+    "source": "steam",
+    "sourceId": "4010050",
+    "tags": [
+      "medieval",
+      "strategy",
+      "simulation",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS",
+      "骑砍/战争"
+    ]
+  },
+  {
+    "id": "steam-4440620",
+    "type": "game",
+    "title": "Archipelago Dreams 群岛之梦",
+    "summary": "城建 + 第一人称漫游：在海岛上建城，码头木栈桥连着各岛，还能走进去、用喷气背包飞过整片场景，有夜间模式。Steam，$8.99。",
+    "url": "https://store.steampowered.com/app/4440620/",
+    "imageUrl": "/covers/steam-4440620.jpg",
+    "source": "steam",
+    "sourceId": "4440620",
+    "tags": [
+      "city-builder",
+      "island",
+      "toy",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-5525510",
+    "type": "game",
+    "title": "Project S - Tabletop RTS 桌面 RTS",
+    "summary": "三维桌面 RTS：指挥微缩机器人，抢工厂、破敌方护盾、空投增援。10 个阵营、10 颗星球 40 个任务，支持 SteamVR 和跨平台 1v1。Steam，$14.99。",
+    "url": "https://store.steampowered.com/app/5525510/",
+    "imageUrl": "/covers/steam-5525510.jpg",
+    "source": "steam",
+    "sourceId": "5525510",
+    "tags": [
+      "rts",
+      "tabletop",
+      "vr",
+      "robots",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-2872600",
+    "type": "game",
+    "title": "Colonies of The Remnant 残余者殖民地",
+    "summary": "末日后殖民地：管理生产、给居民分配任务，抵御僵尸潮，和其他殖民地开战或结盟。聚落用 RTS 模式指挥，防守时可切 FPS。Steam，$10.49。",
+    "url": "https://store.steampowered.com/app/2872600/",
+    "imageUrl": "/covers/steam-2872600.jpg",
+    "source": "steam",
+    "sourceId": "2872600",
+    "tags": [
+      "colony",
+      "post-apocalyptic",
+      "rts",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营",
+      "策略/4X/RTS"
+    ]
+  },
+  {
+    "id": "steam-5083410",
+    "type": "game",
+    "title": "Tales of Pagodia 帕戈迪亚传说",
+    "summary": "超现实城建：在木平台、悬崖和巨大的华丽台座上盖城，建筑层层叠在高台上。Steam，$8.99。",
+    "url": "https://store.steampowered.com/app/5083410/",
+    "imageUrl": "/covers/steam-5083410.jpg",
+    "source": "steam",
+    "sourceId": "5083410",
+    "tags": [
+      "city-builder",
+      "surreal",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-5225710",
+    "type": "game",
+    "title": "Regnare 王权",
+    "summary": "骑在马背上治理王国的 3D 生存策略：招募子民，在地形允许的地方建造，抵挡夜晚。可探索岛屿，支持合作。Steam，$4.99。",
+    "url": "https://store.steampowered.com/app/5225710/",
+    "imageUrl": "/covers/steam-5225710.jpg",
+    "source": "steam",
+    "sourceId": "5225710",
+    "tags": [
+      "survival",
+      "strategy",
+      "kingdom",
+      "low-poly",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "策略/4X/RTS",
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-5440830",
+    "type": "game",
+    "title": "Moorlet 小岛",
+    "summary": "用卡牌一张张扩建的海岛：白天盖房子、塔楼、农田，夜里要防怪物，卡里可能藏着诅咒。每天一个决定影响夜晚。Steam，$9.99。",
+    "url": "https://store.steampowered.com/app/5440830/",
+    "imageUrl": "/covers/steam-5440830.jpg",
+    "source": "steam",
+    "sourceId": "5440830",
+    "tags": [
+      "island",
+      "city-builder",
+      "cards",
+      "cozy",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "steam-4088520",
+    "type": "game",
+    "title": "MeowFactory 喵工厂",
+    "summary": "自动化工厂经营：铺传送带连接机器，在有限空间里做到完美，工人是猫。近未来世界濒临毁灭，只有喵工能让生产复活。Steam，$16.99。",
+    "url": "https://store.steampowered.com/app/4088520/",
+    "imageUrl": "/covers/steam-4088520.jpg",
+    "source": "steam",
+    "sourceId": "4088520",
+    "tags": [
+      "factory",
+      "automation",
+      "cats",
+      "steam"
+    ],
+    "collectedAt": "2026-12-09",
+    "genres": [
+      "城建/殖民/经营"
+    ]
+  },
+  {
+    "id": "x-2130316471750586629",
+    "type": "shader",
+    "title": "体素流体彗星（Useful-Turnip1994）",
+    "summary": "Jettelly 转发：Unity 里用 compute shader 和一个 buffer 跑的体素流体模拟，一颗发光的红球拖着橙红粒子尾迹，像彗星。",
+    "url": "https://x.com/jettelly/status/2130316471750586629",
+    "imageUrl": "/covers/x-2130316471750586629.jpg",
+    "source": "x",
+    "sourceId": "2130316471750586629",
+    "tags": [
+      "unity",
+      "compute-shader",
+      "fluid",
+      "voxel"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130286273214783791",
+    "type": "shader",
+    "title": "GPU 火焰模拟 1420 万体素（alanm_araya）",
+    "summary": "1420 万体素的流体火焰：颜色按普朗克定律算，带光线追踪阴影。先在浏览器做，再搬到 Godot。",
+    "url": "https://x.com/alanm_araya/status/2130286273214783791",
+    "imageUrl": "/covers/x-2130286273214783791.jpg",
+    "source": "x",
+    "sourceId": "2130286273214783791",
+    "tags": [
+      "godot",
+      "fire",
+      "fluid",
+      "voxel",
+      "ray-tracing"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130252359922221462",
+    "type": "shader",
+    "title": "沿岸弯曲的海浪（milo_playbits）",
+    "summary": "航海游戏的水体技巧：离岸同样距离的水描出海岸形状，让波峰沿着这些线推进，浪就会绕着灯塔和海岸弯过去。风格化手绘海面。",
+    "url": "https://x.com/milo_playbits/status/2130252359922221462",
+    "imageUrl": "/covers/x-2130252359922221462.jpg",
+    "source": "x",
+    "sourceId": "2130252359922221462",
+    "tags": [
+      "water",
+      "ocean",
+      "sailing",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130423375990571349",
+    "type": "shader",
+    "title": "程序化 Three.js 草甸（googledevs）",
+    "summary": "从零搭的一整片程序化 Three.js 草甸：日落逆光下的草地和远处山影，Google 开发者账号展示用 Gemini 生成的场景。",
+    "url": "https://x.com/googledevs/status/2130423375990571349",
+    "imageUrl": "/covers/x-2130423375990571349.jpg",
+    "source": "x",
+    "sourceId": "2130423375990571349",
+    "tags": [
+      "threejs",
+      "procedural",
+      "grass",
+      "sunset"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130419792557265318",
+    "type": "shader",
+    "title": "雾峡里的锈船（Zyphorrl，three.js）",
+    "summary": "浏览器里实时跑的 three.js 场景：一艘生锈拖船顶着雾，驶进两面黑色崖壁之间的峡谷，水面反光。",
+    "url": "https://x.com/Zyphorrl/status/2130419792557265318",
+    "imageUrl": "/covers/x-2130419792557265318.jpg",
+    "source": "x",
+    "sourceId": "2130419792557265318",
+    "tags": [
+      "threejs",
+      "fog",
+      "atmosphere",
+      "browser"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130356641275203831",
+    "type": "shader",
+    "title": "程序化中式建筑生成器（chy02905428，Godot）",
+    "summary": "Godot 程序化中式建筑生成器早期 WIP：没有预制房屋模型，每根柱子、斗拱和屋梁都在拖动时实时求解，还能随时掀开屋顶看下面的木构架。",
+    "url": "https://x.com/chy02905428/status/2130356641275203831",
+    "imageUrl": "/covers/x-2130356641275203831.jpg",
+    "source": "x",
+    "sourceId": "2130356641275203831",
+    "tags": [
+      "godot",
+      "procedural",
+      "architecture",
+      "chinese"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130158232320799173",
+    "type": "shader",
+    "title": "雪中钓鱼的熊猫（gofelixpy，three.js WebGPU）",
+    "summary": "three.js + WebGPU + TSL 实时渲染：雪中一只熊猫在河边钓鱼，6.5 万片 GPU 雪花，折射的剖切水面；点河面会起涟漪，点松树会抖落积雪。",
+    "url": "https://x.com/gofelixpy/status/2130158232320799173",
+    "imageUrl": "/covers/x-2130158232320799173.jpg",
+    "source": "x",
+    "sourceId": "2130158232320799173",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "snow",
+      "water",
+      "diorama"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130105289177497845",
+    "type": "shader",
+    "title": "雷暴浮空小岛（creght2023，three.js）",
+    "summary": "three.js 把一场雷暴塞进一座小小的浮空岛：低云、亮窗、分叉闪电和湿街面上的霓虹倒影，可以旋转绕岛看一圈。",
+    "url": "https://x.com/creght2023/status/2130105289177497845",
+    "imageUrl": "/covers/x-2130105289177497845.jpg",
+    "source": "x",
+    "sourceId": "2130105289177497845",
+    "tags": [
+      "threejs",
+      "thunderstorm",
+      "neon",
+      "toy",
+      "diorama"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130380717800436178",
+    "type": "shader",
+    "title": "冰湖上的小木屋（0xxduck，WebGPU）",
+    "summary": "WebGPU 实时渲染的冬日小世界：冰湖上的木屋、GPU 驱动的落雪、发光灯笼和折射的剖切水面，可以转动着看。",
+    "url": "https://x.com/0xxduck/status/2130380717800436178",
+    "imageUrl": "/covers/x-2130380717800436178.jpg",
+    "source": "x",
+    "sourceId": "2130380717800436178",
+    "tags": [
+      "webgpu",
+      "snow",
+      "water",
+      "diorama",
+      "winter"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130044678808678458",
+    "type": "shader",
+    "title": "Pixel Biosphere 像素生物圈（monancho，WebGPU）",
+    "summary": "fixedseed 转发 monancho 的 Pixel Biosphere：浏览器里一颗像素风星球，从一个种子长出来，用 WebGPU，能从轨道一路缩放到一条河岸，没有加载画面，像素画在每个尺度都成立。",
+    "url": "https://x.com/fixedseed/status/2130044678808678458",
+    "imageUrl": "/covers/x-2130044678808678458.jpg",
+    "source": "x",
+    "sourceId": "2130044678808678458",
+    "tags": [
+      "webgpu",
+      "pixel",
+      "planet",
+      "procedural"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "x-2130091615213793661",
+    "type": "shader",
+    "title": "蒲公英慢镜头（ismine91，WebGPU）",
+    "summary": "1/25 速度的蒲公英：每粒种子挂着约 100 根发光细毛，吹一口气种子顺风一颗颗脱离；雾会压住降落伞，飞得少、落得快。用 TypeGPU + react-native-webgpu。",
+    "url": "https://x.com/ismine91/status/2130091615213793661",
+    "imageUrl": "/covers/x-2130091615213793661.jpg",
+    "source": "x",
+    "sourceId": "2130091615213793661",
+    "tags": [
+      "webgpu",
+      "particles",
+      "nature",
+      "slow-motion"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "godot-forum-146916",
+    "type": "shader",
+    "title": "Swell：Godot 免费水体系统",
+    "summary": "Godot 4.7.2+ 的水体系统预览：开阔海面（Gerstner 或 FFT 波、从平静到风暴）、白沫与岸边浪、河流瀑布湖泊、天气、船的浮力与尾迹、水下焦散与光柱、反射折射，也有卡通风格。插件和技术演示将在 GitHub 免费放出。",
+    "url": "https://forum.godotengine.org/t/swell-a-free-water-system-for-godot-4-7-2-some-4-8-features/146916",
+    "imageUrl": "/covers/godot-forum-146916.jpg",
+    "source": "godot",
+    "sourceId": "forum-146916",
+    "tags": [
+      "godot",
+      "water",
+      "ocean",
+      "fft"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
+    "id": "threejs-forum-98714",
+    "type": "shader",
+    "title": "Cyberpunk-Style Transformers 湿街霓虹（WebGPU + Three.js）",
+    "summary": "three.js 论坛展示：WebGPU + Three.js + Blender 实时渲染的赛博朋克风变形金刚玩法演示，雨夜街道湿漉漉，霓虹和车灯在路面拉出长长倒影。",
+    "url": "https://discourse.threejs.org/t/cyberpunk-style-transformers-remake-actual-gameplay-demo/98714",
+    "imageUrl": "/covers/threejs-forum-98714.jpg",
+    "source": "threejs",
+    "sourceId": "forum-98714",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "neon",
+      "wet-surface",
+      "cyberpunk"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
     "id": "x-2129464731778056291",
     "type": "game",
     "title": "步兵试关（hamsteroforion）",
