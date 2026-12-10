@@ -1,5 +1,22 @@
 [
   {
+    "id": "x-2130044774606671910",
+    "type": "shader",
+    "title": "Arbor 昼夜光照（ArborGame）",
+    "summary": "X 收藏。像素森林里从清晨加速到满月夜：篝火的暖光照亮周围草地，夜里萤火虫亮起来，作者问大家觉得 Arbor 的光照怎么样。",
+    "url": "https://x.com/ArborGame/status/2130044774606671910",
+    "imageUrl": "/covers/x-2130044774606671910.jpg",
+    "source": "x",
+    "sourceId": "2130044774606671910",
+    "tags": [
+      "pixelart",
+      "lighting",
+      "day-night",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-09"
+  },
+  {
     "id": "x-2130420920611201126",
     "type": "game",
     "title": "Kresy w mroku 黑暗边境（szymon_rozek）",
