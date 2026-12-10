@@ -1,5 +1,535 @@
 [
   {
+    "id": "x-2130345015104717034",
+    "type": "game",
+    "title": "PESTBOUND 疫缚",
+    "summary": "X 收藏。DayZ 遇上 Teardown 的开放世界僵尸生存：体素建筑会被结构物理整栋拆塌，感染者听枪声和脚步破门。可建基地，PvE/PvP 多人。",
+    "url": "https://x.com/GamewithDave/status/2130345015104717034",
+    "source": "x",
+    "sourceId": "2130345015104717034",
+    "tags": [
+      "voxel",
+      "survival",
+      "destruction",
+      "x-bookmark"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130345015104717034.jpg"
+  },
+  {
+    "id": "x-2130326556413509797",
+    "type": "game",
+    "title": "Sword of the Sea 海之剑",
+    "summary": "X 收藏。冲浪板加海豚再加剑：风格化碧绿海面上，小人踩着发光尾迹滑过沉没的古建筑，海豚在旁边游。",
+    "url": "https://x.com/GiantSquidology/status/2130326556413509797",
+    "source": "x",
+    "sourceId": "2130326556413509797",
+    "tags": [
+      "stylized",
+      "water",
+      "surf",
+      "x-bookmark"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130326556413509797.jpg"
+  },
+  {
+    "id": "x-2130485062349275320",
+    "type": "game",
+    "title": "Tattered Banners 褴褛旗帜",
+    "summary": "X 收藏。从农民举旗的战略 RPG：低面三维林地里小队沿土路推进，有狼群战斗、监视射击和立旗。2027 年一季度抢先体验，有 Demo。",
+    "url": "https://x.com/molotov193/status/2130485062349275320",
+    "source": "x",
+    "sourceId": "2130485062349275320",
+    "tags": [
+      "strategy",
+      "rpg",
+      "low-poly",
+      "x-bookmark"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130485062349275320.jpg"
+  },
+  {
+    "id": "x-2130422417676009513",
+    "type": "game",
+    "title": "100 Bodies in the Grass 草丛百躯",
+    "summary": "X 收藏。中世纪越南抗蒙古入侵：动作 RPG 加塔防。岩壁间石塔和木梯，小队在雾里防守，可筑工事、练民兵，四人合作打程序生成的波次。",
+    "url": "https://x.com/GamewithDave/status/2130422417676009513",
+    "source": "x",
+    "sourceId": "2130422417676009513",
+    "tags": [
+      "tower-defense",
+      "vietnam",
+      "coop",
+      "x-bookmark"
+    ],
+    "genres": [
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130422417676009513.jpg"
+  },
+  {
+    "id": "x-2130805328212029574",
+    "type": "game",
+    "title": "Mulju 三座塔",
+    "summary": "城建游戏 Mulju：从独立建筑师做到首尔开发商。画面并排三座体素风高楼，问你会住哪一座，背景是成片天际线。",
+    "url": "https://x.com/muljugame/status/2130805328212029574",
+    "source": "x",
+    "sourceId": "2130805328212029574",
+    "tags": [
+      "citybuilder",
+      "voxel",
+      "seoul"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130805328212029574.jpg"
+  },
+  {
+    "id": "x-2130726134899736611",
+    "type": "game",
+    "title": "Sands of the Mirage 沙漠新生态",
+    "summary": "ParanoiaDev 的治愈向游戏加了沙漠生态：低面沙丘、仙人掌、绿洲村落和海边，夜里星环会发光，还有埋着的城市和幻影赌场。",
+    "url": "https://x.com/ParanoiaDev729/status/2130726134899736611",
+    "source": "x",
+    "sourceId": "2130726134899736611",
+    "tags": [
+      "cozy",
+      "desert",
+      "low-poly"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130726134899736611.jpg"
+  },
+  {
+    "id": "x-2130742434120220925",
+    "type": "game",
+    "title": "虫群攻城（Blacksmith50066）",
+    "summary": "免费 Demo 地图上的 RTS：虫群压向要塞，蜘蛛扛子弹、战士硬扛步枪、穿刺者远程、利维坦熔碉堡。三维俯视战场，弹道拉成光线。",
+    "url": "https://x.com/Blacksmith50066/status/2130742434120220925",
+    "source": "x",
+    "sourceId": "2130742434120220925",
+    "tags": [
+      "rts",
+      "swarm"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130742434120220925.jpg"
+  },
+  {
+    "id": "itch-nightfalllastcitadel-nightfall-last-citadel",
+    "type": "game",
+    "title": "Nightfall: Last Citadel 夜幕最后堡垒",
+    "summary": "白天建造、夜里守墙。免费早期 Demo：等距三维中世纪小岛，城堡、瞭望塔和村庄，夜里火光和战斗。生存城建加塔防。itch.io 免费。",
+    "url": "https://nightfalllastcitadel.itch.io/nightfall-last-citadel",
+    "source": "itch",
+    "sourceId": "nightfalllastcitadel/nightfall-last-citadel",
+    "tags": [
+      "city-builder",
+      "medieval",
+      "tower-defense",
+      "3d"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/itch-nightfalllastcitadel-nightfall-last-citadel.jpg"
+  },
+  {
+    "id": "itch-le-projet-344-braises-civilisation",
+    "type": "game",
+    "title": "Braises — Dawn of Civilizations 文明黎明",
+    "summary": "从篝火养成城市，跨 8 个时代。低面开放世界文明模拟：绿色坡屋顶小屋、麦田和村民。浏览器和桌面，免费。",
+    "url": "https://le-projet-344.itch.io/braises-civilisation",
+    "source": "itch",
+    "sourceId": "le-projet-344/braises-civilisation",
+    "tags": [
+      "colony",
+      "low-poly",
+      "city-builder"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/itch-le-projet-344-braises-civilisation.jpg"
+  },
+  {
+    "id": "steam-4658040",
+    "type": "game",
+    "title": "The Sons of Earth 地球之子",
+    "summary": "非对称六边形战争：占领与起义。俯视三维林地和田野上，双方单位交火，火光和弹道线。Steam，$4.49，12 月 9 日。",
+    "url": "https://store.steampowered.com/app/4658040/",
+    "source": "steam",
+    "sourceId": "4658040",
+    "tags": [
+      "hex",
+      "wargame"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/steam-4658040.jpg"
+  },
+  {
+    "id": "steam-4099050",
+    "type": "game",
+    "title": "Isles of Wrath 怒岛",
+    "summary": "在阴暗的北欧岛上定居：白天建营地，夜里放战士。低面木屋、帐篷和松林，暖色火光对比冷蓝夜色。Steam，$5.99。",
+    "url": "https://store.steampowered.com/app/4099050/",
+    "source": "steam",
+    "sourceId": "4099050",
+    "tags": [
+      "colony",
+      "norse",
+      "stylized"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/steam-4099050.jpg"
+  },
+  {
+    "id": "steam-5595170",
+    "type": "game",
+    "title": "Ninmarch 忍者行军",
+    "summary": "手绘三维塔防：紫色地形上的弯曲道路，红色小兵围着中央塔楼。守边境、封裂缝。Steam，$8.49。",
+    "url": "https://store.steampowered.com/app/5595170/",
+    "source": "steam",
+    "sourceId": "5595170",
+    "tags": [
+      "tower-defense",
+      "handpainted"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/steam-5595170.jpg"
+  },
+  {
+    "id": "x-2130695079207883254",
+    "type": "game",
+    "title": "Age of Kingdoms VR 王国时代",
+    "summary": "VR 城建策略：低面玩具风村庄，风车、教堂和彩顶房屋，村民结婚生子，巨人会砸墙。Meta Quest，有圣诞更新。",
+    "url": "https://x.com/GamesBendis/status/2130695079207883254",
+    "source": "x",
+    "sourceId": "2130695079207883254",
+    "tags": [
+      "vr",
+      "citybuilder",
+      "low-poly"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130695079207883254.jpg"
+  },
+  {
+    "id": "x-2130755275078467643",
+    "type": "game",
+    "title": "RTS 纵队过桥（CommandSectorHQ）",
+    "summary": "单人开发的 RTS 1.0.14：一组单位接到一个命令后收成纵队过桥，到对岸再展开列阵。俯视三维河岸和公路。",
+    "url": "https://x.com/CommandSectorHQ/status/2130755275078467643",
+    "source": "x",
+    "sourceId": "2130755275078467643",
+    "tags": [
+      "rts",
+      "formation"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130755275078467643.jpg"
+  },
+  {
+    "id": "itch-vadim-goodmen-forest-world-ages",
+    "type": "game",
+    "title": "Forest World: Ages 森林世界：时代",
+    "summary": "带领部落从篝火走到石城、大炮和工厂。等距三维中世纪村落：木栅、石塔、红顶木屋和秋色树。itch.io，$4.25。",
+    "url": "https://vadim-goodmen.itch.io/forest-world-ages",
+    "source": "itch",
+    "sourceId": "vadim-goodmen/forest-world-ages",
+    "tags": [
+      "city-builder",
+      "isometric",
+      "medieval"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/itch-vadim-goodmen-forest-world-ages.jpg"
+  },
+  {
+    "id": "x-2130225877657190481",
+    "type": "shader",
+    "title": "Niagara Carnage 实时破坏（8x8x8_x）",
+    "summary": "X 收藏。RedefineFX 的 Niagara Carnage：UE 5.8 实时车祸、警车炸翻、金属弯折和人群碰撞，夜色里直升机和翻车的火星。",
+    "url": "https://x.com/8x8x8_x/status/2130225877657190481",
+    "source": "x",
+    "sourceId": "2130225877657190481",
+    "tags": [
+      "ue5",
+      "niagara",
+      "vfx",
+      "destruction",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130225877657190481.jpg"
+  },
+  {
+    "id": "x-2130066042764337342",
+    "type": "shader",
+    "title": "雪地挖河 42 秒（wherewatergoes）",
+    "summary": "X 收藏。42 秒在雪地里挖出河道：风格化雪山、绿草地和小木屋，河水从崖边流下，碎石散在雪坡上。",
+    "url": "https://x.com/wherewatergoes/status/2130066042764337342",
+    "source": "x",
+    "sourceId": "2130066042764337342",
+    "tags": [
+      "snow",
+      "river",
+      "stylized",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130066042764337342.jpg"
+  },
+  {
+    "id": "x-2130248422523363491",
+    "type": "shader",
+    "title": "Total War: MEDIEVAL III 西欧纹章概念图",
+    "summary": "X 收藏。全面战争：中世纪 III 的西欧纹章概念设定：士兵、骑兵和军旗按阵营排列，盾牌和旗帜的配色对照表。",
+    "url": "https://x.com/totalwar/status/2130248422523363491",
+    "source": "x",
+    "sourceId": "2130248422523363491",
+    "tags": [
+      "concept-art",
+      "heraldry",
+      "total-war",
+      "x-bookmark"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130248422523363491.jpg"
+  },
+  {
+    "id": "x-2130774549767876660",
+    "type": "shader",
+    "title": "草地着色器（plushsuchy，Unity）",
+    "summary": "作者说可能做出了最好看的草地着色器。Unity 场景：卡通角色站在起伏绿地上，草是单独建模挤出、略带倒角，坐在地形上方。",
+    "url": "https://x.com/plushsuchy/status/2130774549767876660",
+    "source": "x",
+    "sourceId": "2130774549767876660",
+    "tags": [
+      "grass",
+      "unity",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130774549767876660.jpg"
+  },
+  {
+    "id": "x-2130813181857612232",
+    "type": "shader",
+    "title": "Buoyant Type 漂浮字体（three.js）",
+    "summary": "这些字母本身没有做动画。Three.js 背后有一小段水面模拟，字母只是浮在水面上，跟着起伏。",
+    "url": "https://x.com/SammmAing/status/2130813181857612232",
+    "source": "x",
+    "sourceId": "2130813181857612232",
+    "tags": [
+      "threejs",
+      "water",
+      "typography"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130813181857612232.jpg"
+  },
+  {
+    "id": "x-2130798213599006918",
+    "type": "shader",
+    "title": "三万粒沙子的沙漏（three.js）",
+    "summary": "三万粒沙子逐粒模拟。沙漏里沙堆停成约 33° 的锥角。不是实时，但每粒都在算。",
+    "url": "https://x.com/kaireceipts/status/2130798213599006918",
+    "source": "x",
+    "sourceId": "2130798213599006918",
+    "tags": [
+      "sand",
+      "simulation",
+      "threejs"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130798213599006918.jpg"
+  },
+  {
+    "id": "x-2130825872118583557",
+    "type": "shader",
+    "title": "铁磁流体 Rosensweig 尖刺",
+    "summary": "作者说很多 metaball 铁磁流体模拟没抓住重点：重点是看到 Rosensweig 不稳定性长出尖刺。画面是圆盘上竖起一圈尖刺。",
+    "url": "https://x.com/superalesha/status/2130825872118583557",
+    "source": "x",
+    "sourceId": "2130825872118583557",
+    "tags": [
+      "ferrofluid",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130825872118583557.jpg"
+  },
+  {
+    "id": "x-2130744915244339336",
+    "type": "shader",
+    "title": "Godot 粒子火焰（sosigmidnight）",
+    "summary": "Godot 粒子火焰：紫色小人站在铁桶旁，桶口喷出橙黄色火焰。",
+    "url": "https://x.com/sosigmidnight/status/2130744915244339336",
+    "source": "x",
+    "sourceId": "2130744915244339336",
+    "tags": [
+      "godot",
+      "fire",
+      "particles"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130744915244339336.jpg"
+  },
+  {
+    "id": "x-2130776356149768267",
+    "type": "shader",
+    "title": "122 种海洋现象参考卡（shifatmasud）",
+    "summary": "122 种海洋现象，每种一张视觉参考卡：焦散、斯涅尔窗、Gerstner 与 FFT 波、泡沫和 LOD。画面是水下海藻和光斑。",
+    "url": "https://x.com/shifatmasud/status/2130776356149768267",
+    "source": "x",
+    "sourceId": "2130776356149768267",
+    "tags": [
+      "ocean",
+      "caustics",
+      "reference"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130776356149768267.jpg"
+  },
+  {
+    "id": "x-2130826302861267100",
+    "type": "shader",
+    "title": "实时 GI（FranciscoHPro，three.js WebGPU）",
+    "summary": "加入实时全局光照：three.js WebGPU。石拱廊下一排粉色和橙色拱门，间接光把墙面照亮。",
+    "url": "https://x.com/FranciscoHPro/status/2130826302861267100",
+    "source": "x",
+    "sourceId": "2130826302861267100",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "gi"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130826302861267100.jpg"
+  },
+  {
+    "id": "threejs-forum-98778",
+    "type": "shader",
+    "title": "Stillwater 无尽生成风景（three.js）",
+    "summary": "three.js 展示：无尽生成的风景，配场景匹配的 Web Audio。粉紫天空下，金色草地和圆树剪影对着一轮大太阳。",
+    "url": "https://discourse.threejs.org/t/stillwater-endless-generative-landscapes-with-a-scene-matched-web-audio-soundscape/98778",
+    "source": "threejs",
+    "sourceId": "forum-98778",
+    "tags": [
+      "threejs",
+      "grass",
+      "procedural",
+      "sunset"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/threejs-forum-98778.jpg"
+  },
+  {
+    "id": "x-2130794275638305094",
+    "type": "shader",
+    "title": "5 亿 GPU 鸟群（GabrielRTH83340）",
+    "summary": "万亿尺度世界里，GPU 上 5 亿个实时 boids，琥珀和蓝色各 2.5 亿，会死亡、闪避、转向。画面是密密的粒子群。",
+    "url": "https://x.com/GabrielRTH83340/status/2130794275638305094",
+    "source": "x",
+    "sourceId": "2130794275638305094",
+    "tags": [
+      "boids",
+      "gpu",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130794275638305094.jpg"
+  },
+  {
+    "id": "x-2130823673401815487",
+    "type": "shader",
+    "title": "Unspoken Words 深度图流体（oxdatamosh）",
+    "summary": "着色器探索：在三维网格上用深度图跑实时二维流体求解。红色光晕里一个侧脸剪影，下方有暖色光。",
+    "url": "https://x.com/oxdatamosh/status/2130823673401815487",
+    "source": "x",
+    "sourceId": "2130823673401815487",
+    "tags": [
+      "fluid",
+      "shader",
+      "depth"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130823673401815487.jpg"
+  },
+  {
+    "id": "x-2130732691658350679",
+    "type": "shader",
+    "title": "WebGPU 虚拟网格水面竞速（ericflo）",
+    "summary": "为展示 webgpu-virtual-mesh 做的游戏 Demo：船在网格水面高速前进，穿过石拱和岩柱，水面反光。",
+    "url": "https://x.com/ericflo/status/2130732691658350679",
+    "source": "x",
+    "sourceId": "2130732691658350679",
+    "tags": [
+      "webgpu",
+      "water",
+      "mesh"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130732691658350679.jpg"
+  },
+  {
+    "id": "x-2130746362593714298",
+    "type": "shader",
+    "title": "赛璐璐飞碟驾驶舱（three.js）",
+    "summary": "一个浏览器标签里的 three.js：走进赛璐璐风格的飞碟驾驶舱，启动曲速，掠过带环的气态巨行星。",
+    "url": "https://x.com/SlopOutletStore/status/2130746362593714298",
+    "source": "x",
+    "sourceId": "2130746362593714298",
+    "tags": [
+      "threejs",
+      "cel-shaded",
+      "space"
+    ],
+    "collectedAt": "2026-12-10",
+    "imageUrl": "/covers/x-2130746362593714298.jpg"
+  },
+  {
     "id": "x-2130044774606671910",
     "type": "shader",
     "title": "Arbor 昼夜光照（ArborGame）",
