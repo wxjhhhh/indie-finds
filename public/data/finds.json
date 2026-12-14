@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-mrericb-pixel-tileset-collection-1400-tiles-in-7-styles",
+    "type": "inspiration",
+    "title": "像素图块合集（含六边形，7 种视角）",
+    "summary": "1400 多块像素地块，等距、俯视、斜视、方格和六边形 7 种视角都有，每块画了 16/32/64 三种尺寸，直接对照六边形草地、雪山、水面的画法很方便，自带 Unity 导入。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://mrericb.itch.io/pixel-tileset-collection-1400-tiles-in-7-styles",
+    "imageUrl": "/covers/itch-mrericb-pixel-tileset-collection-1400-tiles-in-7-styles.jpg",
+    "source": "itch",
+    "sourceId": "itch-mrericb-pixel-tileset-collection-1400-tiles-in-7-styles",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tinytileset-isometric-kingdom-free",
+    "type": "inspiration",
+    "title": "Isometric Kingdom 等距王国地块（免费）",
+    "summary": "64×64 等距像素地块：草地、水面、沙滩、农田和小屋，标着「城市建造」，地块边缘和水岸做了高差，适合参考上帝视角地图的质感。作者声明未用生成式 AI。",
+    "url": "https://tinytileset.itch.io/isometric-kingdom-free",
+    "imageUrl": "/covers/itch-tinytileset-isometric-kingdom-free.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinytileset-isometric-kingdom-free",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2131668164337668302",
+    "type": "inspiration",
+    "title": "AltyZaqie 等距沙漠地块试作",
+    "summary": "用 Resprite 画的等距沙漠地块：多层沙丘台阶、仙人掌和一小块绿洲水面，暖沙色只用几档明暗就把高差分清楚，正好对照你的暖沙色调。",
+    "url": "https://x.com/AltyZaqie/status/2131668164337668302",
+    "imageUrl": "/covers/x-2131668164337668302.jpg",
+    "source": "x",
+    "sourceId": "x-2131668164337668302",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132144070814535856",
+    "type": "inspiration",
+    "title": "VectoRaith 新树种放进旧地图",
+    "summary": "作者把新画的赤杨树放进旧的俯视地图测试：茅草屋、菜田、池塘和树林混在一张图里，像素树冠的层次和地表色的搭配很耐看。",
+    "url": "https://x.com/VectoRaith/status/2132144070814535856",
+    "imageUrl": "/covers/x-2132144070814535856.jpg",
+    "source": "x",
+    "sourceId": "x-2132144070814535856",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132216800381165718",
+    "type": "inspiration",
+    "title": "Booooooomstick 16×16 新树木图块",
+    "summary": "16×16 图块里的新树：一圈浓密树冠围着红顶小镇和石板广场，树丛边缘的明暗处理能直接借给大地图上的森林块。",
+    "url": "https://x.com/Booooooomstick/status/2132216800381165718",
+    "imageUrl": "/covers/x-2132216800381165718.jpg",
+    "source": "x",
+    "sourceId": "x-2132216800381165718",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lesuf-riftvox-gloamwood",
+    "type": "inspiration",
+    "title": "RIFTVOX：Gloamwood 体素女巫森林",
+    "summary": "女巫森林主题的体素地形套件，83 件地形和道具，加 9 个会动的怪物、1 个持剑英雄和 5 个演示场景，暗夜底色上用粉紫和青色点亮，可以参考体素森林的配色分层。作者声明未用生成式 AI。",
+    "url": "https://lesuf.itch.io/riftvox-gloamwood",
+    "imageUrl": "/covers/itch-lesuf-riftvox-gloamwood.jpg",
+    "source": "itch",
+    "sourceId": "itch-lesuf-riftvox-gloamwood",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-lesuf-riftvox-bloomshade",
+    "type": "inspiration",
+    "title": "RIFTVOX：Bloomshade 体素浮空遗迹",
+    "summary": "140 个体素模型的浮空遗迹套件，配 11 个会动的敌人，暗色石台上点缀发光植物和水晶，适合参考体素地块的边缘和高差。作者声明未用生成式 AI。",
+    "url": "https://lesuf.itch.io/riftvox-bloomshade",
+    "imageUrl": "/covers/itch-lesuf-riftvox-bloomshade.jpg",
+    "source": "itch",
+    "sourceId": "itch-lesuf-riftvox-bloomshade",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-areyoureal225-voxel-trees-pack",
+    "type": "inspiration",
+    "title": "体素树木包",
+    "summary": "几棵配色不同的体素树：红、紫、绿三种树冠，块面很少但剪影清楚，适合做六边形地块上的森林装饰。作者声明未用生成式 AI。",
+    "url": "https://areyoureal225.itch.io/voxel-trees-pack",
+    "imageUrl": "/covers/itch-areyoureal225-voxel-trees-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-areyoureal225-voxel-trees-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-pangamanstudios-crawler-frost",
+    "type": "inspiration",
+    "title": "Crawler Frost 冰雪 PS1 贴图",
+    "summary": "120 张无缝 PS1 风冰雪贴图分 8 组，加 20 张贴花，有 16 色复古版和全彩版，雪地、冰面、冰川石墙可以直接拿来铺低模雪原。作者声明未用生成式 AI。",
+    "url": "https://pangamanstudios.itch.io/crawler-frost",
+    "imageUrl": "/covers/itch-pangamanstudios-crawler-frost.jpg",
+    "source": "itch",
+    "sourceId": "itch-pangamanstudios-crawler-frost",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-mrmgames-voxel-coral-underwater-plants-pack",
+    "type": "inspiration",
+    "title": "体素珊瑚和海底植物",
+    "summary": "一组体素珊瑚、海葵和海草，红珊瑚做成大块分层的伞状，海洋地块或海岸装饰可以参考它的配色。作者声明未用生成式 AI。",
+    "url": "https://mrmgames.itch.io/voxel-coral-underwater-plants-pack",
+    "imageUrl": "/covers/itch-mrmgames-voxel-coral-underwater-plants-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-mrmgames-voxel-coral-underwater-plants-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-antahonist-medieval-armies-france",
+    "type": "inspiration",
+    "title": "中世纪军队：法兰西（12 个等距兵种）",
+    "summary": "12 个法兰西兵种的等距像素动画，骑士、弩手、长枪兵都有，8 个方向、2 种尺寸，蓝底金百合的配色很好认，适合做国家兵种区分的参考。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://antahonist.itch.io/medieval-armies-france",
+    "imageUrl": "/covers/itch-antahonist-medieval-armies-france.jpg",
+    "source": "itch",
+    "sourceId": "itch-antahonist-medieval-armies-france",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-hopefulsham-tradefolk",
+    "type": "inspiration",
+    "title": "Tradefolk 16×16 职业市民",
+    "summary": "32 个 16×16 俯视市民：24 种职业各有工作循环和工位，面包师、铁匠、渔夫都在，上帝视角下看小人在干活的那种感觉就靠这个。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://hopefulsham.itch.io/tradefolk",
+    "imageUrl": "/covers/itch-hopefulsham-tradefolk.jpg",
+    "source": "itch",
+    "sourceId": "itch-hopefulsham-tradefolk",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-jstn-1g-villagers-townsfolk-npcs-32x32-top-down-pixel-art",
+    "type": "inspiration",
+    "title": "中世纪村民 32×32 俯视 NPC",
+    "summary": "16 个中世纪村民，4 个方向，每人都有劳作循环，另附 12 个情绪气泡，可以参考小人头顶的状态提示。作者声明未用生成式 AI。",
+    "url": "https://jstn-1g.itch.io/villagers-townsfolk-npcs-32x32-top-down-pixel-art",
+    "imageUrl": "/covers/itch-jstn-1g-villagers-townsfolk-npcs-32x32-top-down-pixel-art.jpg",
+    "source": "itch",
+    "sourceId": "itch-jstn-1g-villagers-townsfolk-npcs-32x32-top-down-pixel-art",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tinytileset-isometric-heroes-free",
+    "type": "inspiration",
+    "title": "Isometric Heroes 等距长枪卫兵（免费）",
+    "summary": "64×64 等距像素长枪卫兵，8 个方向、6 种动作，封面里他站在等距村庄上，可以看人物和等距地块放在一起的比例。作者声明未用生成式 AI。",
+    "url": "https://tinytileset.itch.io/isometric-heroes-free",
+    "imageUrl": "/covers/itch-tinytileset-isometric-heroes-free.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinytileset-isometric-heroes-free",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-huazaidigital-topdown-rpg-heroes-npcs",
+    "type": "inspiration",
+    "title": "俯视 RPG 英雄与 NPC 8 人",
+    "summary": "8 个 32×32 俯视角色：骑士、法师、游侠、铁匠、商人、卫兵、长老和村姑，每人 4 方向 5 种动作，职业轮廓区分得很清楚。作者声明未用生成式 AI。",
+    "url": "https://huazaidigital.itch.io/topdown-rpg-heroes-npcs",
+    "imageUrl": "/covers/itch-huazaidigital-topdown-rpg-heroes-npcs.jpg",
+    "source": "itch",
+    "sourceId": "itch-huazaidigital-topdown-rpg-heroes-npcs",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-subtlecorpse-meridians-continental-buildings",
+    "type": "inspiration",
+    "title": "Meridians 16×16 SNES 风建筑",
+    "summary": "16×16 SNES 日式 RPG 风建筑图块，给森林地带用的木屋、石墙和尖顶，屋顶颜色和森林地表配得很协调。作者声明未用生成式 AI。",
+    "url": "https://subtlecorpse.itch.io/meridians-continental-buildings",
+    "imageUrl": "/covers/itch-subtlecorpse-meridians-continental-buildings.jpg",
+    "source": "itch",
+    "sourceId": "itch-subtlecorpse-meridians-continental-buildings",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-eglays-sunspire-realms-64x64",
+    "type": "inspiration",
+    "title": "Sunspire Realms 64×64 等距像素世界",
+    "summary": "423 个 64×64 等距像素素材：2×2 建筑、无缝悬崖和海面、126 种地貌过渡，封面里城堡、风车和雪山在一张图里，适合看建筑怎么坐在等距地块上。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://eglays.itch.io/sunspire-realms-64x64",
+    "imageUrl": "/covers/itch-eglays-sunspire-realms-64x64.jpg",
+    "source": "itch",
+    "sourceId": "itch-eglays-sunspire-realms-64x64",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tinytileset-isometric-interiors-free",
+    "type": "inspiration",
+    "title": "Isometric Interiors 等距中世纪酒馆（免费）",
+    "summary": "64×64 等距中世纪酒馆室内：木地板、长桌、壁炉和会动的火把，暖木色和昏黄光让室内一看就是中世纪。作者声明未用生成式 AI。",
+    "url": "https://tinytileset.itch.io/isometric-interiors-free",
+    "imageUrl": "/covers/itch-tinytileset-isometric-interiors-free.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinytileset-isometric-interiors-free",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-jstn-1g-cozy-town-tiles-props-32x32-top-down-pixel-art",
+    "type": "inspiration",
+    "title": "Cozy Town 32×32 小镇图块",
+    "summary": "32×32 俯视小镇：农舍、石板路、集市摊位和会动的小道具，和同作者的村民 NPC 是一套，可以一起看。作者声明未用生成式 AI。",
+    "url": "https://jstn-1g.itch.io/cozy-town-tiles-props-32x32-top-down-pixel-art",
+    "imageUrl": "/covers/itch-jstn-1g-cozy-town-tiles-props-32x32-top-down-pixel-art.jpg",
+    "source": "itch",
+    "sourceId": "itch-jstn-1g-cozy-town-tiles-props-32x32-top-down-pixel-art",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2131790397752144255",
+    "type": "inspiration",
+    "title": "KioRaka 像素室内图块",
+    "summary": "KioRaka 刚画完的基础室内图块：木地板、绿植、书架、床和厨房分成几个房间，暖木色和米色墙面很柔和，适合参考建筑内部的配色。",
+    "url": "https://x.com/KioRaka/status/2131790397752144255",
+    "imageUrl": "/covers/x-2131790397752144255.jpg",
+    "source": "x",
+    "sourceId": "x-2131790397752144255",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lesuf-hearthmere-cosy-farm-village",
+    "type": "inspiration",
+    "title": "HEARTHMERE 体素田园村庄",
+    "summary": "442 个体素模型：绘本感的农庄村落，13 间带家具的室内、20 个村民和 17 种动物，房屋、喷泉和田地的体素比例很适合上帝视角。作者声明未用生成式 AI。",
+    "url": "https://lesuf.itch.io/hearthmere-cosy-farm-village",
+    "imageUrl": "/covers/itch-lesuf-hearthmere-cosy-farm-village.jpg",
+    "source": "itch",
+    "sourceId": "itch-lesuf-hearthmere-cosy-farm-village",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-potassifier-n64-inspired-village",
+    "type": "inspiration",
+    "title": "N64 风小村庄",
+    "summary": "N64 风低模村庄：像素贴图的石砌塔楼、红顶小屋和草地底座，块面很少但一眼像玩具，作者标了 No AI。",
+    "url": "https://potassifier.itch.io/n64-inspired-village",
+    "imageUrl": "/covers/itch-potassifier-n64-inspired-village.jpg",
+    "source": "itch",
+    "sourceId": "itch-potassifier-n64-inspired-village",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-pitch-3d-psx-dark-crypt-dungeon-modular-kit",
+    "type": "inspiration",
+    "title": "PSX 黑暗地穴模块套件（163 件）",
+    "summary": "163 件 PS1 风地穴模块，2 米网格，58 种像素贴图材质，拱顶、立柱和旗帜拼出来很像中世纪城堡地下层。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://pitch-3d.itch.io/psx-dark-crypt-dungeon-modular-kit",
+    "imageUrl": "/covers/itch-pitch-3d-psx-dark-crypt-dungeon-modular-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-pitch-3d-psx-dark-crypt-dungeon-modular-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-swo0shi-ps1-psx-low-poly-modular-crypt-shrine-medieval-interior-kit-vol-3",
+    "type": "inspiration",
+    "title": "PS1 风地穴与神殿模块（第 3 卷）",
+    "summary": "24 件 2 米网格的地穴和神殿模块，256 像素清晰贴图，门和棺盖都能开，石砌台阶和拱门很有 PS1 时代的味道。作者声明未用生成式 AI。",
+    "url": "https://swo0shi.itch.io/ps1-psx-low-poly-modular-crypt-shrine-medieval-interior-kit-vol-3",
+    "imageUrl": "/covers/itch-swo0shi-ps1-psx-low-poly-modular-crypt-shrine-medieval-interior-kit-vol-3.jpg",
+    "source": "itch",
+    "sourceId": "itch-swo0shi-ps1-psx-low-poly-modular-crypt-shrine-medieval-interior-kit-vol-3",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-juliusschmidt-psx-medieval-market-props",
+    "type": "inspiration",
+    "title": "PSX 中世纪集市道具",
+    "summary": "16 个 PS1 风低模中世纪集市道具：条纹篷摊位、水井、手推车、酒桶和刑枷，城镇里的小建筑可以照着做。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://juliusschmidt.itch.io/psx-medieval-market-props",
+    "imageUrl": "/covers/itch-juliusschmidt-psx-medieval-market-props.jpg",
+    "source": "itch",
+    "sourceId": "itch-juliusschmidt-psx-medieval-market-props",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-namhoshinstudio-cozy-pixel-ui-icon-pack",
+    "type": "inspiration",
+    "title": "Cozy Pixel UI 奶油色像素 UI + 102 图标",
+    "summary": "奶油底、木色描边的柔和像素 UI，带 4 套配色主题、九宫格面板和 102 个物品图标，和你定的暖沙/象牙面板最接近的一条。作者声明未用生成式 AI。",
+    "url": "https://namhoshinstudio.itch.io/cozy-pixel-ui-icon-pack",
+    "imageUrl": "/covers/itch-namhoshinstudio-cozy-pixel-ui-icon-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-namhoshinstudio-cozy-pixel-ui-icon-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-huazaidigital-pixel-ui-hud-kit",
+    "type": "inspiration",
+    "title": "像素 UI 与 HUD 套件",
+    "summary": "九宫格面板、三态按钮、血条/蓝条/体力条和 12 个图标，面板有米白、木色和石灰几种，按钮的按下态做得很清楚。作者声明未用生成式 AI。",
+    "url": "https://huazaidigital.itch.io/pixel-ui-hud-kit",
+    "imageUrl": "/covers/itch-huazaidigital-pixel-ui-hud-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-huazaidigital-pixel-ui-hud-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-rahara15-hearth-parchment-16x16-rpg-icon-ui-pack",
+    "type": "inspiration",
+    "title": "Hearth & Parchment 16×16 图标与羊皮纸 UI",
+    "summary": "224 个暖色调 16×16 RPG 图标，加木框和羊皮纸两套完整九宫格皮肤，资源图标和面板放一起看很统一。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://rahara15.itch.io/hearth-parchment-16x16-rpg-icon-ui-pack",
+    "imageUrl": "/covers/itch-rahara15-hearth-parchment-16x16-rpg-icon-ui-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-rahara15-hearth-parchment-16x16-rpg-icon-ui-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-wickloftpixel-teacrumb-pixel-font",
+    "type": "inspiration",
+    "title": "Teacrumb 温暖像素字体",
+    "summary": "12 像素的温暖像素字体，常规和粗体两种，217 个字形，封面就是奶油底配棕字，可以参考 UI 里数字和标签的字感。作者声明未用生成式 AI。",
+    "url": "https://wickloftpixel.itch.io/teacrumb-pixel-font",
+    "imageUrl": "/covers/itch-wickloftpixel-teacrumb-pixel-font.jpg",
+    "source": "itch",
+    "sourceId": "itch-wickloftpixel-teacrumb-pixel-font",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-chunkcraft-free-rpg-ui-kit",
+    "type": "inspiration",
+    "title": "FREE RPG UI KIT 金边像素 UI（免费）",
+    "summary": "104 件 16×16 网格的奇幻像素 UI：金边框、藤蔓和宝石装饰的面板、按钮和血条，适合看主菜单按钮怎么做装饰。作者声明未用生成式 AI。",
+    "url": "https://chunkcraft.itch.io/free-rpg-ui-kit",
+    "imageUrl": "/covers/itch-chunkcraft-free-rpg-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-chunkcraft-free-rpg-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-dlate-1201-age-of-sail-pixel-ui",
+    "type": "inspiration",
+    "title": "Age of Sail 大航海像素 UI",
+    "summary": "大航海主题像素 UI：绳索、黄铜和海图零件 120 件，48 个航海图标，4 套配色，罗盘和海图框可以借给外交或贸易界面。作者标注 AI 只用于代码或文字，图形不是 AI 生成。",
+    "url": "https://dlate-1201.itch.io/age-of-sail-pixel-ui",
+    "imageUrl": "/covers/itch-dlate-1201-age-of-sail-pixel-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-dlate-1201-age-of-sail-pixel-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lowpolysh-golden-pirate-ui-pixel-art-interface-pack",
+    "type": "inspiration",
+    "title": "Golden Pirate 金色海盗像素 UI",
+    "summary": "金色描边的海盗像素 UI：按钮、面板、罗盘、背包格和光标，按钮层次和图标框很饱满。作者声明未用生成式 AI。",
+    "url": "https://lowpolysh.itch.io/golden-pirate-ui-pixel-art-interface-pack",
+    "imageUrl": "/covers/itch-lowpolysh-golden-pirate-ui-pixel-art-interface-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-lowpolysh-golden-pirate-ui-pixel-art-interface-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2131834060536434711",
+    "type": "inspiration",
+    "title": "Eliegamestudio 暗黑奇幻像素 UI 测试",
+    "summary": "作者在自己的暗黑奇幻 RPG 里测试人物和地图 UI：对话框、背包格和装备栏叠在像素场景上，看信息密度高时怎么保持清楚。",
+    "url": "https://x.com/Eliegamestudio/status/2131834060536434711",
+    "imageUrl": "/covers/x-2131834060536434711.jpg",
+    "source": "x",
+    "sourceId": "x-2131834060536434711",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-marshma11owman-stripes-and-stars",
+    "type": "inspiration",
+    "title": "Stripes & Stars 540 个像素军衔徽章",
+    "summary": "36 条军衔线，5 档 3 级，带未解锁版、闪光和升级特效，可以拿来做国家等级或科技阶段的徽章。作者声明未用生成式 AI。",
+    "url": "https://marshma11owman.itch.io/stripes-and-stars",
+    "imageUrl": "/covers/itch-marshma11owman-stripes-and-stars.jpg",
+    "source": "itch",
+    "sourceId": "itch-marshma11owman-stripes-and-stars",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-ciprient-pixel-farming-free-ui-kit",
+    "type": "inspiration",
+    "title": "Pixel Farming 木质 UI 与工具图标（免费）",
+    "summary": "九宫格木面板、4 态按钮、进度条、头像框、时钟和工具图标，暖木色调和奶油面板搭配起来很顺。作者声明未用生成式 AI。",
+    "url": "https://ciprient.itch.io/pixel-farming-free-ui-kit",
+    "imageUrl": "/covers/itch-ciprient-pixel-farming-free-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-ciprient-pixel-farming-free-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-14",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "itch-84citylaguiqlf-dustcrown",
     "type": "game",
     "title": "Dustcrown 尘冠",
