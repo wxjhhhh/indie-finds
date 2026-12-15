@@ -1,5 +1,733 @@
 [
   {
+    "id": "itch-dinopoloclub-somewhere-small",
+    "type": "game",
+    "title": "Somewhere Small 小小一隅",
+    "summary": "迷你立体透视模型建造：在一小块浮空地台上摆房子、树和路，粉紫色天空，玩具积木一样的造型，形很清楚。DPC Labs 用 Unity 做的原型，itch 浏览器免费。",
+    "url": "https://dinopoloclub.itch.io/somewhere-small",
+    "source": "itch",
+    "sourceId": "itch-dinopoloclub-somewhere-small",
+    "tags": [
+      "diorama",
+      "unity",
+      "toy-like",
+      "builder"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-dinopoloclub-somewhere-small.jpg"
+  },
+  {
+    "id": "itch-fanzhoustudio-world-creator-bell-tide",
+    "type": "game",
+    "title": "World Creator: Bell Tide 世界创造者",
+    "summary": "上帝游戏：塑造一颗活的星球，引导八种文化走过 12 个时代，还能走进去看人们怎么建设你的世界。低面卡通星球， itch $2.99，桌面版。",
+    "url": "https://fanzhoustudio.itch.io/world-creator-bell-tide",
+    "source": "itch",
+    "sourceId": "itch-fanzhoustudio-world-creator-bell-tide",
+    "tags": [
+      "god-game",
+      "planet",
+      "low-poly",
+      "worldbox-like"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-fanzhoustudio-world-creator-bell-tide.jpg"
+  },
+  {
+    "id": "itch-malaherbasoft-verba",
+    "type": "game",
+    "title": "Verba 语城",
+    "summary": "three.js 体素城建：亲手一块块搭，或者直接开口说，城市就长出来。彩色体素楼群围着水池和公园，浏览器免费。",
+    "url": "https://malaherbasoft.itch.io/verba",
+    "source": "itch",
+    "sourceId": "itch-malaherbasoft-verba",
+    "tags": [
+      "voxel",
+      "threejs",
+      "city-builder",
+      "voice"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-malaherbasoft-verba.jpg"
+  },
+  {
+    "id": "itch-stupidgamesai-aetherhold-demo",
+    "type": "game",
+    "title": "Aetherhold 以太要塞（试玩）",
+    "summary": "天空与灰烬的城建：先在浮空岛上建城，再往云层下面扩张。紫色暮空里浮岛、水晶光束和楼塔，有一小时免费试玩。",
+    "url": "https://stupidgamesai.itch.io/aetherhold-demo",
+    "source": "itch",
+    "sourceId": "itch-stupidgamesai-aetherhold-demo",
+    "tags": [
+      "city-builder",
+      "floating-islands",
+      "3d",
+      "fantasy"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-stupidgamesai-aetherhold-demo.jpg"
+  },
+  {
+    "id": "itch-airsickjohn-jsd-island-life",
+    "type": "game",
+    "title": "JSD Island Life 岛屿生活",
+    "summary": "低面三维海岛社区：自己规划、建造、经营一座安静的小岛，按自己的节奏来。红瓦小屋、喷泉广场和菜地，玩具感，$5.99。",
+    "url": "https://airsickjohn.itch.io/jsd-island-life",
+    "source": "itch",
+    "sourceId": "itch-airsickjohn-jsd-island-life",
+    "tags": [
+      "low-poly",
+      "island",
+      "city-builder",
+      "cozy"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-airsickjohn-jsd-island-life.jpg"
+  },
+  {
+    "id": "itch-pattymygoat15-the-last-outpost-rise-of-a-kingdom",
+    "type": "game",
+    "title": "The Last Outpost 最后的前哨",
+    "summary": "低面三维中世纪：在荒野里求生、修城堡、指挥 3D 军队，一步步成为王国。红顶小屋、石塔和松林，浏览器免费。",
+    "url": "https://pattymygoat15.itch.io/the-last-outpost-rise-of-a-kingdom",
+    "source": "itch",
+    "sourceId": "itch-pattymygoat15-the-last-outpost-rise-of-a-kingdom",
+    "tags": [
+      "low-poly",
+      "medieval",
+      "rts",
+      "kingdom"
+    ],
+    "genres": [
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-pattymygoat15-the-last-outpost-rise-of-a-kingdom.jpg"
+  },
+  {
+    "id": "itch-arcanoplay-arcanoscape",
+    "type": "game",
+    "title": "Arcanoscape 奥术之景",
+    "summary": "舒适低面小岛：搭桥、点亮天空，单人或和朋友一起修整小岛。圆滚滚的浮空岛，青绿草地配红顶小屋，浏览器免费。",
+    "url": "https://arcanoplay.itch.io/arcanoscape",
+    "source": "itch",
+    "sourceId": "itch-arcanoplay-arcanoscape",
+    "tags": [
+      "low-poly",
+      "island",
+      "building",
+      "co-op"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-arcanoplay-arcanoscape.jpg"
+  },
+  {
+    "id": "itch-mendedthings-sprigwild",
+    "type": "game",
+    "title": "Sprigwild 嫩芽荒野",
+    "summary": "低面山谷有两副面孔：采集、建造，修补破损的地方，让小居民回来安家。层叠的绿色台地、木屋和石阶，浏览器免费。",
+    "url": "https://mendedthings.itch.io/sprigwild",
+    "source": "itch",
+    "sourceId": "itch-mendedthings-sprigwild",
+    "tags": [
+      "low-poly",
+      "building",
+      "valley",
+      "cozy"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-mendedthings-sprigwild.jpg"
+  },
+  {
+    "id": "steam-5481490",
+    "type": "game",
+    "title": "The Quiet Empire 静谧帝国",
+    "summary": "回合制六边形 4X，12 月 14 日开抢先体验：六边形地块铺成的大陆，海岸、沙漠和森林分明，对手 AI 各有算计。$9.99。",
+    "url": "https://store.steampowered.com/app/5481490/",
+    "source": "steam",
+    "sourceId": "5481490",
+    "tags": [
+      "4x",
+      "hex",
+      "turn-based",
+      "early-access"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/steam-5481490.jpg"
+  },
+  {
+    "id": "steam-5213070",
+    "type": "game",
+    "title": "Exord: Cosmic Talis 源起：宇宙护符",
+    "summary": "一格一格六边形扩张国家：巨型载具、士兵、坦克、飞机在会昼夜交替的活地图上作战，凑齐宇宙护符能召唤巨像。线框发光的六边形战场，$5.59。",
+    "url": "https://store.steampowered.com/app/5213070/",
+    "source": "steam",
+    "sourceId": "5213070",
+    "tags": [
+      "hex",
+      "strategy",
+      "day-night",
+      "vehicles"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/steam-5213070.jpg"
+  },
+  {
+    "id": "steam-5630440",
+    "type": "game",
+    "title": "From Zero: Village Survival 从零开始：村庄求生",
+    "summary": "生存城建：带一小群流放者，在九十天里备好过冬的村子。每个村民有名字和家人，冬天会有人撑不过去。鲜亮的低多边形草地和麦田，$9.09 抢先体验。",
+    "url": "https://store.steampowered.com/app/5630440/",
+    "source": "steam",
+    "sourceId": "5630440",
+    "tags": [
+      "city-builder",
+      "survival",
+      "low-poly",
+      "village"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/steam-5630440.jpg"
+  },
+  {
+    "id": "steam-5627370",
+    "type": "game",
+    "title": "Siblings Rivalry 手足之争",
+    "summary": "第一人称战争：自己建村、从石器时代推进到未来六个时代，并亲自下场和军队一起拆掉兄弟的堡垒。明亮的低面城堡和投石机，$11.99。",
+    "url": "https://store.steampowered.com/app/5627370/",
+    "source": "steam",
+    "sourceId": "5627370",
+    "tags": [
+      "low-poly",
+      "village",
+      "war",
+      "ages"
+    ],
+    "genres": [
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/steam-5627370.jpg"
+  },
+  {
+    "id": "x-2132573862092996930",
+    "type": "game",
+    "title": "巨手上帝游戏原型（osuikaa，Godot）",
+    "summary": "Godot 做的古怪上帝游戏原型：你扮演一只巨手，从天上伸下去拨弄热带小岛和海里的东西。80.lv 有设计和技术细节介绍。",
+    "url": "https://x.com/80Level/status/2132573862092996930",
+    "source": "x",
+    "sourceId": "2132573862092996930",
+    "tags": [
+      "god-game",
+      "godot",
+      "giant-hand",
+      "prototype"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132573862092996930.jpg"
+  },
+  {
+    "id": "x-2132588944302969064",
+    "type": "game",
+    "title": "Red Mesa 红岩峡谷城建",
+    "summary": "不用引擎、不用 WebGL：纯 JavaScript 写的软件 3D 渲染器，程序化生成建筑，有动态阴影、行驶的车流和热气球，人口、税收、水电和幸福度都在实时模拟。沙漠峡谷里的卡通小城。",
+    "url": "https://x.com/NotInYourFeed/status/2132588944302969064",
+    "source": "x",
+    "sourceId": "2132588944302969064",
+    "tags": [
+      "city-builder",
+      "software-renderer",
+      "procedural",
+      "simulation"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132588944302969064.jpg"
+  },
+  {
+    "id": "x-2132543646771630175",
+    "type": "game",
+    "title": "Hearthfelt 毛毡殖民地",
+    "summary": "用毛毡做的殖民地模拟：木屋、帐篷和小人全是毛毡质感，看村子在第一场雪前后的变化。Steam 可加愿望单。",
+    "url": "https://x.com/HearthfeltGame/status/2132543646771630175",
+    "source": "x",
+    "sourceId": "2132543646771630175",
+    "tags": [
+      "colony-sim",
+      "felt",
+      "snow",
+      "cozy"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132543646771630175.jpg"
+  },
+  {
+    "id": "x-2132551748652843411",
+    "type": "game",
+    "title": "Drownlight 溺光城建",
+    "summary": "海上城建：房子一块木板一块木板地盖起来，先骨架，再楼板、墙、百叶窗，最后封顶挡住海水。夜里逐段搭建的剖面很清楚。",
+    "url": "https://x.com/DrownlightGame/status/2132551748652843411",
+    "source": "x",
+    "sourceId": "2132551748652843411",
+    "tags": [
+      "city-builder",
+      "ocean",
+      "construction",
+      "devlog"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132551748652843411.jpg"
+  },
+  {
+    "id": "x-2132640121107194260",
+    "type": "game",
+    "title": "Crowncrest 冠顶",
+    "summary": "从一座海边小村和一点资源起步，有 7 天保护期扩张村子、组建第一支军队。俯视绿色海岸上的小聚落。MonoGame，移动端策略。",
+    "url": "https://x.com/ChenierTanguy/status/2132640121107194260",
+    "source": "x",
+    "sourceId": "2132640121107194260",
+    "tags": [
+      "village",
+      "strategy",
+      "coastal",
+      "devlog"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132640121107194260.jpg"
+  },
+  {
+    "id": "x-2132547155466563933",
+    "type": "game",
+    "title": "华山攀爬与御剑（three.js）",
+    "summary": "three.js + WebGL2 做的华山题材攀爬 / 御剑游戏：爬上巨大的花岗岩山峰，御剑在山间飞，集齐五峰之剑就能在天上撕开一道 shader 裂隙。粉霞、红墙绿瓦和松树。",
+    "url": "https://x.com/anuragdotdev/status/2132547155466563933",
+    "source": "x",
+    "sourceId": "2132547155466563933",
+    "tags": [
+      "threejs",
+      "chinese-culture",
+      "mountain",
+      "flying"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132547155466563933.jpg"
+  },
+  {
+    "id": "threejs-forum-98995",
+    "type": "game",
+    "title": "Berlin Syndikat 柏林辛迪加",
+    "summary": "three.js 开源（MIT）犯罪策略游戏：地图是用 OpenStreetMap 真实数据生成的 3D 柏林，从独行者做到大家族。等距低面街区，浏览器免费。",
+    "url": "https://discourse.threejs.org/t/berlin-syndikat-open-source-crime-strategy-game-on-a-3d-berlin-generated-from-openstreetmap/98995",
+    "source": "threejs",
+    "sourceId": "forum-98995",
+    "tags": [
+      "threejs",
+      "strategy",
+      "openstreetmap",
+      "open-source"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/threejs-forum-98995.jpg"
+  },
+  {
+    "id": "threejs-forum-98824",
+    "type": "game",
+    "title": "Another Orb 另一颗小星球",
+    "summary": "three.js 程序化绘本星球：在球面上建造、铺过山车轨道、认识动物、发现稀有变异；朋友可以一起建，坐在篝火边放天灯。玩具般的小星球，浏览器免费。",
+    "url": "https://discourse.threejs.org/t/another-orb-a-tiny-procedural-3d-storybook-planet-you-can-build-on-in-the-browser/98824",
+    "source": "threejs",
+    "sourceId": "forum-98824",
+    "tags": [
+      "threejs",
+      "planet",
+      "builder",
+      "toy-like"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/threejs-forum-98824.jpg"
+  },
+  {
+    "id": "threejs-forum-98971",
+    "type": "game",
+    "title": "Brickstory Studio 积木故事工作室",
+    "summary": "浏览器里的 3D 积木工作室：一块块拼搭，接上灯和电路，还能把搭建过程录成视频。积木小屋亮着暖灯，浏览器免费。",
+    "url": "https://discourse.threejs.org/t/brickstory-studio/98971",
+    "source": "threejs",
+    "sourceId": "forum-98971",
+    "tags": [
+      "threejs",
+      "building-blocks",
+      "toy-like",
+      "builder"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/threejs-forum-98971.jpg"
+  },
+  {
+    "id": "x-2132193432529695035",
+    "type": "shader",
+    "title": "蔓生的低面像素老爷车（ItsBraffik）",
+    "summary": "X 收藏。低面 + 像素风渲染的一辆废弃老爷车，车顶、引擎盖和地面长满了块状藤蔓和草，车窗里透出一点暖光。2336 赞。",
+    "url": "https://x.com/ItsBraffik/status/2132193432529695035",
+    "source": "x",
+    "sourceId": "2132193432529695035",
+    "tags": [
+      "low-poly",
+      "pixelart",
+      "overgrown",
+      "render",
+      "x-bookmark"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132193432529695035.jpg"
+  },
+  {
+    "id": "x-2132045019733524550",
+    "type": "shader",
+    "title": "云影草坡与松林（raygeas，Unity）",
+    "summary": "X 收藏。Unity 风格化草地：明黄小花、圆石头和层叠松林，天上的积云在坡上投下缓缓移动的影子。",
+    "url": "https://x.com/raygeas/status/2132045019733524550",
+    "source": "x",
+    "sourceId": "2132045019733524550",
+    "tags": [
+      "unity",
+      "grass",
+      "clouds",
+      "stylized",
+      "x-bookmark"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132045019733524550.jpg"
+  },
+  {
+    "id": "x-2132556302559883598",
+    "type": "shader",
+    "title": "Soraka Labs 浏览器海洋模拟（WebGPU）",
+    "summary": "Soraka Labs 在做的海洋模拟预览：浪一排排推上沙滩、碎成白沫，全程在浏览器里用 WebGPU 实时跑。",
+    "url": "https://x.com/EtiennePinchon/status/2132556302559883598",
+    "source": "x",
+    "sourceId": "2132556302559883598",
+    "tags": [
+      "webgpu",
+      "ocean",
+      "waves",
+      "simulation"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132556302559883598.jpg"
+  },
+  {
+    "id": "x-2132532471199601100",
+    "type": "shader",
+    "title": "Aetherion 浮空钟楼城（three.js 程序化）",
+    "summary": "three.js 做的宇宙钟表浮空城：全部程序化生成，没有模型、贴图、HDRI 和外部声音，只用了三款 OFL 字体。紫橙晚霞里的浮岛钟楼。",
+    "url": "https://x.com/ErickSky/status/2132532471199601100",
+    "source": "x",
+    "sourceId": "2132532471199601100",
+    "tags": [
+      "threejs",
+      "procedural",
+      "floating-city",
+      "sunset"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132532471199601100.jpg"
+  },
+  {
+    "id": "x-2132536095065899297",
+    "type": "shader",
+    "title": "浮空微缩像素世界（psyhiris）",
+    "summary": "微缩像素风景实验：一座浮空小球世界，河边营地、小屋和松树，由程序化 3D 几何加高斯泼溅生成，走怀旧微缩模型路线。",
+    "url": "https://x.com/psyhiris/status/2132536095065899297",
+    "source": "x",
+    "sourceId": "2132536095065899297",
+    "tags": [
+      "miniature",
+      "pixel",
+      "procedural",
+      "gaussian-splatting"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132536095065899297.jpg"
+  },
+  {
+    "id": "x-2132587621213786334",
+    "type": "shader",
+    "title": "岸边海浪 73 版迭代（three.js）",
+    "summary": "作者和 AI 反复改了 73 版的岸边海浪：浪头卷起、拍岸碎成泡沫，浏览器实时运行，浪声也是程序化生成的。three.js。",
+    "url": "https://x.com/gruberbuilds/status/2132587621213786334",
+    "source": "x",
+    "sourceId": "2132587621213786334",
+    "tags": [
+      "threejs",
+      "ocean",
+      "waves",
+      "foam"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132587621213786334.jpg"
+  },
+  {
+    "id": "x-2132523127326306730",
+    "type": "shader",
+    "title": "游戏内实时流体（UE5 路径追踪 + FLIP）",
+    "summary": "游戏里的实时流体模拟早期画面：自研 UE5 路径追踪，水面上下都有实时反射、折射和焦散；GPU 3D FLIP 求解器带白沫，还和刚体双向作用。玻璃水箱里水柱砸下溅起水花。",
+    "url": "https://x.com/zivnadav/status/2132523127326306730",
+    "source": "x",
+    "sourceId": "2132523127326306730",
+    "tags": [
+      "ue5",
+      "fluid",
+      "flip",
+      "caustics"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132523127326306730.jpg"
+  },
+  {
+    "id": "x-2132628277596451135",
+    "type": "shader",
+    "title": "湖面倒影与风纹（Mirage）",
+    "summary": "Mirage 用镜像相机把对岸的房子渲进一张贴图，湖面 shader 再叠两层风吹波纹去采样；靠近屏幕边缘时偏移逐渐淡出，倒影不会被拉花。粉紫黄昏湖面。",
+    "url": "https://x.com/diptohq/status/2132628277596451135",
+    "source": "x",
+    "sourceId": "2132628277596451135",
+    "tags": [
+      "water",
+      "reflection",
+      "ripples",
+      "shader"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132628277596451135.jpg"
+  },
+  {
+    "id": "x-2132500783275098422",
+    "type": "shader",
+    "title": "一园一水：江南水乡 28 秒循环",
+    "summary": "想象中的江南水乡 28 秒循环，灵感来自苏州园林：桥洞里藏着一座桥，月洞门里藏着一座园，红枫、白墙和运河。Blender + Codex 制作。",
+    "url": "https://x.com/Fltnnd/status/2132500783275098422",
+    "source": "x",
+    "sourceId": "2132500783275098422",
+    "tags": [
+      "jiangnan",
+      "chinese-culture",
+      "blender",
+      "garden"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132500783275098422.jpg"
+  },
+  {
+    "id": "x-2132635750017778140",
+    "type": "shader",
+    "title": "樱花夜街微缩街区（three.js）",
+    "summary": "小模型 DeepSeek-V4.1-Flash 生成的两套 three.js 交互场景之一：夜色里的微缩日式街区，粉色樱花树、暖灯小店和石板路。",
+    "url": "https://x.com/guyu_inst/status/2132635750017778140",
+    "source": "x",
+    "sourceId": "2132635750017778140",
+    "tags": [
+      "threejs",
+      "miniature",
+      "sakura",
+      "night"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132635750017778140.jpg"
+  },
+  {
+    "id": "x-2132634241523659227",
+    "type": "shader",
+    "title": "Godot 海湾四季实时切换（u/autumns）",
+    "summary": "Reddit 开发者 u/autumns 在 Godot 里为生存 RTS 测试的海湾四季 shader：碧蓝海湾和松林转眼白雪覆顶、海面结霜，营地周围的雪地车辙和岸边白浪也实时切换。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2132634241523659227",
+    "source": "x",
+    "sourceId": "2132634241523659227",
+    "tags": [
+      "godot",
+      "seasons",
+      "snow",
+      "water"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132634241523659227.jpg"
+  },
+  {
+    "id": "x-2132572950935318609",
+    "type": "shader",
+    "title": "PSX 烛光木屋氛围（IsMissingwyah）",
+    "summary": "PSX 风游戏里的一段氛围：昏暗木屋里烛火摇曳，梁柱和桌椅的低面轮廓在暗处若隐若现，复古帧缓冲味道。",
+    "url": "https://x.com/IsMissingwyah/status/2132572950935318609",
+    "source": "x",
+    "sourceId": "2132572950935318609",
+    "tags": [
+      "psx",
+      "candlelight",
+      "atmosphere",
+      "retro"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/x-2132572950935318609.jpg"
+  },
+  {
+    "id": "itch-rina-on-screen-rain-alley",
+    "type": "shader",
+    "title": "RAIN ALLEY 雨夜东京后巷",
+    "summary": "在雨夜的东京后巷里散步：灯笼、湿石板、蒸汽、一只猫、头顶驶过的电车，还有五个隐藏的小礼仪。three.js，雨丝和霓虹倒影，itch 免费。",
+    "url": "https://rina-on-screen.itch.io/rain-alley",
+    "source": "itch",
+    "sourceId": "itch-rina-on-screen-rain-alley",
+    "tags": [
+      "threejs",
+      "rain",
+      "wet-stone",
+      "tokyo"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-rina-on-screen-rain-alley.jpg"
+  },
+  {
+    "id": "itch-abeliankraun-vesper-lane",
+    "type": "shader",
+    "title": "Vesper Lane 雾中雪巷（WebGPU）",
+    "summary": "雾蒙蒙的第一人称漫步，动态积雪只落在天空照得到的地方。Vultured 引擎展示，WebGPU，itch 浏览器免费。",
+    "url": "https://abeliankraun.itch.io/vesper-lane",
+    "source": "itch",
+    "sourceId": "itch-abeliankraun-vesper-lane",
+    "tags": [
+      "webgpu",
+      "snow",
+      "fog",
+      "tech-demo"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/itch-abeliankraun-vesper-lane.jpg"
+  },
+  {
+    "id": "threejs-forum-98996",
+    "type": "shader",
+    "title": "宫阙千年 Palaces Through Time",
+    "summary": "用 three.js 重建消失的中国古代宫殿的互动数字博物馆：依据史料和考古复原，可以俯瞰整座宫城布局，按朝代时间轴看宫殿兴废。",
+    "url": "https://discourse.threejs.org/t/palaces-through-time-reconstructing-lost-chinese-palaces-with-three-js/98996",
+    "source": "threejs",
+    "sourceId": "forum-98996",
+    "tags": [
+      "threejs",
+      "chinese-culture",
+      "architecture",
+      "museum"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/threejs-forum-98996.jpg"
+  },
+  {
+    "id": "threejs-forum-98813",
+    "type": "shader",
+    "title": "Fleur 花海（3.2 万株 GPU 实例）",
+    "summary": "一整页就是一片实时花海：32,000 株实例化草叶和花（28,000 草 + 4,000 花）在 GPU 上摆动，鼠标划过会分开，滚动时一道前沿扫过田野换季。three.js。",
+    "url": "https://discourse.threejs.org/t/fleur-a-meadow-of-32-000-instanced-stems-that-parts-under-the-pointer-and-changes-season-on-scroll/98813",
+    "source": "threejs",
+    "sourceId": "forum-98813",
+    "tags": [
+      "threejs",
+      "grass",
+      "flowers",
+      "gpu-instancing"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/threejs-forum-98813.jpg"
+  },
+  {
+    "id": "threejs-forum-98834",
+    "type": "shader",
+    "title": "松间寺 Pine Temple",
+    "summary": "three.js 做的唐风山寺，可以在浏览器里随意走走，没有目标也没有计时。黄昏薄雾里石灯笼亮着暖光，草地和松树轮廓柔和。itch 也可玩。",
+    "url": "https://discourse.threejs.org/t/pine-temple-a-quiet-tang-style-mountain-temple-in-the-browser/98834",
+    "source": "threejs",
+    "sourceId": "forum-98834",
+    "tags": [
+      "threejs",
+      "chinese-culture",
+      "temple",
+      "dusk"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-15",
+    "imageUrl": "/covers/threejs-forum-98834.jpg"
+  },
+  {
     "id": "itch-mrericb-pixel-tileset-collection-1400-tiles-in-7-styles",
     "type": "inspiration",
     "title": "像素图块合集（含六边形，7 种视角）",
