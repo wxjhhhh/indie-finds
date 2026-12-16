@@ -1,5 +1,850 @@
 [
   {
+    "id": "x-2132758328627417476",
+    "type": "game",
+    "title": "Wreckfest 2 撞车瞬间",
+    "summary": "收藏。沙漠赛道上的撞车片段：一辆改装车被撞得车头翘起、车手几乎飞出座舱，尘土扬起来。写实商业赛车游戏的搞笑瞬间，按收藏原样收录。",
+    "url": "https://x.com/VideoGameDetail/status/2132758328627417476",
+    "source": "x",
+    "sourceId": "2132758328627417476",
+    "tags": [
+      "racing",
+      "crash",
+      "bookmark",
+      "x-bookmark"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132758328627417476.jpg"
+  },
+  {
+    "id": "x-2132943827409248314",
+    "type": "game",
+    "title": "Moth Terra 蛾子上帝游戏",
+    "summary": "蛾子当神的上帝游戏新预告。俯视的立体小世界里，蛾子在花草和水面之间飞，低饱和的手绘质感，偏 cozy 的造物玩法。Steam 可加愿望单。",
+    "url": "https://x.com/floradotgames/status/2132943827409248314",
+    "source": "x",
+    "sourceId": "2132943827409248314",
+    "tags": [
+      "god-game",
+      "cozy",
+      "moths",
+      "3d"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132943827409248314.jpg"
+  },
+  {
+    "id": "x-2132909394945859591",
+    "type": "game",
+    "title": "Dynasty of the Sands 沙之王朝",
+    "summary": "在沙漠里挖出一张运河网，水到哪里，绿意就铺到哪里。俯视的沙地、河道和棕榈村落，水和植被跟着运河系统变化，属于会动的经营系统。",
+    "url": "https://x.com/PQubeGames/status/2132909394945859591",
+    "source": "x",
+    "sourceId": "2132909394945859591",
+    "tags": [
+      "canals",
+      "water",
+      "desert",
+      "city-builder"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132909394945859591.jpg"
+  },
+  {
+    "id": "x-2132866317384581270",
+    "type": "game",
+    "title": "Antsomnia 蚂蚁殖民地",
+    "summary": "一只蚁后、几百只蚂蚁：你不直接指挥任何一只，只负责铺信息素、挖巢、保证储粮，蚂蚁自己把活干完。俯视地下蚁巢的殖民地模拟。",
+    "url": "https://x.com/antsomnia_game/status/2132866317384581270",
+    "source": "x",
+    "sourceId": "2132866317384581270",
+    "tags": [
+      "colony-sim",
+      "ants",
+      "living-system"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132866317384581270.jpg"
+  },
+  {
+    "id": "x-2132718650754757087",
+    "type": "game",
+    "title": "Little Loop Railway 环形小铁路",
+    "summary": "在程序生成的 3D 微缩岛上铺一条环形铁路，石拱桥和山间隧道会自动生成，还有四季变化。低面玩具感的小岛、红顶房子和海岸，俯视建造。",
+    "url": "https://x.com/YkhWwfwt/status/2132718650754757087",
+    "source": "x",
+    "sourceId": "2132718650754757087",
+    "tags": [
+      "railway",
+      "procedural",
+      "miniature",
+      "toy-like"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132718650754757087.jpg"
+  },
+  {
+    "id": "itch-oxkickgame-ox-rulers-challenge",
+    "type": "game",
+    "title": "OX Ruler’s Challenge 牛王挑战",
+    "summary": "等距视角的村庄建造策略：建村、和两位对手君主谈判、争取独立。红瓦屋顶、麦田和集市，造型清楚的中世纪小镇。itch 免费 Windows 试玩。",
+    "url": "https://oxkickgame.itch.io/ox-rulers-challenge",
+    "source": "itch",
+    "sourceId": "itch-oxkickgame-ox-rulers-challenge",
+    "tags": [
+      "city-builder",
+      "isometric",
+      "medieval"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-oxkickgame-ox-rulers-challenge.jpg"
+  },
+  {
+    "id": "itch-khantareen-sarak",
+    "type": "game",
+    "title": "Sarak 拉合尔修路",
+    "summary": "在真实的拉合尔街区里修路、让车流跑起来的道路建造游戏。低面城市俯视，高架、运河和街区一目了然。itch 免费 8 关试玩。",
+    "url": "https://khantareen.itch.io/sarak",
+    "source": "itch",
+    "sourceId": "itch-khantareen-sarak",
+    "tags": [
+      "road-building",
+      "traffic",
+      "low-poly",
+      "living-system"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-khantareen-sarak.jpg"
+  },
+  {
+    "id": "itch-magzhan123-vertigo",
+    "type": "game",
+    "title": "Vertigo 眩晕",
+    "summary": "中世纪策略：采集、建造、拆掉别人的王座。低面卡通 3D，石墙围起来的基地、伐木和农田，俯视经营加对抗。itch 免费。",
+    "url": "https://magzhan123.itch.io/vertigo",
+    "source": "itch",
+    "sourceId": "itch-magzhan123-vertigo",
+    "tags": [
+      "strategy",
+      "low-poly",
+      "base-building",
+      "medieval"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-magzhan123-vertigo.jpg"
+  },
+  {
+    "id": "itch-vitx8-fiefcraft",
+    "type": "game",
+    "title": "Fiefcraft 领地建造",
+    "summary": "从六个村民开始，建一座能自给自足、扛得住强盗袭击的中世纪小镇。Unity 低面 3D，俯视木筋墙房子、麦田和城墙，村民和士兵在街上走动。itch 免费。",
+    "url": "https://vitx8.itch.io/fiefcraft",
+    "source": "itch",
+    "sourceId": "itch-vitx8-fiefcraft",
+    "tags": [
+      "town-builder",
+      "low-poly",
+      "unity",
+      "colony"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-vitx8-fiefcraft.jpg"
+  },
+  {
+    "id": "steam-4225720",
+    "type": "game",
+    "title": "O My Cozy 舒适建造",
+    "summary": "舒适建造沙盒：亲手搭出手绘质感的房子，再以第三人称走进自己设计的每个房间住下来。彩色玻璃窗、木梁和暖光，手绘玩具风。Steam $11.99。",
+    "url": "https://store.steampowered.com/app/4225720/",
+    "source": "steam",
+    "sourceId": "4225720",
+    "tags": [
+      "building-sandbox",
+      "painterly",
+      "cozy"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/steam-4225720.jpg"
+  },
+  {
+    "id": "steam-5551820",
+    "type": "game",
+    "title": "Pave The Universe 铺满星球",
+    "summary": "家乡派你和外星小队去把整颗星球铺满：挖土、整平、切割铺路石，再建工厂和机器人，接管一颗野性的小星球。粉紫色的毛绒草地，铺路建造系统。Steam $6.74。",
+    "url": "https://store.steampowered.com/app/5551820/",
+    "source": "steam",
+    "sourceId": "5551820",
+    "tags": [
+      "road-building",
+      "building",
+      "stylized",
+      "living-system"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/steam-5551820.jpg"
+  },
+  {
+    "id": "steam-5206810",
+    "type": "game",
+    "title": "Xī's Dawn 曦之黎明",
+    "summary": "单人放置经营：陪着曦安置村民、分配工作、规划建造、探索地图。水墨淡彩的村落俯视，湖边木屋和秋树，东方风格化。Steam $12.00，抢先体验。",
+    "url": "https://store.steampowered.com/app/5206810/",
+    "source": "steam",
+    "sourceId": "5206810",
+    "tags": [
+      "colony",
+      "management",
+      "ink-wash",
+      "chinese-style"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/steam-5206810.jpg"
+  },
+  {
+    "id": "steam-5435360",
+    "type": "game",
+    "title": "Candy Factory 糖果工厂",
+    "summary": "在云上的蛋糕岛建糖果工厂：压模、调味、装饰，再沿路送到糖果旋转木马，59 种工序串成越来越甜的配方。粉嫩玩具风的工厂流水线。Steam $2.54。",
+    "url": "https://store.steampowered.com/app/5435360/",
+    "source": "steam",
+    "sourceId": "5435360",
+    "tags": [
+      "factory",
+      "automation",
+      "toy-like"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/steam-5435360.jpg"
+  },
+  {
+    "id": "steam-4806510",
+    "type": "game",
+    "title": "Island Miner 岛屿矿工",
+    "summary": "自动化游戏：把工厂铺满一片岛屿帝国，采矿、冶炼成高级材料，把各岛连成生产网络，再用利润买新岛。低面小岛工厂，没有敌人。Steam $10.79。",
+    "url": "https://store.steampowered.com/app/4806510/",
+    "source": "steam",
+    "sourceId": "4806510",
+    "tags": [
+      "factory",
+      "automation",
+      "islands",
+      "low-poly"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/steam-4806510.jpg"
+  },
+  {
+    "id": "threejs-forum-98669",
+    "type": "game",
+    "title": "Nathan's Wonder Parade 奇幻巡游",
+    "summary": "three.js 做的儿童 3D 主题乐园游戏，完全程序化：没有模型、贴图和音频文件。紫色夜空下游乐设施和一群卡通角色，饱和玩具风。开发中。",
+    "url": "https://discourse.threejs.org/t/nathans-wonder-parade-my-new-3d-theme-park-game-100-procedural-no-models-no-textures-no-audio-files/98669",
+    "source": "threejs",
+    "sourceId": "forum-98669",
+    "tags": [
+      "threejs",
+      "theme-park",
+      "procedural",
+      "toy-like"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98669.jpg"
+  },
+  {
+    "id": "threejs-forum-98820",
+    "type": "game",
+    "title": "Metacube 体素方块 MMO",
+    "summary": "开源的浏览器体素 MMO：多人同时探索、挖掘一个 256³（1670 万块）的共享立方体。霓虹网格里的体素地形，three.js / R3F + C++ WASM。免费。",
+    "url": "https://discourse.threejs.org/t/metacube-open-source-16-7m-block-3d-voxel-browser-mmo-three-js-r3f-c-20-wasm/98820",
+    "source": "threejs",
+    "sourceId": "forum-98820",
+    "tags": [
+      "threejs",
+      "voxel",
+      "mmo",
+      "sandbox"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98820.jpg"
+  },
+  {
+    "id": "threejs-forum-98779",
+    "type": "game",
+    "title": "ajacc.io 阿雅克肖 3D 城市",
+    "summary": "用法国测绘机构的开放 LiDAR 和地籍数据，按规则生成整座科西嘉阿雅克肖：城镇、海岸直到桑吉奈尔群岛。three.js 浏览器，低面彩色小城和海湾。",
+    "url": "https://discourse.threejs.org/t/ajacc-io-a-whole-mediterranean-city-rebuilt-in-three-js-from-open-lidar-and-cadastral-data/98779",
+    "source": "threejs",
+    "sourceId": "forum-98779",
+    "tags": [
+      "threejs",
+      "city",
+      "procedural",
+      "lidar"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98779.jpg"
+  },
+  {
+    "id": "threejs-forum-98774",
+    "type": "game",
+    "title": "Survival Angler 生存钓手",
+    "summary": "浏览器多人 3D 钓鱼游戏，带轻度生存。金色黄昏的湖面和远山，WebGPURenderer + TSL。免下载、免账号。",
+    "url": "https://discourse.threejs.org/t/survival-angler-a-multiplayer-3d-fishing-game-on-webgpurenderer-tsl/98774",
+    "source": "threejs",
+    "sourceId": "forum-98774",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "fishing",
+      "survival"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98774.jpg"
+  },
+  {
+    "id": "threejs-forum-98749",
+    "type": "game",
+    "title": "Be With Me 云上小岛",
+    "summary": "韩国小团队做的粉彩 3D 世界：五块浮空大陆悬在云海上，石桥相连，有村庄广场、喷泉和旋转木马，宠物角色住在里面。three.js，饱和玩具风。",
+    "url": "https://discourse.threejs.org/t/be-with-me-a-pastel-cloud-island-world-where-ai-made-pet-characters-live-three-js/98749",
+    "source": "threejs",
+    "sourceId": "forum-98749",
+    "tags": [
+      "threejs",
+      "pastel",
+      "toy-like",
+      "floating-islands"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98749.jpg"
+  },
+  {
+    "id": "threejs-forum-98651",
+    "type": "game",
+    "title": "ALLSTRIKE 直升机打击",
+    "summary": "致敬 16 位 Strike 系列的免费直升机动作游戏，所有模型都用代码生成。等距俯视的城市街区和沙漠地图，three.js 浏览器免费。",
+    "url": "https://discourse.threejs.org/t/allstrike-an-isometric-helicopter-strike-game-every-model-built-in-code/98651",
+    "source": "threejs",
+    "sourceId": "forum-98651",
+    "tags": [
+      "threejs",
+      "isometric",
+      "helicopter",
+      "procedural"
+    ],
+    "genres": [
+      "骑砍/战争"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98651.jpg"
+  },
+  {
+    "id": "threejs-forum-98604",
+    "type": "game",
+    "title": "Paws & Peaks 熊猫跑跳",
+    "summary": "免费 3D 平台跳跃：小熊猫 Bao 跑、跳、翻滚，穿过四个世界把玉印带回家，共 20 关。雪地低面小岛，three.js WebGPU，支持手机和手柄。",
+    "url": "https://discourse.threejs.org/t/paws-peaks-a-cosy-3d-panda-platformer-three-js-webgpu-mobile-gamepad/98604",
+    "source": "threejs",
+    "sourceId": "forum-98604",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "platformer",
+      "low-poly"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98604.jpg"
+  },
+  {
+    "id": "x-2133002105095073804",
+    "type": "shader",
+    "title": "Three.js + WebGPU 程序化飞龙",
+    "summary": "一条飞龙在雾气峡谷里掠过，不是视频生成模型做的，而是用 Three.js + WebGPU 写出来的实时画面。龙鳞、雾和岩壁光影都在引擎里算。",
+    "url": "https://x.com/woleswoosh/status/2133002105095073804",
+    "source": "x",
+    "sourceId": "2133002105095073804",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "dragon",
+      "procedural"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2133002105095073804.jpg"
+  },
+  {
+    "id": "x-2132792788639183261",
+    "type": "shader",
+    "title": "程序化 3D 材质生成器",
+    "summary": "日本开发者为自己的游戏做的全程序化 3D 材质生成器：长苔藓杂草的湿土、铺满落叶的林地、金属球阵列，连切开的土块断面都能调参数现算，思路不同于 Substance Designer 的 2D 节点。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2132792788639183261",
+    "source": "x",
+    "sourceId": "2132792788639183261",
+    "tags": [
+      "procedural",
+      "materials",
+      "moss",
+      "wet-soil"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132792788639183261.jpg"
+  },
+  {
+    "id": "x-2132872297115795623",
+    "type": "shader",
+    "title": "Three.js 游泳与水波",
+    "summary": "Blender 建模 + Three.js 实时渲染，游泳动作和水面波纹全部用代码计算。清澈的浅海、鲸鱼和泳者，水面透光。",
+    "url": "https://x.com/mulseom/status/2132872297115795623",
+    "source": "x",
+    "sourceId": "2132872297115795623",
+    "tags": [
+      "threejs",
+      "water",
+      "swimming",
+      "blender"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132872297115795623.jpg"
+  },
+  {
+    "id": "x-2132687681708802127",
+    "type": "shader",
+    "title": "生物荧光深海水母",
+    "summary": "纯 Three.js、程序化几何加自定义 GPU shader 的深海动画：粉色水母在光束里漂浮，周围有小鱼。",
+    "url": "https://x.com/writerabu/status/2132687681708802127",
+    "source": "x",
+    "sourceId": "2132687681708802127",
+    "tags": [
+      "threejs",
+      "jellyfish",
+      "bioluminescence",
+      "gpu-shader"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132687681708802127.jpg"
+  },
+  {
+    "id": "x-2132823508870955130",
+    "type": "shader",
+    "title": "Three.js 草地与花海渲染",
+    "summary": "一整天都在打磨 Three.js（WebGL + WebGPU）的渲染：高高的草丛、粉色花海和清澈的湖面，小角色在里面走。",
+    "url": "https://x.com/kanotown/status/2132823508870955130",
+    "source": "x",
+    "sourceId": "2132823508870955130",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "grass",
+      "flowers"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132823508870955130.jpg"
+  },
+  {
+    "id": "x-2132732397133172993",
+    "type": "shader",
+    "title": "Godot shader 小岛地貌切换",
+    "summary": "Lucky_Ferret4036 用 Godot shader 让同一座棋盘格小岛从农田变成开阔水面、再变成岩浆，地貌随 shader 过渡。",
+    "url": "https://x.com/jettelly/status/2132732397133172993",
+    "source": "x",
+    "sourceId": "2132732397133172993",
+    "tags": [
+      "godot",
+      "shader",
+      "lava",
+      "water"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132732397133172993.jpg"
+  },
+  {
+    "id": "x-2132822990564077589",
+    "type": "shader",
+    "title": "Unity 睡莲池水花",
+    "summary": "Unity 里把 Shader Graph 和粒子结合起来：水花在睡莲叶之间溅起，荷叶随水浮动。",
+    "url": "https://x.com/jettelly/status/2132822990564077589",
+    "source": "x",
+    "sourceId": "2132822990564077589",
+    "tags": [
+      "unity",
+      "shader-graph",
+      "water",
+      "particles"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132822990564077589.jpg"
+  },
+  {
+    "id": "x-2132980159280292257",
+    "type": "shader",
+    "title": "退潮时的红树林小溪",
+    "summary": "一天完成的小项目：每一株植物都来自作者的程序化树木工厂，红树林、浅滩和溪水，俯视的自然场景。",
+    "url": "https://x.com/ivan_vii/status/2132980159280292257",
+    "source": "x",
+    "sourceId": "2132980159280292257",
+    "tags": [
+      "procedural",
+      "mangrove",
+      "nature",
+      "water"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132980159280292257.jpg"
+  },
+  {
+    "id": "x-2132770708425969689",
+    "type": "shader",
+    "title": "A Field of Light 光之花田",
+    "summary": "Blender + Three.js 做的互动艺术作品：粉色花田里光点随风和点击亮起，没有目标也没有规则。",
+    "url": "https://x.com/Hansen_Tec/status/2132770708425969689",
+    "source": "x",
+    "sourceId": "2132770708425969689",
+    "tags": [
+      "threejs",
+      "flowers",
+      "interactive",
+      "light"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132770708425969689.jpg"
+  },
+  {
+    "id": "x-2132981533266833727",
+    "type": "shader",
+    "title": "调色板循环岩浆",
+    "summary": "岩浆瀑布、翻涌的岩浆池、黑岩上的火光和上升的火星，7.5 秒无缝循环，一张序列帧都没用，全靠红白机/超任时代的调色板循环算出来。附在线分层拆解和 GitHub 源码。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2132981533266833727",
+    "source": "x",
+    "sourceId": "2132981533266833727",
+    "tags": [
+      "color-cycling",
+      "lava",
+      "retro",
+      "fire"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132981533266833727.jpg"
+  },
+  {
+    "id": "x-2132866553783718344",
+    "type": "shader",
+    "title": "Bottled Worlds 瓶中世界：最后的灯塔",
+    "summary": "浏览器里可交互的 3D 游戏，整个世界装在一只玻璃瓶里：瓶中小镇、灯塔和海面，放在木桌上。",
+    "url": "https://x.com/abyssallD/status/2132866553783718344",
+    "source": "x",
+    "sourceId": "2132866553783718344",
+    "tags": [
+      "browser",
+      "diorama",
+      "bottle",
+      "miniature"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132866553783718344.jpg"
+  },
+  {
+    "id": "x-2132753711436849449",
+    "type": "shader",
+    "title": "锦鲤画纸",
+    "summary": "按住一条锦鲤，纸面就会被水填满，两条鱼开始游动；再把纸晾干，它们回到画里。红黑锦鲤在宣纸上流动，水和墨的交互。",
+    "url": "https://x.com/BuildWithBeast/status/2132753711436849449",
+    "source": "x",
+    "sourceId": "2132753711436849449",
+    "tags": [
+      "koi",
+      "water",
+      "ink",
+      "interactive"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132753711436849449.jpg"
+  },
+  {
+    "id": "x-2132974651521310917",
+    "type": "shader",
+    "title": "沙滩沙堡水沙物理",
+    "summary": "在海滩沙盒里用沙和水的物理堆沙堡、装饰贝壳：沙太干就堆不起来，太湿又会塌。俯视浅滩、沙坑和水流。",
+    "url": "https://x.com/80Level/status/2132974651521310917",
+    "source": "x",
+    "sourceId": "2132974651521310917",
+    "tags": [
+      "sand",
+      "water",
+      "physics",
+      "beach"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132974651521310917.jpg"
+  },
+  {
+    "id": "x-2132906138777624617",
+    "type": "shader",
+    "title": "UE5 巫师风奇幻集市小镇",
+    "summary": "Julian Cutrone 用 Unreal Engine 5 做的奇幻集市小镇，灵感来自《巫师》：暖色灯笼、木屋摊位和夜色街道。",
+    "url": "https://x.com/80Level/status/2132906138777624617",
+    "source": "x",
+    "sourceId": "2132906138777624617",
+    "tags": [
+      "unreal",
+      "fantasy",
+      "town",
+      "lighting"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132906138777624617.jpg"
+  },
+  {
+    "id": "x-2132898190793855442",
+    "type": "shader",
+    "title": "代码生成的微缩港口",
+    "summary": "整个微缩港口 100% 用代码写成：黄昏海面上的小港、船和灯塔，暖色天空。",
+    "url": "https://x.com/MatinSenPai/status/2132898190793855442",
+    "source": "x",
+    "sourceId": "2132898190793855442",
+    "tags": [
+      "procedural",
+      "harbor",
+      "miniature",
+      "dusk"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/x-2132898190793855442.jpg"
+  },
+  {
+    "id": "itch-aldersky-aldersky",
+    "type": "shader",
+    "title": "Aldersky 浮空岛",
+    "summary": "一座浮空岛，每处废墟背后都有一千年的历史。体素风的森林、悬崖和云海，金色黄昏的光。itch $20，抢先体验创始版。",
+    "url": "https://aldersky.itch.io/aldersky",
+    "source": "itch",
+    "sourceId": "itch-aldersky-aldersky",
+    "tags": [
+      "voxel",
+      "floating-island",
+      "golden-hour"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-aldersky-aldersky.jpg"
+  },
+  {
+    "id": "itch-radiatastudios-voxelheim",
+    "type": "shader",
+    "title": "Voxelheim 体素世界",
+    "summary": "体素动作 RPG：驯服 130 种野兽、锻造武器、探索古老地牢。紫藤垂下的体素森林和明亮的草地，饱和的方块造型。itch 免费。",
+    "url": "https://radiatastudios.itch.io/voxelheim",
+    "source": "itch",
+    "sourceId": "itch-radiatastudios-voxelheim",
+    "tags": [
+      "voxel",
+      "stylized",
+      "world"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-radiatastudios-voxelheim.jpg"
+  },
+  {
+    "id": "itch-yuzhiran-zhulong",
+    "type": "shader",
+    "title": "Zhulong 烛龙低面立体模型",
+    "summary": "《山海经》烛龙的低面 3D 立体模型，可拖动旋转。红金色的龙盘在云上，昼夜两套光照。itch $3。",
+    "url": "https://yuzhiran.itch.io/zhulong",
+    "source": "itch",
+    "sourceId": "itch-yuzhiran-zhulong",
+    "tags": [
+      "low-poly",
+      "diorama",
+      "chinese-mythology"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-yuzhiran-zhulong.jpg"
+  },
+  {
+    "id": "itch-ludobermejo-dioramas-novelas-vii-singal-halls",
+    "type": "shader",
+    "title": "Singāl Halls 像素立体小屋",
+    "summary": "three.js 像素风立体场景：一间豪华养老院的剖面小屋，家具、病床和人物都是像素立体。itch 免费。",
+    "url": "https://ludobermejo.itch.io/dioramas-novelas-vii-singal-halls",
+    "source": "itch",
+    "sourceId": "itch-ludobermejo-dioramas-novelas-vii-singal-halls",
+    "tags": [
+      "threejs",
+      "diorama",
+      "pixel-3d"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-ludobermejo-dioramas-novelas-vii-singal-halls.jpg"
+  },
+  {
+    "id": "threejs-forum-98628",
+    "type": "shader",
+    "title": "Grain by Grain 一粒一粒挖沙",
+    "summary": "第一人称挖沙游戏：沙暴埋掉了一家小餐馆，用高度场沙（浮点纹理）模拟一铲一铲挖开的沙面。three.js r186，浏览器免费。",
+    "url": "https://discourse.threejs.org/t/grain-by-grain-a-first-person-sand-digging-game-height-field-sand-in-a-float-texture/98628",
+    "source": "threejs",
+    "sourceId": "forum-98628",
+    "tags": [
+      "threejs",
+      "sand",
+      "height-field",
+      "simulation"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98628.jpg"
+  },
+  {
+    "id": "threejs-forum-98659",
+    "type": "shader",
+    "title": "Platform Six 海上列车",
+    "summary": "受《千与千寻》启发的安静海上列车：可以坐在窗边、看车厢，或从外面跟着列车。列车、水面、云和岛屿都由代码生成，拍照模式可定格。Three.js + WebGPU。",
+    "url": "https://discourse.threejs.org/t/platform-six-a-quiet-sea-train-ride-in-three-js-and-webgpu/98659",
+    "source": "threejs",
+    "sourceId": "forum-98659",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "water",
+      "train"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98659.jpg"
+  },
+  {
+    "id": "itch-catmangames-night-post",
+    "type": "shader",
+    "title": "Night Post 雪夜邮差",
+    "summary": "平安夜的雪橇送信游戏：午夜前把村里的信送完，点亮每一户人家。低面 3D 雪夜村庄，木屋透出暖黄灯光，圣诞树和路灯照着雪地。itch 免费。",
+    "url": "https://catmangames.itch.io/night-post",
+    "source": "itch",
+    "sourceId": "itch-catmangames-night-post",
+    "tags": [
+      "low-poly",
+      "snow",
+      "night",
+      "cozy",
+      "lighting"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/itch-catmangames-night-post.jpg"
+  },
+  {
+    "id": "threejs-forum-98665",
+    "type": "shader",
+    "title": "Four Laps 泥盆纪水池",
+    "summary": "为进化科普频道做的 48 秒循环短片：一个泳者绕小水池游四圈，每圈都有更晚的动物（肉鳍鱼、提塔利克鱼、鱼石螈）往岸上走一点。three.js 离线渲染，每帧 128 采样。",
+    "url": "https://discourse.threejs.org/t/four-laps-a-devonian-pool-diorama-rendered-offline-in-three-js-at-128-samples-a-frame/98665",
+    "source": "threejs",
+    "sourceId": "forum-98665",
+    "tags": [
+      "threejs",
+      "water",
+      "diorama",
+      "offline-render"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98665.jpg"
+  },
+  {
+    "id": "threejs-forum-98610",
+    "type": "shader",
+    "title": "My Little Aquarium 我的小鱼缸",
+    "summary": "纯 three.js（r187）做的放松鱼缸：用石头、沉木和水草布置鱼缸，鱼在里面游。青绿水色，浏览器免费。",
+    "url": "https://discourse.threejs.org/t/my-little-aquarium-a-cozy-3d-fish-tank-in-the-browser/98610",
+    "source": "threejs",
+    "sourceId": "forum-98610",
+    "tags": [
+      "threejs",
+      "aquarium",
+      "water",
+      "cozy"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-16",
+    "imageUrl": "/covers/threejs-forum-98610.jpg"
+  },
+  {
     "id": "itch-mistfirislet-mistrain-isle",
     "type": "inspiration",
     "title": "MistRain Isle 16×16 俯视森林与河流图块",
