@@ -1,5 +1,792 @@
 [
   {
+    "id": "x-2132880675841737045",
+    "type": "game",
+    "title": "Little Offroad Adventures 桌面越野",
+    "summary": "收藏。把遥控小皮卡开在木地板和桌面上的物理越野游戏，这次测试风力：台式风扇一吹，小车被掀翻、滚下桌沿。玩具尺度的场景和夸张的物理反馈。Unity，Steam 可加愿望单。",
+    "url": "https://x.com/ArturBerk/status/2132880675841737045",
+    "source": "x",
+    "sourceId": "2132880675841737045",
+    "tags": [
+      "physics",
+      "offroad",
+      "toy-like",
+      "unity",
+      "x-bookmark"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132880675841737045.jpg"
+  },
+  {
+    "id": "x-2133089683798376727",
+    "type": "game",
+    "title": "Santa Pala 菲律宾小镇",
+    "summary": "在 Godot 里一栋一栋手工搭一座菲律宾小镇：黄金时刻的暖光照在铁皮屋顶和木房子上，天黑后路灯和窗户一盏盏亮起。低面像素风的俯视小镇，有免费试玩。",
+    "url": "https://x.com/TheKnaveGames/status/2133089683798376727",
+    "source": "x",
+    "sourceId": "2133089683798376727",
+    "tags": [
+      "godot",
+      "cozy",
+      "town",
+      "golden-hour",
+      "lighting"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133089683798376727.jpg"
+  },
+  {
+    "id": "x-2133170012240458174",
+    "type": "game",
+    "title": "Tiny Heaven 小星球小镇",
+    "summary": "在一颗颗小星球上种地、盖房子、让居民开心的 cozy 城镇建造，每周还和其他星球比拼。圆滚滚的绿色小星球上摆着红顶房子和风车，玩具感很强。",
+    "url": "https://x.com/playtinyheaven/status/2133170012240458174",
+    "source": "x",
+    "sourceId": "2133170012240458174",
+    "tags": [
+      "town-builder",
+      "tiny-planet",
+      "cozy",
+      "toy-like"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133170012240458174.jpg"
+  },
+  {
+    "id": "x-2132866090984481070",
+    "type": "game",
+    "title": "工厂还是殖民地？俯视建造",
+    "summary": "作者自己的一句话介绍：“这是工厂游戏还是殖民地模拟？都是。”画面是荒原上铺开的一片聚落和厂房，道路连着各个建筑，俯视看整个基地运转。",
+    "url": "https://x.com/skater105/status/2132866090984481070",
+    "source": "x",
+    "sourceId": "2132866090984481070",
+    "tags": [
+      "factory",
+      "colony-sim",
+      "base-building"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132866090984481070.jpg"
+  },
+  {
+    "id": "x-2133215587471913128",
+    "type": "game",
+    "title": "Mercs & Mines 52 座火山的六边形地图",
+    "summary": "六边形地图策略游戏的生成 bug：火山美术放大到 7 格后，地图代码仍按 1 格放置，结果一张图冒出 52 个火山口；修好后回到 4 座。两张对比图能直接看到六边形地块生成的逻辑。",
+    "url": "https://x.com/SoloXanderSOL/status/2133215587471913128",
+    "source": "x",
+    "sourceId": "2133215587471913128",
+    "tags": [
+      "hex",
+      "map-generation",
+      "strategy",
+      "devlog"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133215587471913128.jpg"
+  },
+  {
+    "id": "x-2132921550256976248",
+    "type": "game",
+    "title": "Flying Ants Quest 飞蚁远征",
+    "summary": "完全程序化建模的浏览器游戏：每只蚂蚁、每片叶子、每条河和每张贴图都是代码生成的。从黑白墨线草图开始，后来才加上颜色，荒漠里的小河和红土很有手绘感。three.js，浏览器免费玩。",
+    "url": "https://x.com/sublime_tensor/status/2132921550256976248",
+    "source": "x",
+    "sourceId": "2132921550256976248",
+    "tags": [
+      "threejs",
+      "procedural",
+      "ink",
+      "ants"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132921550256976248.jpg"
+  },
+  {
+    "id": "x-2133315403032219968",
+    "type": "game",
+    "title": "体素生存：稀树草原与沙漠",
+    "summary": "Godot 体素生存游戏新加了稀树草原和沙漠两个生物群系，还有会卷起来的沙尘暴。金黄的方块草地、刺槐和仙人掌，在 Godot 里做的世界生成。",
+    "url": "https://x.com/mondunegaming/status/2133315403032219968",
+    "source": "x",
+    "sourceId": "2133315403032219968",
+    "tags": [
+      "godot",
+      "voxel",
+      "biomes",
+      "sandstorm"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133315403032219968.jpg"
+  },
+  {
+    "id": "x-2133200546366418967",
+    "type": "game",
+    "title": "Retro Racer 程序化雪地赛道",
+    "summary": "赛道全部程序生成的复古赛车：每次开局前镜头先沿新赛道飞一圈，让你看清弯道，因为只有一次机会。雪地、冰面和山路的低饱和画面，物理和 AI 都在调。",
+    "url": "https://x.com/iamtruk/status/2133200546366418967",
+    "source": "x",
+    "sourceId": "2133200546366418967",
+    "tags": [
+      "procgen",
+      "racing",
+      "retro",
+      "snow"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133200546366418967.jpg"
+  },
+  {
+    "id": "x-2133236334424916232",
+    "type": "game",
+    "title": "Jenoria 方块小镇 RPG",
+    "summary": "可以把自己的 3D 模型导进来当伙伴、甚至自己变成它的沙盒 RPG：建小镇、在方块世界里探索。体素风格的街道和彩色屋檐，Winter Indie Fest 2026 参展，免费试玩。",
+    "url": "https://x.com/JenoriaOfficial/status/2133236334424916232",
+    "source": "x",
+    "sourceId": "2133236334424916232",
+    "tags": [
+      "voxel",
+      "sandbox",
+      "town-building",
+      "rpg"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133236334424916232.jpg"
+  },
+  {
+    "id": "x-2132926406183018690",
+    "type": "game",
+    "title": "Last Post 低面 PSX 恐怖",
+    "summary": "低面 PSX 风格恐怖游戏的截图：昏暗的仓库货架通道一直延伸到远处，绿色指示灯和雾气压着画面。作者另一条帖子里，主菜单背景还会随城市变化。",
+    "url": "https://x.com/KorbCup777/status/2132926406183018690",
+    "source": "x",
+    "sourceId": "2132926406183018690",
+    "tags": [
+      "psx",
+      "low-poly",
+      "horror",
+      "retro"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132926406183018690.jpg"
+  },
+  {
+    "id": "x-2133290987602796919",
+    "type": "game",
+    "title": "维修隧道 红光低面恐怖",
+    "summary": "低面独立游戏里的维修隧道：整条走廊被红色应急灯照着，管道和格栅在雾里投下阴影，压迫的体积光氛围。作者说全程手做，计划 2027 年上 Steam。",
+    "url": "https://x.com/OndrejAngelovic/status/2133290987602796919",
+    "source": "x",
+    "sourceId": "2133290987602796919",
+    "tags": [
+      "low-poly",
+      "volumetric-light",
+      "horror",
+      "dark"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133290987602796919.jpg"
+  },
+  {
+    "id": "itch-nomteck-strategyon",
+    "type": "game",
+    "title": "Strategyon 一岛十二国",
+    "summary": "西班牙语即时战略：一座岛、十二个文明、最多七个 AI 对手。拿全军守一座桥，城堡可能就被下一个对手端掉；可以结盟。俯视立体小岛上的城堡、桥梁和士兵。itch 浏览器免费。",
+    "url": "https://nomteck.itch.io/strategyon",
+    "source": "itch",
+    "sourceId": "itch-nomteck-strategyon",
+    "tags": [
+      "rts",
+      "island",
+      "castles",
+      "3d"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-nomteck-strategyon.jpg"
+  },
+  {
+    "id": "itch-nakofrish-underfoot",
+    "type": "game",
+    "title": "Underfoot 巨人脚下的山城",
+    "summary": "夜里，一个近三公里高的巨人走进山谷，把靴子放在城墙外、垂下一盏挂链的提灯找你。你要躲在房屋阴影里，在山城街巷间穿行，坚持七个夜晚，还能把迷路的人带回家。俯视立体中世纪小城。itch 浏览器免费。",
+    "url": "https://nakofrish.itch.io/underfoot",
+    "source": "itch",
+    "sourceId": "itch-nakofrish-underfoot",
+    "tags": [
+      "medieval",
+      "town",
+      "stealth",
+      "lighting"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-nakofrish-underfoot.jpg"
+  },
+  {
+    "id": "itch-humbletoad-gift-pile",
+    "type": "game",
+    "title": "The Gift Pile 十万件礼物堆",
+    "summary": "北极的圣诞模拟：要把 10 万件玩具一件件装盒、包好、送走。成千上万个彩色玩具堆成一座小山，可以买自动化机器提高效率。Unity，itch $3.99。",
+    "url": "https://humbletoad.itch.io/gift-pile",
+    "source": "itch",
+    "sourceId": "itch-humbletoad-gift-pile",
+    "tags": [
+      "simulation",
+      "physics",
+      "automation",
+      "christmas"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-humbletoad-gift-pile.jpg"
+  },
+  {
+    "id": "itch-tymar-games-tetravale",
+    "type": "game",
+    "title": "Tetravale 方块长出的山谷",
+    "summary": "俄罗斯方块式消除，但消掉的行会变成方块飞到旁边，长成一座等距小岛山谷：草地、森林、水和石头决定生出河流、悬崖还是古树，攒够种子还能放小屋。Godot，itch 浏览器免费。",
+    "url": "https://tymar-games.itch.io/tetravale",
+    "source": "itch",
+    "sourceId": "itch-tymar-games-tetravale",
+    "tags": [
+      "godot",
+      "puzzle",
+      "diorama",
+      "living-valley"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-tymar-games-tetravale.jpg"
+  },
+  {
+    "id": "itch-olguntuzun-hexbloom-3d",
+    "type": "game",
+    "title": "HEXBLOOM 3D 六边形花岛",
+    "summary": "六边形叠块消除加小岛建造：把亮面亚克力六边形堆到木质岛槽里，同色会 180° 翻转连锁，攒宝石修建 5 个群系的岛屿纪念碑，可 360° 旋转小岛。three.js，itch 浏览器免费。",
+    "url": "https://olguntuzun.itch.io/hexbloom-3d",
+    "source": "itch",
+    "sourceId": "itch-olguntuzun-hexbloom-3d",
+    "tags": [
+      "hex",
+      "threejs",
+      "puzzle",
+      "island"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-olguntuzun-hexbloom-3d.jpg"
+  },
+  {
+    "id": "itch-selfish1-moonweaver-the-last-garden",
+    "type": "game",
+    "title": "Moonweaver 月之花园",
+    "summary": "8–12 分钟的等距动作小品：扔出月刃再召回，在三座浮空小岛上清除腐化，让溪流、金色光线和花树重新长回来。风格化低面和紫色月光。Unity，itch 浏览器免费。",
+    "url": "https://selfish1.itch.io/moonweaver-the-last-garden",
+    "source": "itch",
+    "sourceId": "itch-selfish1-moonweaver-the-last-garden",
+    "tags": [
+      "stylized",
+      "low-poly",
+      "floating-islands",
+      "unity"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-selfish1-moonweaver-the-last-garden.jpg"
+  },
+  {
+    "id": "itch-uykiter-prima-black-sun",
+    "type": "game",
+    "title": "PRIMA — Black Sun 黑太阳",
+    "summary": "零 UI 的心理恐怖：一个瓷偶小人走进黑太阳下的白色大教堂，固定镜头、荣格原型和炼金术意象。全白的石膏大厅和雕像，带一点哥特的庄重压迫感。itch Windows 免费试玩。",
+    "url": "https://uykiter.itch.io/prima-black-sun",
+    "source": "itch",
+    "sourceId": "itch-uykiter-prima-black-sun",
+    "tags": [
+      "gothic",
+      "fixed-camera",
+      "horror",
+      "white-cathedral"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-uykiter-prima-black-sun.jpg"
+  },
+  {
+    "id": "itch-notjawad404-vow-of-silence",
+    "type": "game",
+    "title": "Vow of Silence 静默誓约",
+    "summary": "第一人称恐怖：山下封了 260 年的修道院里，一个立誓不出声的修士靠声音猎杀闯入者。点亮三座祭坛、靠光和安静逃出去。昏暗的石室和烛光，Godot，itch Windows 免费。",
+    "url": "https://notjawad404.itch.io/vow-of-silence",
+    "source": "itch",
+    "sourceId": "itch-notjawad404-vow-of-silence",
+    "tags": [
+      "godot",
+      "horror",
+      "gothic",
+      "candlelight"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-notjawad404-vow-of-silence.jpg"
+  },
+  {
+    "id": "itch-chatcode-dead-air-kolybel",
+    "type": "game",
+    "title": "Dead Air - Kolybel 摇篮站",
+    "summary": "PSX 风格的太空站恐怖 FPS，舞台是一座环形空间站。低分辨率贴图和复古帧缓冲的颗粒感，橙色走廊和终端屏。itch 免费。",
+    "url": "https://chatcode.itch.io/dead-air-kolybel",
+    "source": "itch",
+    "sourceId": "itch-chatcode-dead-air-kolybel",
+    "tags": [
+      "psx",
+      "retro",
+      "horror",
+      "space-station"
+    ],
+    "genres": [
+      "沙盒/探索"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-chatcode-dead-air-kolybel.jpg"
+  },
+  {
+    "id": "steam-5418500",
+    "type": "game",
+    "title": "Kingdom Cometh 王座之争",
+    "summary": "老国王死了，十二位英雄争王冠：沿道路调兵、占农场矿山和城堡，最后攻进王座要塞。玩具感的立体中世纪地图，道路连着一座座城堡和兵营。40 关战役，最多 8 人联机。",
+    "url": "https://store.steampowered.com/app/5418500/",
+    "source": "steam",
+    "sourceId": "5418500",
+    "tags": [
+      "medieval",
+      "rts",
+      "toy-like",
+      "castles"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/steam-5418500.jpg"
+  },
+  {
+    "id": "steam-4910350",
+    "type": "game",
+    "title": "Antopolis 蚂蚁城邦",
+    "summary": "在巨人后院里建立蚁巢、挖洞、养育不同品级的蚂蚁：信息素路线、觅食、三方战争，还要躲蜘蛛、鸟和青蛙。俯视的草地和地下巢穴剖面，系统在跑的殖民地模拟。抢先体验。",
+    "url": "https://store.steampowered.com/app/4910350/",
+    "source": "steam",
+    "sourceId": "4910350",
+    "tags": [
+      "colony-sim",
+      "ants",
+      "living-system"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/steam-4910350.jpg"
+  },
+  {
+    "id": "steam-5625810",
+    "type": "game",
+    "title": "Import Bees 用代码养蜂",
+    "summary": "用真正的 Python、JavaScript、C# 等代码给蜂群写程序：出去采蜜、种花、赶走黄蜂、走树篱迷宫，蜂巢越长越大。方块风的花田和蜂巢，自动化编程模拟。",
+    "url": "https://store.steampowered.com/app/5625810/",
+    "source": "steam",
+    "sourceId": "5625810",
+    "tags": [
+      "automation",
+      "programming",
+      "bees",
+      "voxel"
+    ],
+    "genres": [
+      "城建/殖民/经营"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/steam-5625810.jpg"
+  },
+  {
+    "id": "steam-5522710",
+    "type": "game",
+    "title": "Shield Line 防暴盾线",
+    "summary": "在一座活的城市里指挥防暴警察：读懂几百个被模拟的人群，拉出盾墙，选择谈判还是介入，每个决定都会变成第二天的新闻。夜景街道上的人群模拟 RTS。",
+    "url": "https://store.steampowered.com/app/5522710/",
+    "source": "steam",
+    "sourceId": "5522710",
+    "tags": [
+      "crowd-sim",
+      "rts",
+      "living-city"
+    ],
+    "genres": [
+      "策略/4X/RTS"
+    ],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/steam-5522710.jpg"
+  },
+  {
+    "id": "x-2132845810953945333",
+    "type": "shader",
+    "title": "浏览器里的 Leonida 活地图",
+    "summary": "收藏。用 AI 做的 GTA VI 莱昂尼达州浏览器地图：飞机掠过云层、列车开过跨海铁桥、海滩和城市天际线都在动，青绿浅海和珊瑚礁的水色很漂亮。",
+    "url": "https://x.com/its_yordi/status/2132845810953945333",
+    "source": "x",
+    "sourceId": "2132845810953945333",
+    "tags": [
+      "browser",
+      "water",
+      "living-map",
+      "ai-assisted",
+      "x-bookmark"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132845810953945333.jpg"
+  },
+  {
+    "id": "x-2133265043479240732",
+    "type": "shader",
+    "title": "UE5 程序化吉卜力树",
+    "summary": "厌倦了满屏噪点的叶片卡，作者在 UE5 里用 Geometry Script 做了吉卜力风程序化树：体素合并的树冠团块加混合法线，得到柔和的手绘明暗，每个种子长出一棵不同的树，可直接烘成静态网格。",
+    "url": "https://x.com/karter_96/status/2133265043479240732",
+    "source": "x",
+    "sourceId": "2133265043479240732",
+    "tags": [
+      "ue5",
+      "procedural",
+      "ghibli",
+      "stylized-foliage"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133265043479240732.jpg"
+  },
+  {
+    "id": "x-2132858601337414005",
+    "type": "shader",
+    "title": "WFC + 3D 自动拼块",
+    "summary": "新的 GDC 实验：波函数坍缩加 3D 自动拼块，在海面上生成一整座五彩的水城，红瓦塔楼、拱廊和码头一层层拼起来，夜景版窗户全亮。WebGL。",
+    "url": "https://x.com/plgamedev/status/2132858601337414005",
+    "source": "x",
+    "sourceId": "2132858601337414005",
+    "tags": [
+      "wfc",
+      "procedural",
+      "townscaper-like",
+      "webgl"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132858601337414005.jpg"
+  },
+  {
+    "id": "x-2133357696136937525",
+    "type": "shader",
+    "title": "Three.js 雨夜加油站",
+    "summary": "浏览器里实时跑的雨夜路边加油站：湿沥青反射头顶的日光灯和路灯，暴雨、浓雾和随身摄像机 HUD 让它像一段现场录像。Three.js（AI 辅助写场景）。",
+    "url": "https://x.com/neviannn/status/2133357696136937525",
+    "source": "x",
+    "sourceId": "2133357696136937525",
+    "tags": [
+      "threejs",
+      "wet-asphalt",
+      "rain",
+      "fog"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133357696136937525.jpg"
+  },
+  {
+    "id": "x-2133361676149727669",
+    "type": "shader",
+    "title": "WINGSUIT 翼装飞行",
+    "summary": "38 秒的实时 3D 体验：翼装飞行穿过云雾里的石林悬崖和瀑布，贴着水面滑翔，水面互动和动态光照都在浏览器里实时渲染。three.js。",
+    "url": "https://x.com/Haruk9an/status/2133361676149727669",
+    "source": "x",
+    "sourceId": "2133361676149727669",
+    "tags": [
+      "threejs",
+      "realtime",
+      "waterfall",
+      "flight"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133361676149727669.jpg"
+  },
+  {
+    "id": "x-2133261700312994145",
+    "type": "shader",
+    "title": "积木城的新草地 shader",
+    "summary": "塔防+城建游戏的新草地 shader：草叶把阴影打散，让石墙、木屋和树更自然地“坐”进地面。饱和的体素/积木风小城，1 月环境更新会上线。",
+    "url": "https://x.com/_WeaponStudios_/status/2133261700312994145",
+    "source": "x",
+    "sourceId": "2133261700312994145",
+    "tags": [
+      "grass",
+      "shader",
+      "voxel",
+      "city-builder"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133261700312994145.jpg"
+  },
+  {
+    "id": "x-2133269205608751487",
+    "type": "shader",
+    "title": "体素地形 PBR 材质",
+    "summary": "Rust + Bevy 写的体素地形材质展示：草、沙、雪、岩石等 PBR 贴图都从 Blender 程序化节点烘出，边缘有混合，地形看起来更粗糙自然。",
+    "url": "https://x.com/tinrab/status/2133269205608751487",
+    "source": "x",
+    "sourceId": "2133269205608751487",
+    "tags": [
+      "bevy",
+      "rust",
+      "pbr",
+      "voxel-terrain"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133269205608751487.jpg"
+  },
+  {
+    "id": "x-2133211798170210514",
+    "type": "shader",
+    "title": "UE5 六边形加载动画",
+    "summary": "UE5 里的蜂巢加载动画材质：不用循环、不用 Custom 节点，每个像素只画自己所在六边形格子的那一块，所以七个会动的六边形只算一次 SDF。",
+    "url": "https://x.com/endwar1338/status/2133211798170210514",
+    "source": "x",
+    "sourceId": "2133211798170210514",
+    "tags": [
+      "ue5",
+      "hex",
+      "sdf",
+      "ui-material"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133211798170210514.jpg"
+  },
+  {
+    "id": "x-2133179885451624516",
+    "type": "shader",
+    "title": "Godot 3D 电弧特效拆解",
+    "summary": "Godot 技术美术拆解：怎么做一道 3D 电弧——先画一条可调宽度的线，再叠多条随时间偏移的线、调帧率，得到闪烁的闪电。完整教程发在 Reddit。",
+    "url": "https://x.com/_robinsix/status/2133179885451624516",
+    "source": "x",
+    "sourceId": "2133179885451624516",
+    "tags": [
+      "godot",
+      "vfx",
+      "lightning",
+      "breakdown"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133179885451624516.jpg"
+  },
+  {
+    "id": "x-2133277149603701080",
+    "type": "shader",
+    "title": "Three.js 程序化宇宙",
+    "summary": "three.js + WebGPU 的程序化宇宙：同时渲染约 100 万个光点，把相邻光源在 3D 网格里合并成约 8600 个，保持 50+ FPS。星云爆发、螺旋星系都能飞进去看。",
+    "url": "https://x.com/AJSturrock/status/2133277149603701080",
+    "source": "x",
+    "sourceId": "2133277149603701080",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "procedural",
+      "galaxy"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133277149603701080.jpg"
+  },
+  {
+    "id": "x-2132870362774036935",
+    "type": "shader",
+    "title": "Shader Story 免费技术美术库",
+    "summary": "免费的交互式技术美术教程库，1.01 版每个示例都同时给出 Godot 4.7 和 Unity 6 代码，新增光栅化与插值一节、改进 3D 噪声演示和 15 个交互小部件。",
+    "url": "https://x.com/fridrian/status/2132870362774036935",
+    "source": "x",
+    "sourceId": "2132870362774036935",
+    "tags": [
+      "godot",
+      "unity",
+      "learning",
+      "noise"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2132870362774036935.jpg"
+  },
+  {
+    "id": "x-2133344102036967900",
+    "type": "shader",
+    "title": "Three.js 暗林机械蛛",
+    "summary": "作者熬夜在 three.js（WebGPU）里追求写实：暗绿雾林里一只红色机械蜘蛛，地面落叶和体积雾都在浏览器实时渲染。",
+    "url": "https://x.com/SelimPy/status/2133344102036967900",
+    "source": "x",
+    "sourceId": "2133344102036967900",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "fog",
+      "dark"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/x-2133344102036967900.jpg"
+  },
+  {
+    "id": "80lv-how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5",
+    "type": "shader",
+    "title": "UE5 风格化兔子神社",
+    "summary": "环境美术 Lili Bruijn 拆解她的 Wayfinder 风日式兔神社：模块化房屋套件、紫瓦屋顶、手绘感草地和飘落的叶子，用雾片把画面做出油画感。80.lv 访谈。",
+    "url": "https://80.lv/articles/how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5/",
+    "source": "80lv",
+    "sourceId": "how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5",
+    "tags": [
+      "80lv",
+      "ue5",
+      "stylized",
+      "environment",
+      "painterly"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/80lv-how-to-build-stylized-wayfinder-inspired-japanese-hare-shrine-in-unreal-engine-5.jpg"
+  },
+  {
+    "id": "80lv-vfx-artist-shows-how-to-delete-default-cube-in-unreal-engine-5",
+    "type": "shader",
+    "title": "UE5 “删除默认立方体”特效",
+    "summary": "VFX 美术 Dmitrii Aksiutenko 花一个月在 UE5 里“删除”默认立方体：光束轰击、场景碎裂、地板塌陷，下面打开一片宇宙虚空，用 Houdini 做 RBD 破碎。80.lv。",
+    "url": "https://80.lv/articles/vfx-artist-shows-how-to-delete-default-cube-in-unreal-engine-5/",
+    "source": "80lv",
+    "sourceId": "vfx-artist-shows-how-to-delete-default-cube-in-unreal-engine-5",
+    "tags": [
+      "80lv",
+      "ue5",
+      "vfx",
+      "destruction",
+      "houdini"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/80lv-vfx-artist-shows-how-to-delete-default-cube-in-unreal-engine-5.jpg"
+  },
+  {
+    "id": "itch-ricaks-best-map-generator",
+    "type": "shader",
+    "title": "Best Map Generator 因果地图生成",
+    "summary": "按因果顺序模拟出大陆：板块、山脉、风和雨、河流侵蚀、海岸、生物群系、资源，最后是城镇和连接它们的道路。可以一步步看地图生成，切换高程、降雨、板块和风的图层。Godot，itch 浏览器免费。",
+    "url": "https://ricaks.itch.io/best-map-generator",
+    "source": "itch",
+    "sourceId": "itch-ricaks-best-map-generator",
+    "tags": [
+      "godot",
+      "map-generation",
+      "simulation",
+      "procedural"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-ricaks-best-map-generator.jpg"
+  },
+  {
+    "id": "itch-wiggyb-pocket-atmosphere",
+    "type": "shader",
+    "title": "Pocket Atmosphere 口袋大气",
+    "summary": "一个天气玩具：你画出山、海、冰、沙漠和森林，小型物理模型自己算出海风、信风、雨影和风暴，没有任何脚本。还能调太阳、倾斜星球或加快自转。Godot，itch 免费。",
+    "url": "https://wiggyb.itch.io/pocket-atmosphere",
+    "source": "itch",
+    "sourceId": "itch-wiggyb-pocket-atmosphere",
+    "tags": [
+      "godot",
+      "weather",
+      "simulation",
+      "planet"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-wiggyb-pocket-atmosphere.jpg"
+  },
+  {
+    "id": "itch-rosawal23-geobranch",
+    "type": "shader",
+    "title": "Geobranch 程序化地形",
+    "summary": "学校项目做的程序化地形生成器，用来生成当桌面背景的风景：方块化的山体、草地和悬崖。Godot，itch 免费（HTML5 / Windows / Linux）。",
+    "url": "https://rosawal23.itch.io/geobranch",
+    "source": "itch",
+    "sourceId": "itch-rosawal23-geobranch",
+    "tags": [
+      "godot",
+      "procedural",
+      "terrain"
+    ],
+    "genres": [],
+    "collectedAt": "2026-12-17",
+    "imageUrl": "/covers/itch-rosawal23-geobranch.jpg"
+  },
+  {
     "id": "x-2132758328627417476",
     "type": "game",
     "title": "Wreckfest 2 撞车瞬间",
