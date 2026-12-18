@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-srdraka-isometric-pixel-farm-harvest-season",
+    "type": "inspiration",
+    "title": "Isometric Pixel Farm 等距像素农场地形",
+    "summary": "等距视角的像素农田、果树、作物与田埂地块，耕地与草地边缘过渡很利落，适合对照大地图的农业地块表现。作者声明未用生成式 AI。",
+    "url": "https://srdraka.itch.io/isometric-pixel-farm-harvest-season",
+    "imageUrl": "/covers/itch-srdraka-isometric-pixel-farm-harvest-season.jpg",
+    "source": "itch",
+    "sourceId": "itch-srdraka-isometric-pixel-farm-harvest-season",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-digitalgooges-pixel-cozy-farm-tileset-props-16x16-32x32-64-pack",
+    "type": "inspiration",
+    "title": "Pixel Cozy Farm 16/32px 像素田园图块",
+    "summary": "64 块 16×16 与 32×32 田园地表和道具图块，含泥土、草地、农田、水塘和栅栏，配色柔和耐看。作者声明未用生成式 AI。",
+    "url": "https://digitalgooges.itch.io/pixel-cozy-farm-tileset-props-16x16-32x32-64-pack",
+    "imageUrl": "/covers/itch-digitalgooges-pixel-cozy-farm-tileset-props-16x16-32x32-64-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-digitalgooges-pixel-cozy-farm-tileset-props-16x16-32x32-64-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-larchrow-larchrow-16x16-sewer-catacombs-tileset",
+    "type": "inspiration",
+    "title": "16x16 Sewer & Catacombs 下水道与地下墓穴图块",
+    "summary": "304 块像素图块加 26 组动画，涵洞、水渠、石砖和铁栅的明暗层次很清晰，适合参考地下或水系地形拼接。作者声明未用生成式 AI。",
+    "url": "https://larchrow.itch.io/larchrow-16x16-sewer-catacombs-tileset",
+    "imageUrl": "/covers/itch-larchrow-larchrow-16x16-sewer-catacombs-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-larchrow-larchrow-16x16-sewer-catacombs-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133728863683260703",
+    "type": "inspiration",
+    "title": "像素瀑布与石崖水体地形（@Booooooomstick）",
+    "summary": "俯视角像素石崖与瀑布水面的两版对比，水花层次和崖壁轮廓线控制得很干净，适合看水体边缘处理。",
+    "url": "https://x.com/Booooooomstick/status/2133728863683260703",
+    "imageUrl": "/covers/x-2133728863683260703.jpg",
+    "source": "x",
+    "sourceId": "x-2133728863683260703",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133594469752578235",
+    "type": "inspiration",
+    "title": "蘑菇沼泽等距像素生态岛（@spriteshift）",
+    "summary": "一整块等距视角的蘑菇与青蛙森林生态岛，植被剪影、水洼和幽暗氛围很统一，适合参考独立生物群系切片。",
+    "url": "https://x.com/spriteshift/status/2133594469752578235",
+    "imageUrl": "/covers/x-2133594469752578235.jpg",
+    "source": "x",
+    "sourceId": "x-2133594469752578235",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-rlgLBe",
+    "type": "inspiration",
+    "title": "RPG Voxel Vertical Slice 体素 RPG 地形切片",
+    "summary": "阶梯状体素草地、土路与山坡村庄的 3D 垂直切片，方块网格感与暖光配色结合得很自然，适合参考体素地貌起伏。",
+    "url": "https://www.artstation.com/artwork/rlgLBe",
+    "imageUrl": "/covers/artstation-rlgLBe.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-rlgLBe",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2130472002427461663",
+    "type": "inspiration",
+    "title": "Voxel Farm 阶梯草地体素农场微景（@facetform）",
+    "summary": "切块状的体素草地台地与木栅栏牧场，绿地与土层断面的层次很讨喜，玩具感强。",
+    "url": "https://x.com/facetform/status/2130472002427461663",
+    "imageUrl": "/covers/x-2130472002427461663.jpg",
+    "source": "x",
+    "sourceId": "x-2130472002427461663",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2128067686823268470",
+    "type": "inspiration",
+    "title": "紧凑型体素高地与木梯微缩地形（@Blocksxh）",
+    "summary": "高低错落的方块草坡、黄土台地与木梯路径，能直观看到体素地形的高差与通行节奏设计。",
+    "url": "https://x.com/Blocksxh/status/2128067686823268470",
+    "imageUrl": "/covers/x-2128067686823268470.jpg",
+    "source": "x",
+    "sourceId": "x-2128067686823268470",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2127918099554812382",
+    "type": "inspiration",
+    "title": "体素林海日落光影场景（@_dan_jackson）",
+    "summary": "高耸体素松林与草海在日落逆光下的层次，低分辨率方块植被配合暖色大气光很有沉浸感。",
+    "url": "https://x.com/_dan_jackson/status/2127918099554812382",
+    "imageUrl": "/covers/x-2127918099554812382.jpg",
+    "source": "x",
+    "sourceId": "x-2127918099554812382",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2131904079039471761",
+    "type": "inspiration",
+    "title": "浏览器体素雪山与森林地貌（@atominegames）",
+    "summary": "大片程序生成的体素雪峰、灰岩山脊与翠绿林地，适合看宏观体素世界的大尺度地形轮廓。",
+    "url": "https://x.com/atominegames/status/2131904079039471761",
+    "imageUrl": "/covers/x-2131904079039471761.jpg",
+    "source": "x",
+    "sourceId": "x-2131904079039471761",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-mythrylstudio-herosmith-witches-warlocks",
+    "type": "inspiration",
+    "title": "Herosmith Witches & Warlocks 等距像素法师角色包",
+    "summary": "等距视角的中世纪巫师与术士像素角色组，披风、法杖和配色区分度高，适合策略或 RPG 的单位参考。作者声明未用生成式 AI。",
+    "url": "https://mythrylstudio.itch.io/herosmith-witches-warlocks",
+    "imageUrl": "/covers/itch-mythrylstudio-herosmith-witches-warlocks.jpg",
+    "source": "itch",
+    "sourceId": "itch-mythrylstudio-herosmith-witches-warlocks",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-ulvvar-skeleton-32x32-pixel-art",
+    "type": "inspiration",
+    "title": "Skeleton 32x32 像素骷髅动画角色",
+    "summary": "32×32 规格的骷髅精灵与多套趣味动作帧，骨架比例精炼、轮廓清晰，适合看小尺寸人形结构。作者声明未用生成式 AI。",
+    "url": "https://ulvvar.itch.io/skeleton-32x32-pixel-art",
+    "imageUrl": "/covers/itch-ulvvar-skeleton-32x32-pixel-art.jpg",
+    "source": "itch",
+    "sourceId": "itch-ulvvar-skeleton-32x32-pixel-art",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-kamptokal-faunablock-cozy-woodland-tropical-pixel-art-animals",
+    "type": "inspiration",
+    "title": "FaunaBlock 像素林地与热带动物角色",
+    "summary": "浣熊、松鼠、猫头鹰、鹦鹉等圆润像素小动物，外轮廓和受光高光处理得很舒服，适合参考生态单位。作者声明未用生成式 AI。",
+    "url": "https://kamptokal.itch.io/faunablock-cozy-woodland-tropical-pixel-art-animals",
+    "imageUrl": "/covers/itch-kamptokal-faunablock-cozy-woodland-tropical-pixel-art-animals.jpg",
+    "source": "itch",
+    "sourceId": "itch-kamptokal-faunablock-cozy-woodland-tropical-pixel-art-animals",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-O3D6db",
+    "type": "inspiration",
+    "title": "Dromos 像素 NPC 与敌人多方向精灵表",
+    "summary": "完整的像素 NPC 与怪物多朝向行走精灵表，不同阵营的色板和头身比统一，方便参考批量单位制作。",
+    "url": "https://www.artstation.com/artwork/O3D6db",
+    "imageUrl": "/covers/artstation-O3D6db.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-O3D6db",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-9B34Xo",
+    "type": "inspiration",
+    "title": "Dromos 像素角色头像与表情集",
+    "summary": "多组幻想种族像素头像与神态变体，在有限像素内把五官、角饰和材质画得很利落，适合对话框与国家领袖肖像参考。",
+    "url": "https://www.artstation.com/artwork/9B34Xo",
+    "imageUrl": "/covers/artstation-9B34Xo.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-9B34Xo",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-digitalgooges-pixel-tavern-tileset-16x16-32x32-64-tiles",
+    "type": "inspiration",
+    "title": "Pixel Tavern 像素酒馆室内图块",
+    "summary": "64 块 16×16/32×32 像素酒馆地板、吧台、壁炉与木桌，暖木色调很有中世纪生活气息。作者声明未用生成式 AI。",
+    "url": "https://digitalgooges.itch.io/pixel-tavern-tileset-16x16-32x32-64-tiles",
+    "imageUrl": "/covers/itch-digitalgooges-pixel-tavern-tileset-16x16-32x32-64-tiles.jpg",
+    "source": "itch",
+    "sourceId": "itch-digitalgooges-pixel-tavern-tileset-16x16-32x32-64-tiles",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-victory77v-neon-city-tilesetcyberpunk-pixel-art",
+    "type": "inspiration",
+    "title": "Neon City 16x16 赛博朋克像素街景建筑",
+    "summary": "16×16 赛博街区店招、霓虹立面、道路与载具图块，高对比霓虹点缀在暗灰建筑群里层次分明。作者声明未用生成式 AI。",
+    "url": "https://victory77v.itch.io/neon-city-tilesetcyberpunk-pixel-art",
+    "imageUrl": "/covers/itch-victory77v-neon-city-tilesetcyberpunk-pixel-art.jpg",
+    "source": "itch",
+    "sourceId": "itch-victory77v-neon-city-tilesetcyberpunk-pixel-art",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "artstation-9B3GrR",
+    "type": "inspiration",
+    "title": "Christmas Cozy Room 等距像素温馨房间",
+    "summary": "等距视角的像素壁炉客厅微景，暖光壁炉、家具摆设和地毯纹理密度恰到好处，空间感极佳。",
+    "url": "https://www.artstation.com/artwork/9B3GrR",
+    "imageUrl": "/covers/artstation-9B3GrR.jpg",
+    "source": "artstation",
+    "sourceId": "artstation-9B3GrR",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133685122260185532",
+    "type": "inspiration",
+    "title": "Neon Underworld 等距像素城市街区（@Eliegamestudio）",
+    "summary": "等距视角的像素霓虹街区与水道桥梁，建筑体块与街灯冷暖对比很突出，适合参考等距城镇布局。",
+    "url": "https://x.com/Eliegamestudio/status/2133685122260185532",
+    "imageUrl": "/covers/x-2133685122260185532.jpg",
+    "source": "x",
+    "sourceId": "x-2133685122260185532",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133126581199475163",
+    "type": "inspiration",
+    "title": "红顶像素村庄与城镇广场（@Booooooomstick）",
+    "summary": "俯视角像素红顶民居、石板广场与树丛围合的村落布局，建筑屋顶明暗与小镇疏密节奏很适合参考聚落设计。",
+    "url": "https://x.com/Booooooomstick/status/2133126581199475163",
+    "imageUrl": "/covers/x-2133126581199475163.jpg",
+    "source": "x",
+    "sourceId": "x-2133126581199475163",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-lesuf-brightspire-gothic-castle-kingdom",
+    "type": "inspiration",
+    "title": "BRIGHTSPIRE 哥特城堡王国体素建筑包",
+    "summary": "369 个体素模型组成的哥特石堡、尖塔与半木结构民居，白墙深顶的体量感很强，很适合做中世纪主城参考。作者声明未用生成式 AI。",
+    "url": "https://lesuf.itch.io/brightspire-gothic-castle-kingdom",
+    "imageUrl": "/covers/itch-lesuf-brightspire-gothic-castle-kingdom.jpg",
+    "source": "itch",
+    "sourceId": "itch-lesuf-brightspire-gothic-castle-kingdom",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-zaddyfi-voxel-fantasy-mega",
+    "type": "inspiration",
+    "title": "Voxel Fantasy MEGA 幻想体素建筑与角色大包",
+    "summary": "含 1160 个体素模型，涵盖小型要塞、半木结构农舍与幻想兵种，低体素密度下建筑辨识度依然很高。作者声明未用生成式 AI。",
+    "url": "https://zaddyfi.itch.io/voxel-fantasy-mega",
+    "imageUrl": "/covers/itch-zaddyfi-voxel-fantasy-mega.jpg",
+    "source": "itch",
+    "sourceId": "itch-zaddyfi-voxel-fantasy-mega",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2131049558377443632",
+    "type": "inspiration",
+    "title": "Town to City 暮色蓝顶体素庄园与石桥（@GalaxyGrovegame）",
+    "summary": "暮色灯光下的体素尖顶庄园、红拱桥与水岸绿地，玩具感建筑体块配柔和暖窗光非常有味道。",
+    "url": "https://x.com/GalaxyGrovegame/status/2131049558377443632",
+    "imageUrl": "/covers/x-2131049558377443632.jpg",
+    "source": "x",
+    "sourceId": "x-2131049558377443632",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2131783140708597927",
+    "type": "inspiration",
+    "title": "Furugiya 2095 赛博体素旧货店微景（@furugiya2095）",
+    "summary": "等距剖面视角的体素商店室内，柜台、货架、霓虹标牌和方块角色把小空间塞得很有生活感。",
+    "url": "https://x.com/furugiya2095/status/2131783140708597927",
+    "imageUrl": "/covers/x-2131783140708597927.jpg",
+    "source": "x",
+    "sourceId": "x-2131783140708597927",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2130259602201821199",
+    "type": "inspiration",
+    "title": "新月之巅奇幻体素小屋（@Blocksxh）",
+    "summary": "建在弯月上的体素尖顶小屋与垂枝灯串，紫金夜空衬出精致的体素屋檐与烟囱轮廓。",
+    "url": "https://x.com/Blocksxh/status/2130259602201821199",
+    "imageUrl": "/covers/x-2130259602201821199.jpg",
+    "source": "x",
+    "sourceId": "x-2130259602201821199",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-junwen0521-cozy-pixel-ui-kit-9-slice-panels-buttons-bars-inventory-16x16",
+    "type": "inspiration",
+    "title": "Cozy Pixel UI Kit 九宫格像素界面套件",
+    "summary": "16×16 九宫格暖色木框与奶油底色面板，含背包格、状态条、对话框和柔色按钮，与你的暖沙/象牙现代像素 UI 方向非常贴合。作者声明未用生成式 AI。",
+    "url": "https://junwen0521.itch.io/cozy-pixel-ui-kit-9-slice-panels-buttons-bars-inventory-16x16",
+    "imageUrl": "/covers/itch-junwen0521-cozy-pixel-ui-kit-9-slice-panels-buttons-bars-inventory-16x16.jpg",
+    "source": "itch",
+    "sourceId": "itch-junwen0521-cozy-pixel-ui-kit-9-slice-panels-buttons-bars-inventory-16x16",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-ayoub-benmansour-pixel-ui-kit",
+    "type": "inspiration",
+    "title": "Pixel UI Kit 47 件像素界面组件",
+    "summary": "47 件清晰干练的像素面板、血蓝经验条、三色主按钮、装备槽与指针，组件规范工整，适合参考基础 HUD 信息层级。作者声明未用生成式 AI。",
+    "url": "https://ayoub-benmansour.itch.io/pixel-ui-kit",
+    "imageUrl": "/covers/itch-ayoub-benmansour-pixel-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-ayoub-benmansour-pixel-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133603172836843749",
+    "type": "inspiration",
+    "title": "复古像素 RPG 综合 HUD 布局（@ginko_minecraft）",
+    "summary": "左上角状态数值栏配底部雕花快捷栏的像素 HUD 设计，边框装饰细腻同时保留了中心大视野。",
+    "url": "https://x.com/ginko_minecraft/status/2133603172836843749",
+    "imageUrl": "/covers/x-2133603172836843749.jpg",
+    "source": "x",
+    "sourceId": "x-2133603172836843749",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133072692068901176",
+    "type": "inspiration",
+    "title": "多色主题像素对话框与窗体（@hombre_sir）",
+    "summary": "蓝、黑、棕、红、白五套像素对话框样式，含标题页签与极简像素描边，适合对照多状态弹窗配色。",
+    "url": "https://x.com/hombre_sir/status/2133072692068901176",
+    "imageUrl": "/covers/x-2133072692068901176.jpg",
+    "source": "x",
+    "sourceId": "x-2133072692068901176",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132904207808422254",
+    "type": "inspiration",
+    "title": "经典像素雕花暂停菜单（@hypnobius）",
+    "summary": "带四角像素卷草花纹边框的深底暂停菜单，按钮选中态用亮蓝高亮区分，排版克制清爽。",
+    "url": "https://x.com/hypnobius/status/2132904207808422254",
+    "imageUrl": "/covers/x-2132904207808422254.jpg",
+    "source": "x",
+    "sourceId": "x-2132904207808422254",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132883347315863803",
+    "type": "inspiration",
+    "title": "Sugar Arcade 轻粉柔和像素 UI 面板（@Ailorawill）",
+    "summary": "浅奶油粉底色配圆角像素边框、能量格和柔和按钮，展示轻量现代像素 UI 如何在不显幼稚的前提下保持清爽。",
+    "url": "https://x.com/Ailorawill/status/2132883347315863803",
+    "imageUrl": "/covers/x-2132883347315863803.jpg",
+    "source": "x",
+    "sourceId": "x-2132883347315863803",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132546352152477801",
+    "type": "inspiration",
+    "title": "四主题像素 UI 套件合集（@PDZN_）",
+    "summary": "一次对比雪原、视觉小说、复古桌面与卡牌四套像素 UI 风格，能直观参考不同题材的面板边框和字体搭配。",
+    "url": "https://x.com/PDZN_/status/2132546352152477801",
+    "imageUrl": "/covers/x-2132546352152477801.jpg",
+    "source": "x",
+    "sourceId": "x-2132546352152477801",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133680674230218774",
+    "type": "inspiration",
+    "title": "Retro Desktop OS 复古桌面像素 UI（@kibbitz_me）",
+    "summary": "低分辨率像素窗口、标题栏、按钮与弹窗体系，极简线条和灰白底色很适合参考策略游戏的设置与列表面板。",
+    "url": "https://x.com/kibbitz_me/status/2133680674230218774",
+    "imageUrl": "/covers/x-2133680674230218774.jpg",
+    "source": "x",
+    "sourceId": "x-2133680674230218774",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133260870968906045",
+    "type": "inspiration",
+    "title": "像素大地图建筑与据点图标集（@hidyk_official）",
+    "summary": "带深色像素外描边的城堡、城镇、矿场、港口等地图图标，在小尺寸下依然一目了然，很适合六边形战略大地图。",
+    "url": "https://x.com/hidyk_official/status/2133260870968906045",
+    "imageUrl": "/covers/x-2133260870968906045.jpg",
+    "source": "x",
+    "sourceId": "x-2133260870968906045",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133174818107507166",
+    "type": "inspiration",
+    "title": "整倍数像素 RPG 物品与装备图标（@pocket_index）",
+    "summary": "药水、长剑、宝箱、金币、卷轴等 16 枚高可读性像素道具图标，统一暖灰描边和明快色彩，适合背包与科技树图标参考。",
+    "url": "https://x.com/pocket_index/status/2133174818107507166",
+    "imageUrl": "/covers/x-2133174818107507166.jpg",
+    "source": "x",
+    "sourceId": "x-2133174818107507166",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-18",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2133199663129907312",
     "type": "game",
     "title": "Little Kingdom Chess 小王国3D国际象棋",
