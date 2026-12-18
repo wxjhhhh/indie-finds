@@ -1,5 +1,748 @@
 [
   {
+    "id": "x-2133199663129907312",
+    "type": "game",
+    "title": "Little Kingdom Chess 小王国3D国际象棋",
+    "summary": "每一步吃子都会上演一场微型 3D 对决的国际象棋！用 Three.js 与 WebGPU 打造，玩具棋子造型清晰可爱，自带完整技术拆解教程。Web 免费。",
+    "url": "https://x.com/codrops/status/2133199663129907312",
+    "source": "x",
+    "sourceId": "2133199663129907312",
+    "tags": [
+      "3d",
+      "threejs",
+      "webgpu",
+      "chess",
+      "stylized",
+      "strategy"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133199663129907312.jpg"
+  },
+  {
+    "id": "x-2133602108956094627",
+    "type": "game",
+    "title": "Neon Realtime SQL 多人城建",
+    "summary": "直接由 Postgres 实时 SQL 查询驱动的多人在线 3D 城建演示，城市状态在数据库里实时同步运转，轻量玩具城风格。Web 免费演示。",
+    "url": "https://x.com/samwillis/status/2133602108956094627",
+    "source": "x",
+    "sourceId": "2133602108956094627",
+    "tags": [
+      "city-builder",
+      "3d",
+      "multiplayer",
+      "web",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133602108956094627.jpg"
+  },
+  {
+    "id": "x-2133608480653091023",
+    "type": "game",
+    "title": "Stranded Deep 2 动态地形与水流",
+    "summary": "Unity 6 打造的动态地貌与水流耦合系统：实时挖改地面，海水会顺着新地势自然流淌漫灌。海岛生存续作，Steam 可加愿望单。",
+    "url": "https://x.com/TheStrandedDeep/status/2133608480653091023",
+    "source": "x",
+    "sourceId": "2133608480653091023",
+    "tags": [
+      "unity",
+      "water",
+      "terrain",
+      "survival",
+      "sandbox",
+      "3d"
+    ],
+    "genres": [
+      "sandbox"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133608480653091023.jpg"
+  },
+  {
+    "id": "x-2133528907572031839",
+    "type": "game",
+    "title": "古都雨夜町家通り（Godot 低面场景）",
+    "summary": "290+ 低面风格化模型搭出的日本古都雨夜：可步入的町家茶屋、湿润反光石板路与柳树运河，提供 Godot 可运行示例。",
+    "url": "https://x.com/koboassets/status/2133528907572031839",
+    "source": "x",
+    "sourceId": "2133528907572031839",
+    "tags": [
+      "godot",
+      "lowpoly",
+      "stylized",
+      "rain",
+      "3d",
+      "diorama"
+    ],
+    "genres": [
+      "sandbox"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133528907572031839.jpg"
+  },
+  {
+    "id": "x-2133456418074468469",
+    "type": "game",
+    "title": "MARKED UNSAFE PSX 街区恐怖",
+    "summary": "独狼开发的 PSX 复古帧缓冲风 3D 恐怖游戏，Devlog 04 展示把整片街区与居民居所一点点做活的过程，复古低清质感很地道。",
+    "url": "https://x.com/tantin_studio/status/2133456418074468469",
+    "source": "x",
+    "sourceId": "2133456418074468469",
+    "tags": [
+      "psx",
+      "retro",
+      "3d",
+      "devlog",
+      "indiegame"
+    ],
+    "genres": [
+      "sandbox"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133456418074468469.jpg"
+  },
+  {
+    "id": "x-2133387060564418814",
+    "type": "game",
+    "title": "Port Hope 深海移动港口城建",
+    "summary": "“出海时港口也在移动，你怎么找到回家的路？”C++ 自研渲染的深海移动城市建造概念片，幽暗氛围与系统设想都极有意思。",
+    "url": "https://x.com/campfirepulp/status/2133387060564418814",
+    "source": "x",
+    "sourceId": "2133387060564418814",
+    "tags": [
+      "city-builder",
+      "3d",
+      "cpp",
+      "ocean",
+      "concept"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133387060564418814.jpg"
+  },
+  {
+    "id": "x-2133326138844012839",
+    "type": "game",
+    "title": "Last of the Gods 虚幻5上帝视角神明游戏",
+    "summary": "双人独立团队用 Unreal Engine 5 打造的上帝视角神明模拟游戏，俯瞰大地与文明演进，贴合类 WorldBox 神明沙盒口味。",
+    "url": "https://x.com/ParadigmFoundry/status/2133326138844012839",
+    "source": "x",
+    "sourceId": "2133326138844012839",
+    "tags": [
+      "ue5",
+      "god-game",
+      "3d",
+      "strategy",
+      "indiegame"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133326138844012839.jpg"
+  },
+  {
+    "id": "x-2133487373870891246",
+    "type": "game",
+    "title": "Ant Colony Sim 蚁群殖民模拟",
+    "summary": "成千上万只蚂蚁如潮水般协同觅食、点亮庞大升级树并围攻野生生物与 Boss 的 3D 蚁群殖民模拟，群体系统动感十足。",
+    "url": "https://x.com/IndieLabInt/status/2133487373870891246",
+    "source": "x",
+    "sourceId": "2133487373870891246",
+    "tags": [
+      "colony-sim",
+      "3d",
+      "simulation",
+      "swarm",
+      "indiegame"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133487373870891246.jpg"
+  },
+  {
+    "id": "x-2133689624216363358",
+    "type": "game",
+    "title": "Grimvigil 寒霜日蚀 3D 生存肉鸽",
+    "summary": "Godot 独狼开发的暗黑寒霜风 3D 守夜生存肉鸽，在日蚀降临时冻结并抵御黑暗中涌出的怪物，暗哥特光影氛围浓厚。",
+    "url": "https://x.com/GrimvigilGame/status/2133689624216363358",
+    "source": "x",
+    "sourceId": "2133689624216363358",
+    "tags": [
+      "godot",
+      "3d",
+      "roguelite",
+      "dark-fantasy",
+      "survival"
+    ],
+    "genres": [
+      "sandbox"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133689624216363358.jpg"
+  },
+  {
+    "id": "x-2133642227557736810",
+    "type": "game",
+    "title": "Factory Tower 等距机械工厂解谜",
+    "summary": "等距 3D 科幻机械工厂与推箱子策略结合，清晰可读的立体机械模块与机关解谜。",
+    "url": "https://x.com/strakimos/status/2133642227557736810",
+    "source": "x",
+    "sourceId": "2133642227557736810",
+    "tags": [
+      "isometric",
+      "3d",
+      "factory",
+      "puzzle",
+      "strategy"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133642227557736810.jpg"
+  },
+  {
+    "id": "itch-topher86-tribe-the-living-world",
+    "type": "game",
+    "title": "TRIBE – The Living World 3D 自治文明生态",
+    "summary": "3D 自主运转的文明与生态系统模拟，部落与自然环境自行演化，直击类 WorldBox 活世界核心口味。itch.io $2.99（全平台）。",
+    "url": "https://topher86.itch.io/tribe-the-living-world",
+    "source": "itch",
+    "sourceId": "itch-topher86-tribe-the-living-world",
+    "tags": [
+      "3d",
+      "colony-sim",
+      "god-game",
+      "ecosystem",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-topher86-tribe-the-living-world.jpg"
+  },
+  {
+    "id": "itch-willyee-sandbox-of-the-gods",
+    "type": "game",
+    "title": "Sandbox of the Gods 诸神沙盒",
+    "summary": "看着小小村落自己生活、结仇并书写历史，你只能轻微拨动干预的上帝视角文明沙盒。itch.io 免费。",
+    "url": "https://willyee.itch.io/sandbox-of-the-gods",
+    "source": "itch",
+    "sourceId": "itch-willyee-sandbox-of-the-gods",
+    "tags": [
+      "god-game",
+      "colony-sim",
+      "sandbox",
+      "simulation"
+    ],
+    "genres": [
+      "strategy"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-willyee-sandbox-of-the-gods.jpg"
+  },
+  {
+    "id": "itch-emberlineworld-little-worlds-27",
+    "type": "game",
+    "title": "Little Worlds 27 曲率星球殖民地",
+    "summary": "在一颗肉眼可见地表弯曲的小星球上建殖民地、召唤探测车环游探索，玩具星球尺度感极强。itch.io $4.95（Windows/Android）。",
+    "url": "https://emberlineworld.itch.io/little-worlds-27",
+    "source": "itch",
+    "sourceId": "itch-emberlineworld-little-worlds-27",
+    "tags": [
+      "colony-sim",
+      "3d",
+      "planet",
+      "stylized",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-emberlineworld-little-worlds-27.jpg"
+  },
+  {
+    "id": "itch-dorfid-vestigium-in-the-shoes-of-giants",
+    "type": "game",
+    "title": "Vestigium: In the Shoes of Giants 巨人脚印城建",
+    "summary": "在巨人留下的巨大脚印洼地里建城发展，并且必须在巨人折返之前完成撤离，尺度反差和倒计时张力很独特。itch.io $5.00。",
+    "url": "https://dorfid.itch.io/vestigium-in-the-shoes-of-giants",
+    "source": "itch",
+    "sourceId": "itch-dorfid-vestigium-in-the-shoes-of-giants",
+    "tags": [
+      "colony-sim",
+      "city-builder",
+      "3d",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-dorfid-vestigium-in-the-shoes-of-giants.jpg"
+  },
+  {
+    "id": "itch-bykiiuxx-terra-logistics",
+    "type": "game",
+    "title": "TERRA LOGISTICS 火车与商队活聚落",
+    "summary": "建造运转中的聚落，用火车和商队把据点连成补给网并扛过寒冬，系统物流链路清晰。itch.io 免费测试版（Windows）。",
+    "url": "https://bykiiuxx.itch.io/terra-logistics",
+    "source": "itch",
+    "sourceId": "itch-bykiiuxx-terra-logistics",
+    "tags": [
+      "colony-sim",
+      "logistics",
+      "trains",
+      "city-builder",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-bykiiuxx-terra-logistics.jpg"
+  },
+  {
+    "id": "itch-flydragonio-ares-outpost",
+    "type": "game",
+    "title": "ARES OUTPOST 火星基地建造",
+    "summary": "3D 火星基地建造模拟，带 PBR 地貌、沙尘暴、蓝色日落与完整的电力和维生系统管理。itch.io 免费。",
+    "url": "https://flydragonio.itch.io/ares-outpost",
+    "source": "itch",
+    "sourceId": "itch-flydragonio-ares-outpost",
+    "tags": [
+      "city-builder",
+      "3d",
+      "mars",
+      "pbr",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-flydragonio-ares-outpost.jpg"
+  },
+  {
+    "id": "itch-shaboosh-mossreach",
+    "type": "game",
+    "title": "Mossreach 毒星殖民地",
+    "summary": "在剧毒星球上建殖民地：你造的第一台发电机就会污染脚下正想净化的土地，生态与扩张相互拉扯。itch.io $2.99。",
+    "url": "https://shaboosh.itch.io/mossreach",
+    "source": "itch",
+    "sourceId": "itch-shaboosh-mossreach",
+    "tags": [
+      "colony-sim",
+      "strategy",
+      "ecosystem",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-shaboosh-mossreach.jpg"
+  },
+  {
+    "id": "itch-arowx-shake-the-world",
+    "type": "game",
+    "title": "Shake The World 雪花球微型文明",
+    "summary": "装在雪花球玩具里的微型文明模拟，配合一个很有主见的旁白，微缩玩具箱气质拉满。itch.io 免费。",
+    "url": "https://arowx.itch.io/shake-the-world",
+    "source": "itch",
+    "sourceId": "itch-arowx-shake-the-world",
+    "tags": [
+      "city-builder",
+      "diorama",
+      "toy",
+      "simulation"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-arowx-shake-the-world.jpg"
+  },
+  {
+    "id": "itch-roguevariable-valley-era-airbridge",
+    "type": "game",
+    "title": "河谷纪元：空桥 Valley Era: Airbridge",
+    "summary": "19:00 公灶落闸、19:30 工人才到家——在 14 天内调度供给喂饱 2400 人的中文城建生存模拟。itch.io 免费（Windows，简体中文）。",
+    "url": "https://roguevariable.itch.io/valley-era-airbridge",
+    "source": "itch",
+    "sourceId": "itch-roguevariable-valley-era-airbridge",
+    "tags": [
+      "city-builder",
+      "simulation",
+      "management",
+      "chinese"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-roguevariable-valley-era-airbridge.jpg"
+  },
+  {
+    "id": "forum-99350",
+    "type": "game",
+    "title": "Harbor Boss 浏览器 3D 集装箱港口",
+    "summary": "仅 3.5 MB 就能在浏览器运行的真实比例 3D 集装箱码头：驾驶牵引车，看岸桥吊装与 A* 寻路 AGV 无人车实时运转。Web 免费。",
+    "url": "https://discourse.threejs.org/t/harbor-boss-an-arcade-idle-container-port-in-three-js-sts-cranes-agvs-on-a-3-5-mb/99350",
+    "source": "threejs-forum",
+    "sourceId": "forum-99350",
+    "tags": [
+      "threejs",
+      "3d",
+      "simulation",
+      "logistics",
+      "web"
+    ],
+    "genres": [
+      "city-builder"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/forum-99350.jpg"
+  },
+  {
+    "id": "x-2133273784983355654",
+    "type": "shader",
+    "title": "Physika 兼容 Blender 的高速物理引擎",
+    "summary": "收藏。作者发布的超高速高拟真物理引擎，直接兼容 Blender，专为解决复杂 3D 场景刚体/物理模拟失真而造。",
+    "url": "https://x.com/ravisparikh/status/2133273784983355654",
+    "source": "x",
+    "sourceId": "2133273784983355654",
+    "tags": [
+      "physics",
+      "blender",
+      "simulation",
+      "3d",
+      "bookmark"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133273784983355654.jpg"
+  },
+  {
+    "id": "x-2133018947016614258",
+    "type": "shader",
+    "title": "浏览器 WebGL 手搓迷你版 Nanite",
+    "summary": "直接在浏览器用 WebGL 实现迷你版 UE5 Nanite 虚拟微多边形几何管线，直观拆解高面数实时集群剔除与 LOD 原理。",
+    "url": "https://x.com/potato2noodles/status/2133018947016614258",
+    "source": "x",
+    "sourceId": "2133018947016614258",
+    "tags": [
+      "webgl",
+      "nanite",
+      "rendering",
+      "shader",
+      "demo"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133018947016614258.jpg"
+  },
+  {
+    "id": "x-2133553178834833800",
+    "type": "shader",
+    "title": "UE5 KawaiiPhysics v1.22 Wind Scope 风场物理",
+    "summary": "UE5 经典物理插件升级支持 UE5.9，新增 Wind Scope 波形风场调节器，可边看波形边微调角色衣摆与植被的实时风动效果。",
+    "url": "https://x.com/pafuhana1213/status/2133553178834833800",
+    "source": "x",
+    "sourceId": "2133553178834833800",
+    "tags": [
+      "ue5",
+      "physics",
+      "wind",
+      "tech-art",
+      "plugin"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133553178834833800.jpg"
+  },
+  {
+    "id": "x-2133126067212747013",
+    "type": "shader",
+    "title": "WEBGPU SWARM 体积光与焦散演示",
+    "summary": "WebGPU 实时图形集大成演示：传送门渲染、GPU 粒子群、体积自阴影、玻璃折射、体积焦散与 Froxel 体积光一锅端。",
+    "url": "https://x.com/LuisBizarro/status/2133126067212747013",
+    "source": "x",
+    "sourceId": "2133126067212747013",
+    "tags": [
+      "webgpu",
+      "volumetric",
+      "particles",
+      "caustics",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133126067212747013.jpg"
+  },
+  {
+    "id": "x-2133179152211865871",
+    "type": "shader",
+    "title": "Unbound 体积引擎实时 SDF + Splats + IK",
+    "summary": "用 Unbound 体积引擎跑出的实时 SDF 渲染、Gaussian Splats、逆向运动学与自动行走结合演示，形态与动态衔接顺滑。",
+    "url": "https://x.com/andreintg/status/2133179152211865871",
+    "source": "x",
+    "sourceId": "2133179152211865871",
+    "tags": [
+      "sdf",
+      "volumetric",
+      "splats",
+      "realtime",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133179152211865871.jpg"
+  },
+  {
+    "id": "x-2133189524734001336",
+    "type": "shader",
+    "title": "云影阳光与风吹草地 Shader",
+    "summary": "动态云层阴影掠过山坡的实时日光与风格化草地着色器实验，草海明暗随云影流动，极具技术美术呼吸感。",
+    "url": "https://x.com/Nomandsign/status/2133189524734001336",
+    "source": "x",
+    "sourceId": "2133189524734001336",
+    "tags": [
+      "grass",
+      "shader",
+      "clouds",
+      "lighting",
+      "stylized"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133189524734001336.jpg"
+  },
+  {
+    "id": "x-2133673713253982629",
+    "type": "shader",
+    "title": "Eteru-ThreeJS-VFX 浏览器程序化特效工作室",
+    "summary": "基于 Three.js 和 WebGL 2 的免费浏览器端程序化 VFX 工作室，免安装免构建，直接在线编排实时粒子与着色器特效。",
+    "url": "https://x.com/_SunneV_/status/2133673713253982629",
+    "source": "x",
+    "sourceId": "2133673713253982629",
+    "tags": [
+      "threejs",
+      "webgl",
+      "vfx",
+      "procedural",
+      "tool"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133673713253982629.jpg"
+  },
+  {
+    "id": "x-2133674487862460753",
+    "type": "shader",
+    "title": "Kinmel WebGPU 动态风暴与响应水面",
+    "summary": "全面迁移至 WebGPU 的实时自然环境演示，包含动态风暴天气、可交互响应水面与风场联动。",
+    "url": "https://x.com/FreThoAI/status/2133674487862460753",
+    "source": "x",
+    "sourceId": "2133674487862460753",
+    "tags": [
+      "webgpu",
+      "water",
+      "weather",
+      "shader",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133674487862460753.jpg"
+  },
+  {
+    "id": "x-2133701771339968873",
+    "type": "shader",
+    "title": "MEGALOPOLIS 程序化巨城实时渲染",
+    "summary": "Three.js / WebGL 2 / GLSL 实时生成的程序化巨型都市景观，建筑群密度、大气透视与光影层次极强。",
+    "url": "https://x.com/benjaminbardou/status/2133701771339968873",
+    "source": "x",
+    "sourceId": "2133701771339968873",
+    "tags": [
+      "threejs",
+      "glsl",
+      "procedural",
+      "cityscape",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133701771339968873.jpg"
+  },
+  {
+    "id": "x-2133698294018891858",
+    "type": "shader",
+    "title": "Susuki Rust/WebGPU 精灵堆叠引擎",
+    "summary": "Rust + WebGPU 打造的 Sprite-Stack 引擎测试：直接把 Blender 烘焙的带骨骼 3D 鹅扔进去，跑出复古分层像素立体感。",
+    "url": "https://x.com/edmondyip_dev/status/2133698294018891858",
+    "source": "x",
+    "sourceId": "2133698294018891858",
+    "tags": [
+      "webgpu",
+      "rust",
+      "sprite-stack",
+      "retro",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133698294018891858.jpg"
+  },
+  {
+    "id": "x-2133680470386942028",
+    "type": "shader",
+    "title": "GLSL 程序化 3D 眼球折射着色器",
+    "summary": "改自 Shadertoy 的纯 GLSL 球体追踪眼球：带角膜穹顶、斯涅耳折射与光线平面相交，材质光学细节拉满。",
+    "url": "https://x.com/7RIP70LINA/status/2133680470386942028",
+    "source": "x",
+    "sourceId": "2133680470386942028",
+    "tags": [
+      "glsl",
+      "shadertoy",
+      "raymarching",
+      "refraction",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133680470386942028.jpg"
+  },
+  {
+    "id": "x-2133569088782020780",
+    "type": "shader",
+    "title": "Compute Shader BVH 实时光追加速",
+    "summary": "在 Compute Shader 中实现 BVH 空间加速结构，10 万三角形场景实时跑出 100+ FPS。",
+    "url": "https://x.com/its_nmt05/status/2133569088782020780",
+    "source": "x",
+    "sourceId": "2133569088782020780",
+    "tags": [
+      "compute-shader",
+      "raytracing",
+      "bvh",
+      "gpu",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/x-2133569088782020780.jpg"
+  },
+  {
+    "id": "forum-99357",
+    "type": "shader",
+    "title": "Somewhere, For You 九态天空着色器世界",
+    "summary": "开源 Three.js + R3F 3D 世界，内置 9 种状态实时天空 Shader、解析双骨骼 IK 与浮动原点太空飞行。Web 开源可体验。",
+    "url": "https://discourse.threejs.org/t/somewhere-for-you-open-source-three-js-world-with-9-state-sky-shader-analytic-two-bone-ik-and-floating-origin-space-flight/99357",
+    "source": "threejs-forum",
+    "sourceId": "forum-99357",
+    "tags": [
+      "threejs",
+      "sky-shader",
+      "ik",
+      "opensource",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/forum-99357.jpg"
+  },
+  {
+    "id": "forum-99359",
+    "type": "shader",
+    "title": "Gitropolis Blender 建模的 3D 开发者城市",
+    "summary": "将每位 GitHub 开发者的公开提交数映射为摩天楼高度的程序化 3D 城市，全新换装 Blender 精细建筑模型。Web 可逛。",
+    "url": "https://discourse.threejs.org/t/gitropolis-a-3d-city-of-github-developers-now-with-blender-built-models/99359",
+    "source": "threejs-forum",
+    "sourceId": "forum-99359",
+    "tags": [
+      "threejs",
+      "procedural",
+      "city",
+      "blender",
+      "3d"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/forum-99359.jpg"
+  },
+  {
+    "id": "forum-99329",
+    "type": "shader",
+    "title": "全程序化琥珀色赛博朋克工坊",
+    "summary": "除点云头像外整个 3D 空间完全由 Three.js 程序化生成的暖琥珀光影工坊，材质与体积光氛围出色。Web 可逛。",
+    "url": "https://discourse.threejs.org/t/amber-cyberpunk-workshop-portfolio-fully-procedural-except-my-point-cloud-head/99329",
+    "source": "threejs-forum",
+    "sourceId": "forum-99329",
+    "tags": [
+      "threejs",
+      "procedural",
+      "lighting",
+      "3d",
+      "web"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/forum-99329.jpg"
+  },
+  {
+    "id": "itch-indiedevwilliam-firekit",
+    "type": "shader",
+    "title": "FireKit：Godot 4.7 体积篝火与火把特效",
+    "summary": "专为 Godot 4.7 打造的体积火焰 VFX 套件，包含体积篝火、火把以及 6 套实时火盆/壁灯火焰着色器。itch.io $39.99。",
+    "url": "https://indiedevwilliam.itch.io/firekit",
+    "source": "itch",
+    "sourceId": "itch-indiedevwilliam-firekit",
+    "tags": [
+      "godot",
+      "fire",
+      "volumetric",
+      "vfx",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-indiedevwilliam-firekit.jpg"
+  },
+  {
+    "id": "itch-indiedevwilliam-clothkit",
+    "type": "shader",
+    "title": "ClothKit：Godot 4 实时布料模拟与织物 Shader",
+    "summary": "Godot 4 Forward+ 实时布料物理模拟、服装缝线贴合与 11 套 PBR 织物 BRDF 着色器。itch.io $27.99。",
+    "url": "https://indiedevwilliam.itch.io/clothkit",
+    "source": "itch",
+    "sourceId": "itch-indiedevwilliam-clothkit",
+    "tags": [
+      "godot",
+      "cloth",
+      "physics",
+      "pbr",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-indiedevwilliam-clothkit.jpg"
+  },
+  {
+    "id": "itch-yaktan-yaktan-elemental-studio-demo",
+    "type": "shader",
+    "title": "Yaktan Elemental Studio：Unity URP 七种动态材质",
+    "summary": "浏览器直接体验的 Unity URP 动态元素着色器合集：水、熔岩、冰、沼泽、油、雪、沙七种实时表面效果。itch.io 免费。",
+    "url": "https://yaktan.itch.io/yaktan-elemental-studio-demo",
+    "source": "itch",
+    "sourceId": "itch-yaktan-yaktan-elemental-studio-demo",
+    "tags": [
+      "unity",
+      "urp",
+      "water",
+      "lava",
+      "sand",
+      "shader"
+    ],
+    "collectedAt": "2026-12-18",
+    "imageUrl": "/covers/itch-yaktan-yaktan-elemental-studio-demo.jpg"
+  },
+  {
     "id": "itch-srdraka-isometric-pixel-terrain-world-builder",
     "type": "inspiration",
     "title": "Isometric Pixel Terrain 等距像素地形世界构建包",
