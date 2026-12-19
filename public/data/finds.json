@@ -1,5 +1,841 @@
 [
   {
+    "id": "x-2133903102549831722",
+    "type": "game",
+    "title": "Islands & Trains 岛屿与小火车",
+    "summary": "治愈玩具风岛屿微缩铁路建造游戏，在浮岛上铺铁轨、搭建筑、看小火车绕岛穿行，几何清晰可爱。Steam 冬季特卖中。",
+    "url": "https://x.com/Just_Game_Dev/status/2133903102549831722",
+    "source": "x",
+    "sourceId": "2133903102549831722",
+    "tags": [
+      "city-builder",
+      "diorama",
+      "trains",
+      "stylized",
+      "3d",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133903102549831722.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "x-2133638365547507982",
+    "type": "game",
+    "title": "Rot and Rivets 末日载具与千人防线",
+    "summary": "废土生存建造游戏：全场景可破坏且保留持久损毁，支持改装 12 款载具，用冰淇淋车引开变异体并抵御多达 1,000 名敌人围攻，支持单人或 4 人联机。Steam 可加愿望单。",
+    "url": "https://x.com/IndiewithDave/status/2133638365547507982",
+    "source": "x",
+    "sourceId": "2133638365547507982",
+    "tags": [
+      "survival",
+      "destruction",
+      "vehicles",
+      "base-defense",
+      "3d",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133638365547507982.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2134056954465022389",
+    "type": "game",
+    "title": "From Dust 社区补丁 v1.0.0（120FPS 4K 上帝流体沙盒）",
+    "summary": "经典上帝视角实时流体与地貌沙盒《From Dust》迎来社区 v1.0.0 重制补丁，解锁 120FPS、4K 画面与现代硬件兼容，实时塑沙引水改地貌依然惊艳。PC 免费社区补丁。",
+    "url": "https://x.com/TheEmporium83/status/2134056954465022389",
+    "source": "x",
+    "sourceId": "2134056954465022389",
+    "tags": [
+      "god-game",
+      "fluid",
+      "terrain",
+      "sandbox",
+      "3d",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134056954465022389.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2134075859879538812",
+    "type": "game",
+    "title": "Star Replica 自我复制戴森球开拓",
+    "summary": "从单颗卫星起步，通过采矿、3D 打印与大型打印机连锁自我复制，最终筑起戴森球并跃迁星门的 3D 科幻宇宙开拓建造策略。Steam 2027 年 1 月 22 日发售。",
+    "url": "https://x.com/wak_tech/status/2134075859879538812",
+    "source": "x",
+    "sourceId": "2134075859879538812",
+    "tags": [
+      "automation",
+      "space",
+      "dyson-sphere",
+      "3d",
+      "strategy",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134075859879538812.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "x-2134008005511307640",
+    "type": "game",
+    "title": "THE HOPE 高地地形实时战术 RTS",
+    "summary": "强地形交互的 3D 实时战术策略：盾兵守阶梯、弓手占高台、长矛切侧翼，清晰可读的地形层次与阵型对抗。Steam 开发中。",
+    "url": "https://x.com/arman_kara/status/2134008005511307640",
+    "source": "x",
+    "sourceId": "2134008005511307640",
+    "tags": [
+      "rts",
+      "tactics",
+      "3d",
+      "medieval",
+      "strategy"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134008005511307640.jpg",
+    "genres": [
+      "strategy"
+    ]
+  },
+  {
+    "id": "x-2133997468627124281",
+    "type": "game",
+    "title": "单舰登船拆解组舰队太空沙盒（DimeByTheSword）",
+    "summary": "从一艘飞船起步，登船缴获敌舰、拆零件拼装自己的舰队，融合战斗、贸易、采矿与建造的单人 3D 太空沙盒策略。开发中。",
+    "url": "https://x.com/DimeByTheSword/status/2133997468627124281",
+    "source": "x",
+    "sourceId": "2133997468627124281",
+    "tags": [
+      "space",
+      "fleet",
+      "sandbox",
+      "strategy",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133997468627124281.jpg",
+    "genres": [
+      "strategy"
+    ]
+  },
+  {
+    "id": "x-2133944148285903269",
+    "type": "game",
+    "title": "Pond of Life 三重世界池塘生态（Devlog #5）",
+    "summary": "风格化 3D 生态探索游戏：在一口池塘里集齐传说鱼类并放生，天空撕裂开启通往三重奇幻世界的传送门，水面与氛围很治愈。Web/PC 开发中。",
+    "url": "https://x.com/MoMo3DWorks/status/2133944148285903269",
+    "source": "x",
+    "sourceId": "2133944148285903269",
+    "tags": [
+      "stylized",
+      "water",
+      "3d",
+      "exploration",
+      "indie"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133944148285903269.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2134037209393320218",
+    "type": "game",
+    "title": "Atlantis 失落之城 WebGPU 交互世界",
+    "summary": "用 Three.js + WebGPU 打造的亚特兰蒂斯失落之城 3D 交互世界，程序化生成建筑与水下光影，浏览器直接运行。Web 免费演示。",
+    "url": "https://x.com/IryhaCodex/status/2134037209393320218",
+    "source": "x",
+    "sourceId": "2134037209393320218",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "3d",
+      "procedural",
+      "sandbox"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134037209393320218.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2133979469497196708",
+    "type": "game",
+    "title": "LIMAN 9 单文件浪涌快艇追波 Demo",
+    "summary": "纯单 HTML 文件的 Three.js 海洋快艇街机 Demo：躲避坠落集装箱并乘着砸出的巨浪加速冲刺，水浪物理很有手感。Web 免费试玩。",
+    "url": "https://x.com/oguzsai/status/2133979469497196708",
+    "source": "x",
+    "sourceId": "2133979469497196708",
+    "tags": [
+      "threejs",
+      "ocean",
+      "physics",
+      "3d",
+      "web"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133979469497196708.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2133869467801391437",
+    "type": "game",
+    "title": "OVERFLIP 天花板反重力战斗赛车",
+    "summary": "致敬《Rollcage》的 Three.js + Rapier 物理 3D 战斗街机赛车，赛道连天花板都能倒挂飞驰，手感爽快。Web 免费试玩。",
+    "url": "https://x.com/overflipgame/status/2133869467801391437",
+    "source": "x",
+    "sourceId": "2133869467801391437",
+    "tags": [
+      "threejs",
+      "rapier",
+      "physics",
+      "racing",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133869467801391437.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2134051665607090639",
+    "type": "game",
+    "title": "Spellforge 手绘风开放世界法术合成",
+    "summary": "手绘风格化开放世界 3D 法术构筑游戏，自由混合 6 种元素实时生成组合法术，浏览器免安装即玩。Web 免费。",
+    "url": "https://x.com/PeradzeVan58311/status/2134051665607090639",
+    "source": "x",
+    "sourceId": "2134051665607090639",
+    "tags": [
+      "stylized",
+      "hand-drawn",
+      "sandbox",
+      "3d",
+      "web"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134051665607090639.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2133760082575778159",
+    "type": "game",
+    "title": "Project Violet City PS2 赛博雨夜沙盒",
+    "summary": "虚幻 5 打造的 PS2 复古赛博朋克开放世界沙盒，湿漉霓虹雨夜街区与复古低清质感结合，氛围感很强。PC 开发中。",
+    "url": "https://x.com/ProjecVC/status/2133760082575778159",
+    "source": "x",
+    "sourceId": "2133760082575778159",
+    "tags": [
+      "ps2",
+      "retro",
+      "ue5",
+      "sandbox",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133760082575778159.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "x-2133905618578870724",
+    "type": "game",
+    "title": "海港夜景低面城市（koboassets 3D 场景）",
+    "summary": "270+ 低面风格化模型搭出的入夜发光海港城：天际线、百米摩天轮、红砖仓库与运河码头，几何清晰、灯火氛围十足。支持 Godot/Unity。",
+    "url": "https://x.com/koboassets/status/2133905618578870724",
+    "source": "x",
+    "sourceId": "2133905618578870724",
+    "tags": [
+      "low-poly",
+      "city",
+      "stylized",
+      "godot",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133905618578870724.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "forum-99418",
+    "type": "game",
+    "title": "Yan Sanayi 土耳其风格化漂移赛车",
+    "summary": "“走直线就算输”的 Three.js 3D 街机漂移游戏，风格化低面街头场景与爽快甩尾物理。Web 免费试玩。",
+    "url": "https://discourse.threejs.org/t/yan-sanayi-a-turkish-drift-game-where-going-straight-loses/99418",
+    "source": "threejs-forum",
+    "sourceId": "99418",
+    "tags": [
+      "threejs",
+      "stylized",
+      "racing",
+      "3d",
+      "web"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/forum-99418.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "forum-99288",
+    "type": "game",
+    "title": "Drift World 卡通真实城市漂移",
+    "summary": "以风格化卡通积木感重现真实城市的 Three.js 3D 街机漂移游戏，建筑几何利落、色彩明快。Web 免费试玩。",
+    "url": "https://discourse.threejs.org/t/drift-world-an-arcade-drifting-game-set-in-detailed-cartoon-recreations-of-real-cities/99288",
+    "source": "threejs-forum",
+    "sourceId": "99288",
+    "tags": [
+      "threejs",
+      "stylized",
+      "cartoon",
+      "city",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/forum-99288.jpg",
+    "genres": [
+      "sandbox"
+    ]
+  },
+  {
+    "id": "steam-5634180",
+    "type": "game",
+    "title": "Das Hochhaus 摩天大楼立体建造",
+    "summary": "从地下室一路建到观景台的立体摩天楼经营建造，规划电梯、管网、公寓、学校与水疗，系统运转密集。Steam 抢先体验 $9.99。",
+    "url": "https://store.steampowered.com/app/5634180/",
+    "source": "steam",
+    "sourceId": "5634180",
+    "tags": [
+      "city-builder",
+      "simulation",
+      "management",
+      "3d",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/steam-5634180.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "steam-5651700",
+    "type": "game",
+    "title": "Dwarf Explorers 矮人深岩远征与地下城建",
+    "summary": "武装矮人氏族深入 8 层地底岩层远征探险、建设地下矮人城市与锻造体系的殖民地建造策略。Steam $8.09。",
+    "url": "https://store.steampowered.com/app/5651700/",
+    "source": "steam",
+    "sourceId": "5651700",
+    "tags": [
+      "colony-sim",
+      "city-builder",
+      "strategy",
+      "3d",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/steam-5651700.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "steam-5496730",
+    "type": "game",
+    "title": "Streets Ahead: City Builder 网格休闲城建",
+    "summary": "轻松治愈的网格积木风城市建造，逐块扩张街区并一路冲向太空竞赛，支持无尽沙盒模式。Steam $3.74。",
+    "url": "https://store.steampowered.com/app/5496730/",
+    "source": "steam",
+    "sourceId": "5496730",
+    "tags": [
+      "city-builder",
+      "grid",
+      "stylized",
+      "3d",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/steam-5496730.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "steam-5354810",
+    "type": "game",
+    "title": "FARLINE 废土机兽列车移动殖民地",
+    "summary": "在机械巨兽横行的废土上驾驶幸存者列车：在每节车厢内搭建功能舱室，照料 16 种性格迥异的乘客。Steam $5.00。",
+    "url": "https://store.steampowered.com/app/5354810/",
+    "source": "steam",
+    "sourceId": "5354810",
+    "tags": [
+      "colony-sim",
+      "trains",
+      "survival",
+      "strategy",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/steam-5354810.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "steam-5668740",
+    "type": "game",
+    "title": "Asteroid Company 小行星带采矿物流",
+    "summary": "横跨五颗小行星经营采矿公司：勘探矿脉、搭建自动化运输线、精炼销售，还能亲自跳进驾驶室开矿车。Steam $8.99。",
+    "url": "https://store.steampowered.com/app/5668740/",
+    "source": "steam",
+    "sourceId": "5668740",
+    "tags": [
+      "logistics",
+      "simulation",
+      "space",
+      "3d",
+      "steam"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/steam-5668740.jpg",
+    "genres": [
+      "city-builder"
+    ]
+  },
+  {
+    "id": "x-2133760015861481575",
+    "type": "shader",
+    "title": "GPT 6.3 Astra 实时 3D 交互视觉合集（pradeepXkapoor）",
+    "summary": "一组 7 个实时 3D 交互与物理渲染小场景合集，附带完整构建指南，直观展示交互视觉原型效果。",
+    "url": "https://x.com/pradeepXkapoor/status/2133760015861481575",
+    "source": "x",
+    "sourceId": "2133760015861481575",
+    "tags": [
+      "3d",
+      "realtime",
+      "visual",
+      "demo"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133760015861481575.jpg"
+  },
+  {
+    "id": "x-2133706996184490215",
+    "type": "shader",
+    "title": "多场景实时渲染与战斗原型实验（netherglaive）",
+    "summary": "实时渲染风格化多场景快速构建实验，并加入原型近战动作与光影测试，画面氛围利落。",
+    "url": "https://x.com/netherglaive/status/2133706996184490215",
+    "source": "x",
+    "sourceId": "2133706996184490215",
+    "tags": [
+      "rendering",
+      "stylized",
+      "3d",
+      "prototype"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133706996184490215.jpg"
+  },
+  {
+    "id": "x-2133998121222836352",
+    "type": "shader",
+    "title": "Humanoit 1.1 实时肌肉肌腱解剖动态模拟",
+    "summary": "高赞实时 3D 足部与人体解剖物理模拟，完整呈现肌肉收缩、肌腱联动与软组织形变，动态细节非常扎实。",
+    "url": "https://x.com/azakhary/status/2133998121222836352",
+    "source": "x",
+    "sourceId": "2133998121222836352",
+    "tags": [
+      "simulation",
+      "physics",
+      "anatomy",
+      "realtime",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133998121222836352.jpg"
+  },
+  {
+    "id": "x-2133827102910845292",
+    "type": "shader",
+    "title": "HairFlow-NPR Blender 动漫头发着色器工具",
+    "summary": "自动从发根到发梢展开 UV，把普通实体发束或 AI 生成模型一键转成风格化二次元 NPR 头发材质（Blender）。",
+    "url": "https://x.com/dextune/status/2133827102910845292",
+    "source": "x",
+    "sourceId": "2133827102910845292",
+    "tags": [
+      "npr",
+      "shader",
+      "blender",
+      "stylized",
+      "anime"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133827102910845292.jpg"
+  },
+  {
+    "id": "x-2133902607634575431",
+    "type": "shader",
+    "title": "Polyweaver 风格化 3D 绑定角色生成预览",
+    "summary": "打通 Blender 与 Unity 的本地工作流，让 Agent 自动构建、检查并实时预览带骨骼绑定的风格化 3D 角色与道具。",
+    "url": "https://x.com/dextune/status/2133902607634575431",
+    "source": "x",
+    "sourceId": "2133902607634575431",
+    "tags": [
+      "stylized",
+      "blender",
+      "unity",
+      "rigging",
+      "3d"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133902607634575431.jpg"
+  },
+  {
+    "id": "x-2134047844617138404",
+    "type": "shader",
+    "title": "WateryJS v0.7.0 Three.js 实时河流碎浪与冰面水体",
+    "summary": "专为 Three.js 打造的浏览器实时水体库 v0.7.0：涵盖河流、湖泊、碎浪泡沫与冰面效果，提供在线交互 Demo。",
+    "url": "https://x.com/maxliebscher/status/2134047844617138404",
+    "source": "x",
+    "sourceId": "2134047844617138404",
+    "tags": [
+      "water",
+      "shader",
+      "threejs",
+      "webgl",
+      "realtime"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134047844617138404.jpg"
+  },
+  {
+    "id": "x-2134039026457829654",
+    "type": "shader",
+    "title": "WASM + WebGPU 实时火山喷发流体模拟",
+    "summary": "手写 WebAssembly + WebGPU 驱动的实时火山喷发模拟器：8,192 颗弹道熔岩粒子 + 49,152 流体粒子实时演算，火光与流体冲击力强。",
+    "url": "https://x.com/sunglassesface/status/2134039026457829654",
+    "source": "x",
+    "sourceId": "2134039026457829654",
+    "tags": [
+      "webgpu",
+      "fluid",
+      "fire",
+      "particles",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134039026457829654.jpg"
+  },
+  {
+    "id": "x-2134061145694560709",
+    "type": "shader",
+    "title": "Thunder Three.js r187 WebGPU 暴风雨海面",
+    "summary": "开发者 @chetanankola 基于 Three.js r187 WebGPU 打造的实时暴风雨巨浪海面实机着色器，翻涌浪峰、白沫与暗沉风暴光影张力极强。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2134061145694560709",
+    "source": "x",
+    "sourceId": "2134061145694560709",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "ocean",
+      "water",
+      "shader"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134061145694560709.jpg"
+  },
+  {
+    "id": "x-2134045921650397626",
+    "type": "shader",
+    "title": "Three.js 实时 3DGS 丛林河流场景",
+    "summary": "在 Three.js 里实时渲染的高斯泼溅（3DGS）热带丛林与流动河面场景，光影通透流畅。",
+    "url": "https://x.com/sunset_evm/status/2134045921650397626",
+    "source": "x",
+    "sourceId": "2134045921650397626",
+    "tags": [
+      "threejs",
+      "3dgs",
+      "water",
+      "foliage",
+      "realtime"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134045921650397626.jpg"
+  },
+  {
+    "id": "x-2134022949615353862",
+    "type": "shader",
+    "title": "Houdini + OctaneX 水体气泡流体模拟 WIP",
+    "summary": "Houdini 流体解算搭配 OctaneX 折射渲染的水下气泡与动态水面物理特效，透光与气泡形变细腻。",
+    "url": "https://x.com/cdvr_szf/status/2134022949615353862",
+    "source": "x",
+    "sourceId": "2134022949615353862",
+    "tags": [
+      "houdini",
+      "water",
+      "fluid",
+      "vfx",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134022949615353862.jpg"
+  },
+  {
+    "id": "x-2133947309436072374",
+    "type": "shader",
+    "title": "Unity URP GPU 草地爆炸物理响应",
+    "summary": "全 GPU 计算驱动的 Unity URP 植被草地着色器，爆炸冲击波扫过时整片草浪实时倒伏回弹，交互感极佳。",
+    "url": "https://x.com/TruestoryStd/status/2133947309436072374",
+    "source": "x",
+    "sourceId": "2133947309436072374",
+    "tags": [
+      "unity",
+      "urp",
+      "grass",
+      "gpu",
+      "shader"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133947309436072374.jpg"
+  },
+  {
+    "id": "x-2133954914304888904",
+    "type": "shader",
+    "title": "Forest 2 Dynamic Nature Unity 动态自然主着色器",
+    "summary": "Unity 动态森林生态套件新一代 Master Shader 实机展示，覆盖风场植被、湿润材质与季节光影过渡。",
+    "url": "https://x.com/NatureDeveloper/status/2133954914304888904",
+    "source": "x",
+    "sourceId": "2133954914304888904",
+    "tags": [
+      "unity",
+      "shader",
+      "foliage",
+      "nature",
+      "techart"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133954914304888904.jpg"
+  },
+  {
+    "id": "x-2133849832615789039",
+    "type": "shader",
+    "title": "Unity 地形贴合六边形/方形领土网格着色器",
+    "summary": "完美贴合起伏山丘地形的六边形与方形网格着色器，支持领土疆域、动态边界线与格子高亮，非常契合六边形地图开发参考。",
+    "url": "https://x.com/kronnect/status/2133849832615789039",
+    "source": "x",
+    "sourceId": "2133849832615789039",
+    "tags": [
+      "unity",
+      "hex",
+      "terrain",
+      "shader",
+      "grid"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133849832615789039.jpg"
+  },
+  {
+    "id": "x-2133668653031690585",
+    "type": "shader",
+    "title": "Volumetric Lights 2 Unity 体积光柱与微尘光束",
+    "summary": "窗隙丁达尔光柱、漂浮微尘与暗处辉光灯效，给 Unity 场景里的每一盏灯加上柔和真实的体积光。",
+    "url": "https://x.com/kronnect/status/2133668653031690585",
+    "source": "x",
+    "sourceId": "2133668653031690585",
+    "tags": [
+      "unity",
+      "volumetric",
+      "lighting",
+      "shader",
+      "atmosphere"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133668653031690585.jpg"
+  },
+  {
+    "id": "x-2134001748205318241",
+    "type": "shader",
+    "title": "MK Manga Shader Unity URP 立体翻书灯塔",
+    "summary": "用 Unity URP 的 MK Manga Shader 做出立体绘本展开时弹出的漫画风灯塔，线条与网点阴影层次利落。",
+    "url": "https://x.com/MKGameDev/status/2134001748205318241",
+    "source": "x",
+    "sourceId": "2134001748205318241",
+    "tags": [
+      "unity",
+      "urp",
+      "npr",
+      "manga",
+      "shader"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134001748205318241.jpg"
+  },
+  {
+    "id": "x-2134043920858599883",
+    "type": "shader",
+    "title": "WebGPU + BVH 光追程序化山茶花与雨影",
+    "summary": "借助 @pmndrs GPU 加速 BVH 在 WebGPU 里实现实时光追，程序化生成山茶花瓣与细雨投影。",
+    "url": "https://x.com/jeantimex/status/2134043920858599883",
+    "source": "x",
+    "sourceId": "2134043920858599883",
+    "tags": [
+      "webgpu",
+      "raytracing",
+      "procedural",
+      "threejs",
+      "shader"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134043920858599883.jpg"
+  },
+  {
+    "id": "x-2133706442603401390",
+    "type": "shader",
+    "title": "UE5 单种子纯函数 f(seed,x,y) 程序化世界生成",
+    "summary": "零地图文件、双精度按需计算的纯函数地形生成器，气候、海洋、山脉与植被全部由单一种子实时推导且远离原点不抖动。",
+    "url": "https://x.com/Akiatao34/status/2133706442603401390",
+    "source": "x",
+    "sourceId": "2133706442603401390",
+    "tags": [
+      "ue5",
+      "procedural",
+      "terrain",
+      "world-gen",
+      "techart"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133706442603401390.jpg"
+  },
+  {
+    "id": "x-2134000585942905027",
+    "type": "shader",
+    "title": "WebGPU 实时水彩水流与颜料扩散模拟",
+    "summary": "基于 WebGPU 物理模拟水分渗透、笔刷压力与颜料在纸面晕染扩散的实时水彩绘画引擎，提供在线试画与原理解析。",
+    "url": "https://x.com/jrlgs/status/2134000585942905027",
+    "source": "x",
+    "sourceId": "2134000585942905027",
+    "tags": [
+      "webgpu",
+      "fluid",
+      "watercolor",
+      "simulation",
+      "shader"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134000585942905027.jpg"
+  },
+  {
+    "id": "x-2134057369982394583",
+    "type": "shader",
+    "title": "Three.js WebGPU + TSL 墨线描边风格化渲染拆解",
+    "summary": "生产级浏览器风格化 3D 渲染管线逐帧拆解：Three.js WebGPU + TSL 法线/深度 G-Buffer 生成清晰漫画墨线 + Rapier 物理。",
+    "url": "https://x.com/NotInYourFeed/status/2134057369982394583",
+    "source": "x",
+    "sourceId": "2134057369982394583",
+    "tags": [
+      "threejs",
+      "webgpu",
+      "tsl",
+      "npr",
+      "shader"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2134057369982394583.jpg"
+  },
+  {
+    "id": "x-2133957321181286796",
+    "type": "shader",
+    "title": "Three.js / WebGL 避障 3D 机械手触觉物理与 IK",
+    "summary": "浏览器端 WebGL / Three.js 实时避障手指逆运动学（IK）与触觉物理交互实验室，运动响应灵敏自然。",
+    "url": "https://x.com/J0EB0Y/status/2133957321181286796",
+    "source": "x",
+    "sourceId": "2133957321181286796",
+    "tags": [
+      "threejs",
+      "webgl",
+      "ik",
+      "physics",
+      "simulation"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/x-2133957321181286796.jpg"
+  },
+  {
+    "id": "80lv-spot-geonodes",
+    "type": "shader",
+    "title": "Blender 几何节点复刻《纵横宇宙》斑点视觉特效",
+    "summary": "Cartesian Caramel 拆解如何用 Blender Geometry Nodes 程序化复刻《蜘蛛侠：纵横宇宙》中极具张力的水墨斑点传送门视觉。",
+    "url": "https://80.lv/articles/cartesian-caramel-recreates-spider-verse-s-the-spot-with-geometry-nodes/",
+    "source": "80lv",
+    "sourceId": "spot-geonodes",
+    "tags": [
+      "blender",
+      "geometry-nodes",
+      "stylized",
+      "npr",
+      "vfx"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/80lv-spot-geonodes.jpg"
+  },
+  {
+    "id": "80lv-mononoke-spirit",
+    "type": "shader",
+    "title": "Houdini & Karma 打造《幽灵公主》山兽神光影",
+    "summary": "Loïc Frimat 分享用 Houdini 与 Karma 制作发光鹿灵“森林之魂”的体积微光、半透明流体与风格化自然光影技法。",
+    "url": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/",
+    "source": "80lv",
+    "sourceId": "mononoke-spirit",
+    "tags": [
+      "houdini",
+      "volumetric",
+      "stylized",
+      "vfx",
+      "lighting"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/80lv-mononoke-spirit.jpg"
+  },
+  {
+    "id": "forum-97878",
+    "type": "shader",
+    "title": "IK FABRIK Next Level 多关节逆运动学演示",
+    "summary": "Three.js 实时多段骨骼 FABRIK 逆运动学交互演示，运动自然平滑，适合程序化生物动画参考。Web 免费体验。",
+    "url": "https://discourse.threejs.org/t/ik-fabrik-next-level/97878",
+    "source": "threejs-forum",
+    "sourceId": "97878",
+    "tags": [
+      "threejs",
+      "ik",
+      "procedural",
+      "animation",
+      "webgl"
+    ],
+    "collectedAt": "2026-12-19",
+    "imageUrl": "/covers/forum-97878.jpg"
+  },
+  {
     "id": "itch-srdraka-isometric-pixel-farm-harvest-season",
     "type": "inspiration",
     "title": "Isometric Pixel Farm 等距像素农场地形",
