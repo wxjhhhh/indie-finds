@@ -1,5 +1,705 @@
 [
   {
+    "id": "x-2135119871172042927",
+    "type": "inspiration",
+    "title": "等距像素木栈道与小船水体切片（HermitPixl）",
+    "summary": "等距视角下通透的蓝绿水体切面、苔藓木栈道与小船比例极干净，适合参考水面折射与微缩场景构图。",
+    "url": "https://x.com/HermitPixl/status/2135119871172042927",
+    "imageUrl": "/covers/x-2135119871172042927.jpg",
+    "source": "x",
+    "sourceId": "x-2135119871172042927",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135438311443623979",
+    "type": "inspiration",
+    "title": "Dark Swamp 暗泽像素树四步绘制流程（hypnobius）",
+    "summary": "拆解像素树干轮廓、基础色块、叶簇层次与边缘高光的四步画法，直接适合作为植被图块规范参考。",
+    "url": "https://x.com/hypnobius/status/2135438311443623979",
+    "imageUrl": "/covers/x-2135438311443623979.jpg",
+    "source": "x",
+    "sourceId": "x-2135438311443623979",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135031248649359409",
+    "type": "inspiration",
+    "title": "World Seed 冬日雪原森林像素地图",
+    "summary": "积雪松林、冰屋村落与泥石路的俯视像素地形拼接自然，冷暖分区明确且地表可读性极高。",
+    "url": "https://x.com/IKnowKingRabbit/status/2135031248649359409",
+    "imageUrl": "/covers/x-2135031248649359409.jpg",
+    "source": "x",
+    "sourceId": "x-2135031248649359409",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-k4ddA6",
+    "type": "inspiration",
+    "title": "HexPix 六角格海岸岛屿像素世界",
+    "summary": "六角网格排布的海湾、岩崖、松林与浅滩层次分明，配色克制自然，非常契合策略沙盘六角地形参考。",
+    "url": "https://www.artstation.com/artwork/k4ddA6",
+    "imageUrl": "/covers/as-k4ddA6.jpg",
+    "source": "artstation",
+    "sourceId": "as-k4ddA6",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-41y9bL",
+    "type": "inspiration",
+    "title": "Sunny Roadside 16x16 晴日路边像素图块集",
+    "summary": "规整的 16x16 草地、土路、围栏、树丛与路边小物件模块化图块表，拼接逻辑清晰且风格明快。",
+    "url": "https://www.artstation.com/artwork/41y9bL",
+    "imageUrl": "/covers/as-41y9bL.jpg",
+    "source": "artstation",
+    "sourceId": "as-41y9bL",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127538054575313239",
+    "type": "inspiration",
+    "title": "Lunar Ascent 500x500 体素奇幻浮空云岛",
+    "summary": "超大尺度的体素森谷、古迹石拱、红土山径与新月巨构云海，色彩饱满且远近地形层级极具冲击力。",
+    "url": "https://x.com/MinfiniteBUILD/status/2127538054575313239",
+    "imageUrl": "/covers/x-2127538054575313239.jpg",
+    "source": "x",
+    "sourceId": "x-2127538054575313239",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2134072228362830226",
+    "type": "inspiration",
+    "title": "体素高度图环形浅海岛屿（fraxken）",
+    "summary": "低精度体素阶梯岸线、沙滩棕榈与半透明浅水着色器结合，清爽明亮，很适合参考程序化地形渲染。",
+    "url": "https://x.com/fraxken/status/2134072228362830226",
+    "imageUrl": "/covers/x-2134072228362830226.jpg",
+    "source": "x",
+    "sourceId": "x-2134072228362830226",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2004975694217183548",
+    "type": "inspiration",
+    "title": "Bonfire Peaks 秋林岩台体素篝火地形",
+    "summary": "暗调石台中央暖光篝火与四周秋红体素林形成强对比，高低差块面清晰，灯光与地形可读性极佳。",
+    "url": "https://x.com/itchio/status/2004975694217183548",
+    "imageUrl": "/covers/x-2004975694217183548.jpg",
+    "source": "x",
+    "sourceId": "x-2004975694217183548",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2097403678072426833",
+    "type": "inspiration",
+    "title": "Golemheim 分层体素海港主岛白模",
+    "summary": "用体素快速搭建的多层海港峭壁、拱桥城墙与帆船码头布局，动线与建筑地貌咬合度非常适合关卡参考。",
+    "url": "https://x.com/Canonheim/status/2097403678072426833",
+    "imageUrl": "/covers/x-2097403678072426833.jpg",
+    "source": "x",
+    "sourceId": "x-2097403678072426833",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2069471070529171737",
+    "type": "inspiration",
+    "title": "浮空体素峭壁与哥特教堂（rettro228）",
+    "summary": "悬崖松林体素基底承托红砖哥特教堂，剪影紧凑且体积光影层次分明，兼具奇幻地貌与体素质感。",
+    "url": "https://x.com/rettro228/status/2069471070529171737",
+    "imageUrl": "/covers/x-2069471070529171737.jpg",
+    "source": "x",
+    "sourceId": "x-2069471070529171737",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2134955284095180986",
+    "type": "inspiration",
+    "title": "Rielk 与 Varka 像素兽人角色立绘头像",
+    "summary": "粗描边高对比像素肖像，毛发体积与眼神神态刻画扎实，适合作为 RPG 对话框头像与角色辨识参考。",
+    "url": "https://x.com/inteur/status/2134955284095180986",
+    "imageUrl": "/covers/x-2134955284095180986.jpg",
+    "source": "x",
+    "sourceId": "x-2134955284095180986",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134878783106658681",
+    "type": "inspiration",
+    "title": "驾驶员与重型机甲像素精灵设定（hl08717）",
+    "summary": "硬朗的金属块面高光与清晰的人机尺寸对比，包含 46 帧动画背景设定，适合横版动作机械角色参考。",
+    "url": "https://x.com/hl08717/status/2134878783106658681",
+    "imageUrl": "/covers/x-2134878783106658681.jpg",
+    "source": "x",
+    "sourceId": "x-2134878783106658681",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134890809543778475",
+    "type": "inspiration",
+    "title": "蓝发魔女与幽火像素角色立绘（GoodHope0502）",
+    "summary": "明快干净的二次元像素上色、红蓝服饰对比与双姿态对照，边缘抗锯齿控制细腻易读。",
+    "url": "https://x.com/GoodHope0502/status/2134890809543778475",
+    "imageUrl": "/covers/x-2134890809543778475.jpg",
+    "source": "x",
+    "sourceId": "x-2134890809543778475",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "as-BavWq8",
+    "type": "inspiration",
+    "title": "Abyss: Everlasting Works 暗黑兜帽像素角色",
+    "summary": "修长比例与黑白冷调服饰分层干练，细像素描边与金属配件细节清晰，适合暗黑奇幻动作游戏角色参考。",
+    "url": "https://www.artstation.com/artwork/BavWq8",
+    "imageUrl": "/covers/as-BavWq8.jpg",
+    "source": "artstation",
+    "sourceId": "as-BavWq8",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-oboropixel-characters-animations-asset-pack",
+    "type": "inspiration",
+    "title": "Characters Animations 多职业像素动作图集",
+    "summary": "涵盖骑士、刺客、法师与史莱姆的统一尺寸 2D 像素角色包，配色柔和协调，便于快速参考角色可读性。",
+    "url": "https://oboropixel.itch.io/characters-animations-asset-pack",
+    "imageUrl": "/covers/itch-oboropixel-characters-animations-asset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-oboropixel-characters-animations-asset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135455231555383723",
+    "type": "inspiration",
+    "title": "等距像素西贡街区与校园门楼（rayleart）",
+    "summary": "法式黄墙百叶窗、红瓦门楼、行道树与斑马线高度还原的等距像素街景，光影透视与材质细节堪称教科书。",
+    "url": "https://x.com/rayleart/status/2135455231555383723",
+    "imageUrl": "/covers/x-2135455231555383723.jpg",
+    "source": "x",
+    "sourceId": "x-2135455231555383723",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135261656586563837",
+    "type": "inspiration",
+    "title": "迷你多彩像素小屋图块矩阵（hombre_sir）",
+    "summary": "极简小尺寸像素住宅的多屋顶与立面配色变体，缩略状态下轮廓依然清晰可爱，很适合世界地图聚落。",
+    "url": "https://x.com/hombre_sir/status/2135261656586563837",
+    "imageUrl": "/covers/x-2135261656586563837.jpg",
+    "source": "x",
+    "sourceId": "x-2135261656586563837",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135720889891074435",
+    "type": "inspiration",
+    "title": "日式乡野木屋廊下与竹泉庭院（rodolphek）",
+    "summary": "木质屋檐、瓦顶、惊鹿竹泉与溪流庭院色调温润统一，角色与建筑前景融合自然，充满生活感。",
+    "url": "https://x.com/rodolphek/status/2135720889891074435",
+    "imageUrl": "/covers/x-2135720889891074435.jpg",
+    "source": "x",
+    "sourceId": "x-2135720889891074435",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135396638864920856",
+    "type": "inspiration",
+    "title": "The Mill Village 夜景灯火像素小镇",
+    "summary": "蓝紫夜幕下成排暖黄窗灯、石桥与风车组成的俯视像素城镇，冷暖光污染控制极好且层次纵深突出。",
+    "url": "https://x.com/jasonkab/status/2135396638864920856",
+    "imageUrl": "/covers/x-2135396638864920856.jpg",
+    "source": "x",
+    "sourceId": "x-2135396638864920856",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "as-K3Xo14",
+    "type": "inspiration",
+    "title": "The Knight's Journey 像素城堡王座厅内景",
+    "summary": "对称拱顶、彩绘高窗、红毯台阶与吊灯构成的精细室内像素建筑，氛围庄重且明暗引导焦点明确。",
+    "url": "https://www.artstation.com/artwork/K3Xo14",
+    "imageUrl": "/covers/as-K3Xo14.jpg",
+    "source": "artstation",
+    "sourceId": "as-K3Xo14",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2076576696715858380",
+    "type": "inspiration",
+    "title": "Cafe Azure 蓝白体素街角咖啡馆（makiba_voxel）",
+    "summary": "清爽极简的蓝白外墙、遮阳棚与露天座体素模型，体块比例干净利落，适合现代治愈风 3D 街道参考。",
+    "url": "https://x.com/makiba_voxel/status/2076576696715858380",
+    "imageUrl": "/covers/x-2076576696715858380.jpg",
+    "source": "x",
+    "sourceId": "x-2076576696715858380",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-1985738161113141642",
+    "type": "inspiration",
+    "title": "Broken Orange Cafe 双层木构体素咖啡屋",
+    "summary": "暖棕木框、绿植招牌与内嵌玻璃橱窗层层叠加的双层街铺，立面微细节丰富但整体结构依旧紧凑。",
+    "url": "https://x.com/bkvoxel/status/1985738161113141642",
+    "imageUrl": "/covers/x-1985738161113141642.jpg",
+    "source": "x",
+    "sourceId": "x-1985738161113141642",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2020144378430316878",
+    "type": "inspiration",
+    "title": "Myouren Temple 命莲寺体素庭院建筑群",
+    "summary": "完整的日式寺庙屋檐、灯笼庭院与松树围墙 MagicaVoxel 模型，中轴对称构图与体素瓦片细节出色。",
+    "url": "https://x.com/mizohivoxel/status/2020144378430316878",
+    "imageUrl": "/covers/x-2020144378430316878.jpg",
+    "source": "x",
+    "sourceId": "x-2020144378430316878",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-1982920995137826820",
+    "type": "inspiration",
+    "title": "Byzantine Temple 金辉穹顶拜占庭体素神殿",
+    "summary": "层叠拱券与穹顶群在暖金背光下呈现宏大体积感，体素砖石纹理疏密有致，适合奇幻宗教地标参考。",
+    "url": "https://x.com/rettro228/status/1982920995137826820",
+    "imageUrl": "/covers/x-1982920995137826820.jpg",
+    "source": "x",
+    "sourceId": "x-1982920995137826820",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2047927615521165776",
+    "type": "inspiration",
+    "title": "Inside a Cozy Café 等距体素室内剖面（tak_akkiy）",
+    "summary": "吧台、卡座、书架与吊灯一应俱全的等距切面体素咖啡厅，暖色室内灯光非常适合 3D 经营游戏内景参考。",
+    "url": "https://x.com/tak_akkiy/status/2047927615521165776",
+    "imageUrl": "/covers/x-2047927615521165776.jpg",
+    "source": "x",
+    "sourceId": "x-2047927615521165776",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2135767402470408210",
+    "type": "inspiration",
+    "title": "治愈系医疗物品像素图标组（mirrutatep）",
+    "summary": "绷带、药丸、药膏与创可贴四枚暖米底像素图标，粗描边圆润高光且语义秒懂，适合道具栏图标参考。",
+    "url": "https://x.com/mirrutatep/status/2135767402470408210",
+    "imageUrl": "/covers/x-2135767402470408210.jpg",
+    "source": "x",
+    "sourceId": "x-2135767402470408210",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135017654440354104",
+    "type": "inspiration",
+    "title": "Tiny Gothika 8x12px 像素字体与复古框线",
+    "summary": "清晰锐利的 8x12 哥特风像素英文点阵字配古典雕花角框，深绿底浅米字对比舒适，适合菜单标题排版。",
+    "url": "https://x.com/SeeOneGames/status/2135017654440354104",
+    "imageUrl": "/covers/x-2135017654440354104.jpg",
+    "source": "x",
+    "sourceId": "x-2135017654440354104",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135398532387652044",
+    "type": "inspiration",
+    "title": "Derby Creek 垂钓游戏时间天气货币 HUD 拆解",
+    "summary": "把时钟、圆形天气窗、日历与金币整合在暖米纸感面板内，信息分区极清晰，是非常优秀的现代像素 HUD。",
+    "url": "https://x.com/kyubi_pixels/status/2135398532387652044",
+    "imageUrl": "/covers/x-2135398532387652044.jpg",
+    "source": "x",
+    "sourceId": "x-2135398532387652044",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134967118059995170",
+    "type": "inspiration",
+    "title": "巫师法术像素技能图标矩阵（OceansCurseDev）",
+    "summary": "雷电、火焰、法阵与卷轴等法术技能像素图标风格统一，在深浅底框上都保持高对比度与辨识度。",
+    "url": "https://x.com/OceansCurseDev/status/2134967118059995170",
+    "imageUrl": "/covers/x-2134967118059995170.jpg",
+    "source": "x",
+    "sourceId": "x-2134967118059995170",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135464081901637780",
+    "type": "inspiration",
+    "title": "Golem's Gate RPG 像素防具装备图标集",
+    "summary": "完整拆分的头盔、胸甲、靴子、斗篷与护腕三套像素装备图标，轮廓差异显著，适合背包与纸娃娃系统。",
+    "url": "https://x.com/SnowyTheHunter/status/2135464081901637780",
+    "imageUrl": "/covers/x-2135464081901637780.jpg",
+    "source": "x",
+    "sourceId": "x-2135464081901637780",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135287860995514713",
+    "type": "inspiration",
+    "title": "自动售货机像素游戏主菜单 UI 布局",
+    "summary": "左侧暖米黄木框按钮栏搭配右侧动态街景与角落日期卡片，留白克制且字体按钮层级清晰可读。",
+    "url": "https://x.com/Dravekor/status/2135287860995514713",
+    "imageUrl": "/covers/x-2135287860995514713.jpg",
+    "source": "x",
+    "sourceId": "x-2135287860995514713",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "as-Xad0dn",
+    "type": "inspiration",
+    "title": "精绘像素奇幻背包与系统界面组件包",
+    "summary": "雕花边框、金属铭牌、格子背包与角色创建按钮成套设计，材质立体感强，适合中世纪奇幻 UI 面板参考。",
+    "url": "https://www.artstation.com/artwork/Xad0dn",
+    "imageUrl": "/covers/as-Xad0dn.jpg",
+    "source": "artstation",
+    "sourceId": "as-Xad0dn",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "as-Y8J60K",
+    "type": "inspiration",
+    "title": "Alchemist's Kit 32x32 炼金药水像素图标",
+    "summary": "四款不同器型与液面光晕的 32x32 玻璃药剂图标，反光与塞口质感细腻，暗底呈现极具珠宝光泽。",
+    "url": "https://www.artstation.com/artwork/Y8J60K",
+    "imageUrl": "/covers/as-Y8J60K.jpg",
+    "source": "artstation",
+    "sourceId": "as-Y8J60K",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-greatdocbrown-gamepad-ui",
+    "type": "inspiration",
+    "title": "Gamepad UI 像素手柄按键提示图标包",
+    "summary": "涵盖十字键、摇杆、ABXY 与肩键的完整低分辨率按键提示图集，配色醒目易读，可直接服务交互引导设计。",
+    "url": "https://greatdocbrown.itch.io/gamepad-ui",
+    "imageUrl": "/covers/itch-greatdocbrown-gamepad-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-greatdocbrown-gamepad-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134725488019173544",
+    "type": "inspiration",
+    "title": "复古斜切灰金属像素时间轴 UI 面板",
+    "summary": "借鉴早期桌面软件的硬朗灰框按钮、坐标色条与多轨曲线时间轴，功能区划分干脆利落且像素对齐工整。",
+    "url": "https://x.com/zackpizackpi/status/2134725488019173544",
+    "imageUrl": "/covers/x-2134725488019173544.jpg",
+    "source": "x",
+    "sourceId": "x-2134725488019173544",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-24",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2135639071578054835",
     "type": "game",
     "title": "UNFROST 南极异形讨伐与核爆撤离合作恐怖 FPS（X 收藏）",
