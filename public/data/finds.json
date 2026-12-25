@@ -1,5 +1,619 @@
 [
   {
+    "id": "x-2136057800094568622",
+    "type": "game",
+    "title": "食物采集与饥饿度管理生存系统开发日志（joshiscoding）（X 收藏）",
+    "summary": "【X 收藏】独立开发者 @joshiscoding 展示的生存游戏实机打磨片段，围绕食物采集与饥饿度管理做细节交互与动画演出，完整演示了繁琐打磨带来的扎实手感回报。",
+    "url": "https://x.com/joshiscoding/status/2136057800094568622",
+    "imageUrl": "/covers/x-2136057800094568622.jpg",
+    "source": "x",
+    "sourceId": "2136057800094568622",
+    "tags": [
+      "生存",
+      "开发日志",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135990005139218569",
+    "type": "game",
+    "title": "等距废土风 3D 独立游戏原型与角色绑定（MengTo）（X 收藏）",
+    "summary": "【X 收藏】36 小时快速成型的等距视角《辐射》风 3D 独立游戏原型，界面 UI 审美在线，并结合 Tripo3D 完成了可动 3D 角色骨骼绑定与实机演出。",
+    "url": "https://x.com/MengTo/status/2135990005139218569",
+    "imageUrl": "/covers/x-2135990005139218569.jpg",
+    "source": "x",
+    "sourceId": "2135990005139218569",
+    "tags": [
+      "等距3D",
+      "RPG",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135854963494646034",
+    "type": "game",
+    "title": "Isle Engine: The Crypt 开源浏览器 3D 地牢探索（danjan_design）（X 收藏）",
+    "summary": "【X 收藏】@danjan_design 开源的浏览器 3D 地牢探索小品（GitHub: danieljan-design/isle-engine-crypt），提供骷髅、法师与骑士三名风格化低面英雄直接在线游玩或二创。",
+    "url": "https://x.com/danjan_design/status/2135854963494646034",
+    "imageUrl": "/covers/x-2135854963494646034.jpg",
+    "source": "x",
+    "sourceId": "2135854963494646034",
+    "tags": [
+      "开源3D",
+      "地牢探索",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135895598255538605",
+    "type": "game",
+    "title": "RTS 即时战略与动作玩法混合原型（netherglaive）（X 收藏）",
+    "summary": "【X 收藏】@netherglaive 分享的 RTS 独立项目阶段性实验，在保留即时战略大方向的同时尝试融入高爽感单位操作，探索战略与动作双线结合的手感。",
+    "url": "https://x.com/netherglaive/status/2135895598255538605",
+    "imageUrl": "/covers/x-2135895598255538605.jpg",
+    "source": "x",
+    "sourceId": "2135895598255538605",
+    "tags": [
+      "RTS",
+      "开发日志",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135753264377323930",
+    "type": "game",
+    "title": "Godot 静谧雪夜风格化 3D 治愈新作（AshCrow0001）（X 收藏）",
+    "summary": "【X 收藏】使用 Godot 引擎打造的「静谧雪夜」风格化 3D 独立新作片段，飘雪粒子、冷暖夜灯对比与安静氛围极具治愈感。",
+    "url": "https://x.com/AshCrow0001/status/2135753264377323930",
+    "imageUrl": "/covers/x-2135753264377323930.jpg",
+    "source": "x",
+    "sourceId": "2135753264377323930",
+    "tags": [
+      "Godot",
+      "雪夜氛围",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135831420635349319",
+    "type": "game",
+    "title": "类《孢子》生物演化 3D 独立游戏原型（_gochitama）（X 收藏）",
+    "summary": "【X 收藏】致敬经典《Spore》精神续作方向的 3D 生物演化独立项目实机演示，主打风格化生物构造与动态生态系统模拟。",
+    "url": "https://x.com/_gochitama/status/2135831420635349319",
+    "imageUrl": "/covers/x-2135831420635349319.jpg",
+    "source": "x",
+    "sourceId": "2135831420635349319",
+    "tags": [
+      "生物演化",
+      "模拟",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135879166008668165",
+    "type": "game",
+    "title": "Battlefield Rats 中世纪战场潜行拾荒合作游戏（X 收藏）",
+    "summary": "【X 收藏】中世纪题材多人合作潜行拾荒 3D 独立新作，玩家潜入战后寂静的冷兵器战场搜刮阵亡士兵装备，题材切入点别致且氛围紧张。",
+    "url": "https://x.com/gwrldgames/status/2135879166008668165",
+    "imageUrl": "/covers/x-2135879166008668165.jpg",
+    "source": "x",
+    "sourceId": "2135879166008668165",
+    "tags": [
+      "中世纪",
+      "合作拾荒",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135774558041104659",
+    "type": "game",
+    "title": "风格化 3D 治愈系场景互动新作（0xprojectzero）（X 收藏）",
+    "summary": "【X 收藏】@0xprojectzero 分享的风格化 3D 独立游戏实机片段，画面色彩通透干净，角色姿态与场景留座互动充满轻松俏皮的生活气息。",
+    "url": "https://x.com/0xprojectzero/status/2135774558041104659",
+    "imageUrl": "/covers/x-2135774558041104659.jpg",
+    "source": "x",
+    "sourceId": "2135774558041104659",
+    "tags": [
+      "风格化3D",
+      "治愈",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135571128639005041",
+    "type": "game",
+    "title": "剑圣琪露诺的一刀两断！东方二次创作冒险（X 收藏）",
+    "summary": "【X 收藏】东方 Project 二次创作动作冒险新作，琪露诺拔出能御空飞行甚至斩裂岛屿的「智剑」，在雾之湖钓鱼、去慧音课堂听课并展开幻想乡奇旅。",
+    "url": "https://x.com/Indie_FreaksJP/status/2135571128639005041",
+    "imageUrl": "/covers/x-2135571128639005041.jpg",
+    "source": "x",
+    "sourceId": "2135571128639005041",
+    "tags": [
+      "冒险",
+      "二次创作",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136116472808087558",
+    "type": "game",
+    "title": "Zeverland 高自由度丧尸生存沙盒",
+    "summary": "超 7,000 种场景物件皆可互动与改造的 3D 丧尸生存沙盒，被咬后还能直接化身为丧尸继续游玩，系统交互密度高，定档 2 月 17 日开启抢先体验。",
+    "url": "https://x.com/AerialZer0/status/2136116472808087558",
+    "imageUrl": "/covers/x-2136116472808087558.jpg",
+    "source": "x",
+    "sourceId": "2136116472808087558",
+    "tags": [
+      "沙盒生存",
+      "高交互系统"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136151921891377212",
+    "type": "game",
+    "title": "Prepackaged Food Industry 预制食品工厂自动化建造",
+    "summary": "12 月 30 日登陆 Steam 的斜俯视角风格化食品工厂自动化独立新作，传送带分拣、流水线排布与暖色冬日场景视觉清爽，系统感扎实。",
+    "url": "https://x.com/ppackagFoodInc/status/2136151921891377212",
+    "imageUrl": "/covers/x-2136151921891377212.jpg",
+    "source": "x",
+    "sourceId": "2136151921891377212",
+    "tags": [
+      "工厂自动化",
+      "斜俯视角3D"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136180496648302674",
+    "type": "game",
+    "title": "Cobblewar 动态居民城镇建造",
+    "summary": "活生态城镇建造独立新作，居民会自发聚集到城镇广场挂装饰、互赠礼物并等待星光点亮，积木式城建观感与群体行为细节讨喜。",
+    "url": "https://x.com/nikitaships/status/2136180496648302674",
+    "imageUrl": "/covers/x-2136180496648302674.jpg",
+    "source": "x",
+    "sourceId": "2136180496648302674",
+    "tags": [
+      "城市建造",
+      "活生态模拟"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136191645498400894",
+    "type": "game",
+    "title": "Project Eden 复古 PS1/N64 风格化 3D 动作 RPG",
+    "summary": "致敬 PS1 与 N64 黄金时代的高饱和复古 3D 动作 RPG，色彩明快、几何体块可读性强，主打开放场景探索、地牢解谜与战利品收集。",
+    "url": "https://x.com/Dreamforgee/status/2136191645498400894",
+    "imageUrl": "/covers/x-2136191645498400894.jpg",
+    "source": "x",
+    "sourceId": "2136191645498400894",
+    "tags": [
+      "低面复古",
+      "动作RPG"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136074384850747893",
+    "type": "game",
+    "title": "CraftWorldProject 六面体星球体素沙盒",
+    "summary": "把整颗星球做成可六面无缝行走的立方体体素沙盒，玩家可跨越棱边在全部 6 个星球表面自由探索与建造，空间重力切换机制很有趣。",
+    "url": "https://x.com/Gamelock_Studio/status/2136074384850747893",
+    "imageUrl": "/covers/x-2136074384850747893.jpg",
+    "source": "x",
+    "sourceId": "2136074384850747893",
+    "tags": [
+      "体素沙盒",
+      "星球拓扑"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136056608576655500",
+    "type": "game",
+    "title": "Hex Harmony 六边形网格策略建造",
+    "summary": "Steam 100% 好评的清新六边形网格独立建造作品，色彩柔和、地块拼合节奏轻快，适合作为六边形上帝视角 UI 与地形排布参考。",
+    "url": "https://x.com/PoloBuilder/status/2136056608576655500",
+    "imageUrl": "/covers/x-2136056608576655500.jpg",
+    "source": "x",
+    "sourceId": "2136056608576655500",
+    "tags": [
+      "六边形网格",
+      "策略建造"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135895317891383534",
+    "type": "game",
+    "title": "Realm of Banners 浏览器中世纪六边形即时战略",
+    "summary": "直接在浏览器中运行的中世纪六边形即时战略新作，展示冬日大雪、火把光源与领主集结旗帜的战场调度，六边形地形与光照层次清晰。",
+    "url": "https://x.com/FristerHer/status/2135895317891383534",
+    "imageUrl": "/covers/x-2135895317891383534.jpg",
+    "source": "x",
+    "sourceId": "2135895317891383534",
+    "tags": [
+      "六边形策略",
+      "中世纪RTS"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "steam-5656710",
+    "type": "game",
+    "title": "HexaWorld 六边形岛屿工业建造",
+    "summary": "2026-12-24 登陆 Steam 的六边形网格岛屿建造独立新作，从第一条铁矿脉起步，利用相邻建筑加成与科技树把孤岛经营成繁荣工业岛，直接贴合六边形上帝视角口味。",
+    "url": "https://store.steampowered.com/app/5656710/",
+    "imageUrl": "/covers/steam-5656710.jpg",
+    "source": "steam",
+    "sourceId": "5656710",
+    "tags": [
+      "六边形网格",
+      "岛屿建造"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "steam-5564920",
+    "type": "game",
+    "title": "Pocket Eden 六边形生态花园肉鸽",
+    "summary": "在精巧六边形地块上构建共生生态系统的肉鸽模拟新作，通过植物邻接协同、吸引野生动物与完成丰收目标形成循环活系统，清新可读。",
+    "url": "https://store.steampowered.com/app/5564920/",
+    "imageUrl": "/covers/steam-5564920.jpg",
+    "source": "steam",
+    "sourceId": "5564920",
+    "tags": [
+      "六边形生态",
+      "策略模拟"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "steam-5646260",
+    "type": "game",
+    "title": "Tiny Winterville 冰雪微缩村落沙盒",
+    "summary": "玩具积木感十足的冬日微缩村落沙盒，可自由塑形雪地、用冰块与木材搭建筑、布置灯笼松树并让小动物入住，颇有冬日版 Townscaper 气质。",
+    "url": "https://store.steampowered.com/app/5646260/",
+    "imageUrl": "/covers/steam-5646260.jpg",
+    "source": "steam",
+    "sourceId": "5646260",
+    "tags": [
+      "微缩沙盒",
+      "玩具城建"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "steam-5733720",
+    "type": "game",
+    "title": "Mountain Mover 第一人称挖山地形改造模拟",
+    "summary": "从一把勺子开挖整座山体的第一人称地形改造与自动化模拟，卖土升级镐子、雇佣挖矿小队并搭乘传送带往返，系统反馈直爽。",
+    "url": "https://store.steampowered.com/app/5733720/",
+    "imageUrl": "/covers/steam-5733720.jpg",
+    "source": "steam",
+    "sourceId": "5733720",
+    "tags": [
+      "地形挖掘",
+      "模拟经营"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135794040960381334",
+    "type": "shader",
+    "title": "2K 1200px/m 无缝平铺 UV 排布与纹素密度优化（Samisaccnt）（X 收藏）",
+    "summary": "【X 收藏】@Samisaccnt 展示的 2K 材质 UV 空间利用率优化方案，通过大小岛屿混排与 90° 朝向约束实现 74.9% UV 覆盖率并保证完美无缝平铺。",
+    "url": "https://x.com/Samisaccnt/status/2135794040960381334",
+    "imageUrl": "/covers/x-2135794040960381334.jpg",
+    "source": "x",
+    "sourceId": "2135794040960381334",
+    "tags": [
+      "UV排布",
+      "材质管线",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135774937725956510",
+    "type": "shader",
+    "title": "单张 Trim Sheet 复用构建整片风格化建筑群（ero_isak）（X 收藏）",
+    "summary": "【X 收藏】3D 美术师 @ero_isak 演示用同一张 Trim Sheet 贴图撑起整片风格化城市建筑群，形体轮廓干净、色块层次统一，极适合中小团队控资源量。",
+    "url": "https://x.com/ero_isak/status/2135774937725956510",
+    "imageUrl": "/covers/x-2135774937725956510.jpg",
+    "source": "x",
+    "sourceId": "2135774937725956510",
+    "tags": [
+      "TrimSheet",
+      "风格化建筑",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135803465267810788",
+    "type": "shader",
+    "title": "精密尺度测量与 3D 角色建模流程展示（ediz_yl）（X 收藏）",
+    "summary": "【X 收藏】@ediz_yl 对比手工精密测量建模与粗放生成结果，展示严格比例控制下的 3D 角色形体与结构还原度。",
+    "url": "https://x.com/ediz_yl/status/2135803465267810788",
+    "imageUrl": "/covers/x-2135803465267810788.jpg",
+    "source": "x",
+    "sourceId": "2135803465267810788",
+    "tags": [
+      "3D建模",
+      "角色造型",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135770409505312838",
+    "type": "shader",
+    "title": "仅用两张噪声图生成程序化世界地图（asynkimo）（X 收藏）",
+    "summary": "【X 收藏】@asynkimo 演示只靠两张噪声贴图叠加驱动完整程序化大世界地形与生物群系分布，思路凝练直观，很适合地图生成算法参考。",
+    "url": "https://x.com/asynkimo/status/2135770409505312838",
+    "imageUrl": "/covers/x-2135770409505312838.jpg",
+    "source": "x",
+    "sourceId": "2135770409505312838",
+    "tags": [
+      "程序化地图",
+      "噪声地形",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2135778239490437157",
+    "type": "shader",
+    "title": "实时交互式沙地拖拽石块形变模拟（Aaron_porter）（X 收藏）",
+    "summary": "【X 收藏】@Aaron_porter 展示的实时沙粒交互演示，拖拽石块在沙面上滑行时沙脊隆起与沟槽拖尾自然细腻，颗粒触感极强。",
+    "url": "https://x.com/Aaron_porter/status/2135778239490437157",
+    "imageUrl": "/covers/x-2135778239490437157.jpg",
+    "source": "x",
+    "sourceId": "2135778239490437157",
+    "tags": [
+      "沙地模拟",
+      "交互物理",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136175074281443540",
+    "type": "shader",
+    "title": "Particles4All WebGPU 流体与刚体统一粒子求解器",
+    "summary": "基于 WebGPU 的位置约束统一粒子求解器，水体与刚体共用同一约束循环自然算出浮力，并用各向异性核实时重建平滑水面，纯正技术美术硬菜。",
+    "url": "https://x.com/dextune/status/2136175074281443540",
+    "imageUrl": "/covers/x-2136175074281443540.jpg",
+    "source": "x",
+    "sourceId": "2136175074281443540",
+    "tags": [
+      "WebGPU",
+      "流体刚体"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136159973252243902",
+    "type": "shader",
+    "title": "Value Erosion 柔化参数纹理侵蚀与消散着色器（Tuatara_Games）",
+    "summary": "知名 VFX 工作室 Tuatara 分享的 Value Erosion 技巧，通过柔化参数精确控制纹理破碎与消散边缘，在保持主体轮廓的同时呈现柔和有机过渡。",
+    "url": "https://x.com/Tuatara_Games/status/2136159973252243902",
+    "imageUrl": "/covers/x-2136159973252243902.jpg",
+    "source": "x",
+    "sourceId": "2136159973252243902",
+    "tags": [
+      "Shader",
+      "VFX消散"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136176580225605858",
+    "type": "shader",
+    "title": "Blender 低面风格化光影着色器实验（iltaen）",
+    "summary": "高赞 Blender 低面风格化着色器实拍，以极简几何体搭配通透材质与高光响应做出玩具般干净的明暗层次。",
+    "url": "https://x.com/iltaen/status/2136176580225605858",
+    "imageUrl": "/covers/x-2136176580225605858.jpg",
+    "source": "x",
+    "sourceId": "2136176580225605858",
+    "tags": [
+      "Blender",
+      "低面风格化"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136054295753547817",
+    "type": "shader",
+    "title": "Unity Shader Graph 网格驱动风格化水花飞溅（jettelly）",
+    "summary": "水花主体并非粒子而是可编程形变网格！在 Unity Shader Graph 中用顶点与 UV 动画驱动主水幕，再辅以细碎水滴粒子，性能与表现兼得。",
+    "url": "https://x.com/jettelly/status/2136054295753547817",
+    "imageUrl": "/covers/x-2136054295753547817.jpg",
+    "source": "x",
+    "sourceId": "2136054295753547817",
+    "tags": [
+      "Unity",
+      "水体Shader"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136008582865080625",
+    "type": "shader",
+    "title": "无后处理光斑风格化眼球着色器（keebar_techArt）",
+    "summary": "支持自定义瞳孔形状缩放、可调高光反射且不依赖全屏后处理的风格化眼球着色器，材质随光线灵动变化。",
+    "url": "https://x.com/keebar_techArt/status/2136008582865080625",
+    "imageUrl": "/covers/x-2136008582865080625.jpg",
+    "source": "x",
+    "sourceId": "2136008582865080625",
+    "tags": [
+      "风格化Shader",
+      "角色材质"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136122481819980122",
+    "type": "shader",
+    "title": "Three.js 日式城市树木四季手绘叶簇与风动模拟（hungv76）",
+    "summary": "用 Three.js 打造的日式城市树木春夏秋冬四季着色方案，手绘感叶簇层次分明且伴随自然风场摆动，作者耗时过半精雕叶片着色。",
+    "url": "https://x.com/hungv76/status/2136122481819980122",
+    "imageUrl": "/covers/x-2136122481819980122.jpg",
+    "source": "x",
+    "sourceId": "2136122481819980122",
+    "tags": [
+      "Three.js",
+      "四季植被"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136084491370406337",
+    "type": "shader",
+    "title": "ProceduralMeshDemos UE C++ 程序化网格与分形几何生成（dextune）",
+    "summary": "从基础立方体、参数化曲面到分形几何体的 Unreal Engine C++ 程序化网格教学示例集，代码清晰易读，直接适合程序化生成与自定义几何学习。",
+    "url": "https://x.com/dextune/status/2136084491370406337",
+    "imageUrl": "/covers/x-2136084491370406337.jpg",
+    "source": "x",
+    "sourceId": "2136084491370406337",
+    "tags": [
+      "UE",
+      "程序化网格"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136181333114388492",
+    "type": "shader",
+    "title": "Godot 棋盘草地着色器与粒子拖尾实验（jeriko_dev）",
+    "summary": "Godot 引擎下风格化草地着色器搭配粒子飞溅与地面涂抹效果测试，棋盘草簇层次分明、材质响应干脆利落。",
+    "url": "https://x.com/jeriko_dev/status/2136181333114388492",
+    "imageUrl": "/covers/x-2136181333114388492.jpg",
+    "source": "x",
+    "sourceId": "2136181333114388492",
+    "tags": [
+      "Godot",
+      "草地Shader"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136178389124079643",
+    "type": "shader",
+    "title": "Sand Logo Three.js 交互式 GPU 沙粒流体 Demo（sabosugi）",
+    "summary": "支持导入任意 SVG 图形的 Three.js/WebGL 交互式沙粒流体演示，附在线 Demo 与源码，沙粒崩散与回聚动态丝滑。",
+    "url": "https://x.com/sabosugi/status/2136178389124079643",
+    "imageUrl": "/covers/x-2136178389124079643.jpg",
+    "source": "x",
+    "sourceId": "2136178389124079643",
+    "tags": [
+      "Three.js",
+      "GPU沙粒"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136021644120621094",
+    "type": "shader",
+    "title": "UE5 Niagara 实时水体流动与飞溅特效（cghow_）",
+    "summary": "Unreal Engine 5 Niagara 驱动的实时水体 FX 展示，水流折射高光与飞溅层次丰富，适合参考次世代水体粒子组合。",
+    "url": "https://x.com/cghow_/status/2136021644120621094",
+    "imageUrl": "/covers/x-2136021644120621094.jpg",
+    "source": "x",
+    "sourceId": "2136021644120621094",
+    "tags": [
+      "UE5",
+      "水体VFX"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136167129040949443",
+    "type": "shader",
+    "title": "Shadertoy 圣诞企鹅纯代码程序化着色器（cotterzz）",
+    "summary": "上线 Shadertoy 的节日主题纯代码企鹅着色器，形体圆润可爱、雪地反光与体积阴影全部由片元着色器实时算出。",
+    "url": "https://x.com/cotterzz/status/2136167129040949443",
+    "imageUrl": "/covers/x-2136167129040949443.jpg",
+    "source": "x",
+    "sourceId": "2136167129040949443",
+    "tags": [
+      "Shadertoy",
+      "GLSL"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136159578895024253",
+    "type": "shader",
+    "title": "2D 质量守恒压实-滑移流体介质模拟（MichelVandegaer）",
+    "summary": "Forward-slip 2D 质量守恒压实-滑移模型实验：硬推进压缩介质形成冻结压实区，沿边缘刻出滑移沟槽，数学模拟美感极强。",
+    "url": "https://x.com/MichelVandegaer/status/2136159578895024253",
+    "imageUrl": "/covers/x-2136159578895024253.jpg",
+    "source": "x",
+    "sourceId": "2136159578895024253",
+    "tags": [
+      "流体模拟",
+      "数值实验"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136099959510290788",
+    "type": "shader",
+    "title": "UE5 实时交互式积雪踩踏形变与暴风雪（noxypro1）",
+    "summary": "Unreal Engine 5 实时交互雪地系统：每一步下陷、雪块黏附脚面并碎裂成粉雪与雪块，叠加暴风雪粒子，材质动态交互拉满。",
+    "url": "https://x.com/noxypro1/status/2136099959510290788",
+    "imageUrl": "/covers/x-2136099959510290788.jpg",
+    "source": "x",
+    "sourceId": "2136099959510290788",
+    "tags": [
+      "UE5",
+      "交互积雪"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136190491041345593",
+    "type": "shader",
+    "title": "Three.js 实拍影像混合实时 3D 雨夜光影与船体摇曳（J0EB0Y）",
+    "summary": "将实拍影片与 Three.js/WebGL 实时 3D 渲染无缝融合的可交互实验，窗外雨滴、顶灯晃动与船舱摇摆全由实时代码驱动，氛围感绝佳。",
+    "url": "https://x.com/J0EB0Y/status/2136190491041345593",
+    "imageUrl": "/covers/x-2136190491041345593.jpg",
+    "source": "x",
+    "sourceId": "2136190491041345593",
+    "tags": [
+      "Three.js",
+      "实时光影"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
+    "id": "x-2136192402750943253",
+    "type": "shader",
+    "title": "单实例化着色器 15 万扇霓虹窗断电复苏城市（10000hrsbro）",
+    "summary": "受 Benjamin Bardou 生成式城市启发，用 Three.js 单个 Instanced Shader 渲染 150,000+ 扇窗户，模拟整片街区断电后灯光逐层攀升复苏的暗调霓虹奇观。",
+    "url": "https://x.com/10000hrsbro/status/2136192402750943253",
+    "imageUrl": "/covers/x-2136192402750943253.jpg",
+    "source": "x",
+    "sourceId": "2136192402750943253",
+    "tags": [
+      "Three.js",
+      "实例化Shader"
+    ],
+    "collectedAt": "2026-12-25"
+  },
+  {
     "id": "x-2135119871172042927",
     "type": "inspiration",
     "title": "等距像素木栈道与小船水体切片（HermitPixl）",
