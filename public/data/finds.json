@@ -1,5 +1,645 @@
 [
   {
+    "id": "x-2136209782621315429",
+    "type": "game",
+    "title": "巨兽世界探索与动态空间声场 3D 原型（jankrom123）（X 收藏）",
+    "summary": "【X 收藏】@jankrom123 打造的 3D 巨兽探索游戏原型，主打多地貌环境与沉浸式动态音频（风声、海浪、水下气泡、巨兽咆哮与脚步声场），画面氛围与环境模拟感突出。",
+    "url": "https://x.com/jankrom123/status/2136209782621315429",
+    "imageUrl": "/covers/x-2136209782621315429.jpg",
+    "source": "x",
+    "sourceId": "2136209782621315429",
+    "tags": [
+      "3D探索",
+      "环境声场",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136197580325318857",
+    "type": "game",
+    "title": "Rune Hunters 4 天独力打造的浏览器 3D 开放世界 RPG（condzxyz）（X 收藏）",
+    "summary": "【X 收藏】拥有 15 年大厂经验的资深策划 @condzxyz 仅用 4 天单人完成的免费浏览器 3D 开放世界 RPG，风格化明快草地城镇、22 职业体系、支持在线交易与 5 人联机副本。",
+    "url": "https://x.com/condzxyz/status/2136197580325318857",
+    "imageUrl": "/covers/x-2136197580325318857.jpg",
+    "source": "x",
+    "sourceId": "2136197580325318857",
+    "tags": [
+      "开放世界RPG",
+      "浏览器3D",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136236232825032962",
+    "type": "game",
+    "title": "Rot and Rivets 末日载具改装与破屋横冲合作生存（gwrldgames）（X 收藏）",
+    "summary": "【X 收藏】俯视角多人合作末日生存新作实机片段，可把冰淇淋车到重型坦克任意拼装改装，并直接撞穿废土建筑墙体开路，载具物理与场景破坏反馈扎实。",
+    "url": "https://x.com/gwrldgames/status/2136236232825032962",
+    "imageUrl": "/covers/x-2136236232825032962.jpg",
+    "source": "x",
+    "sourceId": "2136236232825032962",
+    "tags": [
+      "载具改装",
+      "合作生存",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136130112785682714",
+    "type": "game",
+    "title": "Forge The Banner Godot 风格化聚落建造与夜袭防卫（ForgeTheBanner）",
+    "summary": "Godot 引擎开发的风格化上帝视角村庄建造游戏，从几间木屋蓝图与脚手架起步，逐步扩建城墙与瞭望塔、吸引定居者并抵御夜间尸潮，建筑形体清晰耐看。",
+    "url": "https://x.com/ForgeTheBanner/status/2136130112785682714",
+    "imageUrl": "/covers/x-2136130112785682714.jpg",
+    "source": "x",
+    "sourceId": "2136130112785682714",
+    "tags": [
+      "Godot",
+      "殖民地建造",
+      "夜袭防御"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136468568388816956",
+    "type": "game",
+    "title": "六边形网格回合制 3D 战术足球（takastudiogames）",
+    "summary": "把足球搬上发光六边形网格的 3D 回合制战术游戏，结合 d20 骰子判定传球与抢断，玩具感低面球场与清晰六边形格网视觉读性极高。",
+    "url": "https://x.com/takastudiogames/status/2136468568388816956",
+    "imageUrl": "/covers/x-2136468568388816956.jpg",
+    "source": "x",
+    "sourceId": "2136468568388816956",
+    "tags": [
+      "六边形网格",
+      "回合战术",
+      "风格化3D"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136357688313565225",
+    "type": "game",
+    "title": "DiveFellas 深海热泉发电与海底基地建造（DiveFellasGame）",
+    "summary": "海底殖民地建造模拟新作：在深海发现热泉喷口后规划蓝图，指挥潜水员搬运金属建造地热电站并拉通电缆，系统链路清晰且暗调深海氛围独特。",
+    "url": "https://x.com/DiveFellasGame/status/2136357688313565225",
+    "imageUrl": "/covers/x-2136357688313565225.jpg",
+    "source": "x",
+    "sourceId": "2136357688313565225",
+    "tags": [
+      "海底建造",
+      "殖民地模拟",
+      "电力管网"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136150858861535410",
+    "type": "game",
+    "title": "伊藤润二灵感 PSX 复古日式巷道恐怖新作（LiminalRoad）",
+    "summary": "致敬伊藤润二的 PSX 复古帧缓冲风日式恐怖独立游戏，高饱和暖红灯笼与潮湿深巷光影拉满暗调压迫感，低面建模与颗粒质感极具复古张力。",
+    "url": "https://x.com/LiminalRoad/status/2136150858861535410",
+    "imageUrl": "/covers/x-2136150858861535410.jpg",
+    "source": "x",
+    "sourceId": "2136150858861535410",
+    "tags": [
+      "PSX复古",
+      "日式恐怖",
+      "氛围光影"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2135688697333141864",
+    "type": "game",
+    "title": "Bumblewood Godot 风格化松鼠森林冒险（promptkettle）",
+    "summary": "Godot 打造的风格化 3D 松鼠生存冒险：在手绘感童话林地里荡藤蔓、吹燃篝火并周旋于暗处猎手，玩具质感角色与明暗反差氛围很讨喜。",
+    "url": "https://x.com/promptkettle/status/2135688697333141864",
+    "imageUrl": "/covers/x-2135688697333141864.jpg",
+    "source": "x",
+    "sourceId": "2135688697333141864",
+    "tags": [
+      "Godot",
+      "风格化3D",
+      "森林冒险"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136078644451713099",
+    "type": "game",
+    "title": "PAEBACTORY 体素太空跨星区联机自动化工厂（paebgame）",
+    "summary": "3D 体素太空工厂自动化游戏，最新免费试玩已扩充至 8 小时内容，涵盖一阶完整产线、曲速引擎跨星区联机合作与自带 Mod 工具包。",
+    "url": "https://x.com/paebgame/status/2136078644451713099",
+    "imageUrl": "/covers/x-2136078644451713099.jpg",
+    "source": "x",
+    "sourceId": "2136078644451713099",
+    "tags": [
+      "体素3D",
+      "太空工厂",
+      "自动化联机"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136565486762504554",
+    "type": "game",
+    "title": "Bridge Isle 维多利亚十层立体机械工厂建造（TheOuterIsland）",
+    "summary": "维多利亚工业风立体工厂建造独立游戏，围绕巨型齿轮与多层纵向产线自由搭建十层蒸汽工厂，Steam 现已提供免费试玩 Demo。",
+    "url": "https://x.com/TheOuterIsland/status/2136565486762504554",
+    "imageUrl": "/covers/x-2136565486762504554.jpg",
+    "source": "x",
+    "sourceId": "2136565486762504554",
+    "tags": [
+      "立体工厂",
+      "维多利亚蒸汽",
+      "建造模拟"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136163548090761629",
+    "type": "game",
+    "title": "Gnaw Way Home 3D 河狸啃树搭桥回家物理模拟（GnawWayHome）",
+    "summary": "治愈系 3D 物理交互小品：扮演一只在城市里找路回家的河狸，遇到干涸泳池直接啃倒小树当桥走过去，低面材质与生态物理交互很有巧思。",
+    "url": "https://x.com/GnawWayHome/status/2136163548090761629",
+    "imageUrl": "/covers/x-2136163548090761629.jpg",
+    "source": "x",
+    "sourceId": "2136163548090761629",
+    "tags": [
+      "物理交互",
+      "风格化3D",
+      "治愈冒险"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136481297849553127",
+    "type": "game",
+    "title": "万吨俄罗斯套娃分拣自动化工厂原型（FTHInteractive）",
+    "summary": "脑洞十足的 3D 自动化分拣工厂原型：面对 10,000 个混装俄罗斯套娃，玩家搭建多级传送带与机械臂产线自动拆解归类上架，色彩饱和且机械运转解压。",
+    "url": "https://x.com/FTHInteractive/status/2136481297849553127",
+    "imageUrl": "/covers/x-2136481297849553127.jpg",
+    "source": "x",
+    "sourceId": "2136481297849553127",
+    "tags": [
+      "工厂自动化",
+      "物理分拣",
+      "风格化3D"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136607035428839619",
+    "type": "game",
+    "title": "浏览器 5v5 第一人称 3D 彩弹竞技（jankrom123）",
+    "summary": "直接在浏览器运行的 5v5 第一人称 3D 彩弹射击独立新作，带面罩视野畸变、充气掩体场地与颜料弹道物理，Web 端 3D 画面完成度惊艳。",
+    "url": "https://x.com/jankrom123/status/2136607035428839619",
+    "imageUrl": "/covers/x-2136607035428839619.jpg",
+    "source": "x",
+    "sourceId": "2136607035428839619",
+    "tags": [
+      "浏览器3D",
+      "FPS竞技",
+      "WebGL"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136581666038575152",
+    "type": "game",
+    "title": "Orc Supremacy: Sin 复古低面等距回合策略（dallao_dev）",
+    "summary": "新发布的短小精悍复古低面 3D 策略新作，将回合制走位与实时操作判定融合，怀旧低分辨率像素贴图搭配高饱和草地木屋，颇有早期 PC 经典战棋味。",
+    "url": "https://x.com/dallao_dev/status/2136581666038575152",
+    "imageUrl": "/covers/x-2136581666038575152.jpg",
+    "source": "x",
+    "sourceId": "2136581666038575152",
+    "tags": [
+      "复古低面",
+      "回合策略",
+      "独立新作"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136077391307182495",
+    "type": "game",
+    "title": "Project E-Spec 车辆极限物理调校竞速原型（Project_Espec）",
+    "summary": "专注车辆悬挂与速度物理表现的 3D 独立竞速原型，测试将 Kazeda RT8 的加速与极速参数拉满后的路面抓地力与车身动态反馈，光照与路面材质干净利落。",
+    "url": "https://x.com/Project_Espec/status/2136077391307182495",
+    "imageUrl": "/covers/x-2136077391307182495.jpg",
+    "source": "x",
+    "sourceId": "2136077391307182495",
+    "tags": [
+      "车辆物理",
+      "3D竞速",
+      "开发日志"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "steam-5776970",
+    "type": "game",
+    "title": "Realm and River 明代江城粮仓与水患治城模拟",
+    "summary": "2026-12-24 登陆 Steam 抢先体验的明代题材等距 3D 城市建造模拟：从几户农舍起步规划稻田、市集与官仓，在江水上涨时开仓放粮治理水患，活系统与中式建筑群极贴口味。",
+    "url": "https://store.steampowered.com/app/5776970/",
+    "imageUrl": "/covers/steam-5776970.jpg",
+    "source": "steam",
+    "sourceId": "5776970",
+    "tags": [
+      "城市建造",
+      "活系统模拟",
+      "中式古建"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "steam-5784030",
+    "type": "game",
+    "title": "Keepers of the Crown 玩具风微缩王国与皇家大道塔防建造",
+    "summary": "2026-12-25 发售的玩具积木感 3D 城镇建造加塔防新作，沿皇家大道排布城池与箭塔抵御哥布林、女巫与巨龙，饱和明亮的微缩童话建模非常耐看。",
+    "url": "https://store.steampowered.com/app/5784030/",
+    "imageUrl": "/covers/steam-5784030.jpg",
+    "source": "steam",
+    "sourceId": "5784030",
+    "tags": [
+      "玩具风3D",
+      "城镇建造",
+      "塔防策略"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "steam-5848140",
+    "type": "game",
+    "title": "AirportMasterplan 湖畔微缩机场规划与航线调度（Demo）",
+    "summary": "2026-12-24 上线免费试玩的风格化 3D 机场建造模拟，扩建航站楼、引入新航司并统筹停机坪与跑道调度，清爽明亮的玩具化建筑群贴合城建模拟偏好。",
+    "url": "https://store.steampowered.com/app/5848140/",
+    "imageUrl": "/covers/steam-5848140.jpg",
+    "source": "steam",
+    "sourceId": "5848140",
+    "tags": [
+      "交通城建",
+      "风格化3D",
+      "免费Demo"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "steam-5525850",
+    "type": "game",
+    "title": "Lunar Legend 镂空月球微缩箱庭机器人探索",
+    "summary": "2026-12-25 发售的风格化 3D 冒险独立新作，操控小小守护机器人在十个镂空月球箱庭区域步行探索并随时升空化作星际战机，发光荧光生态与圆润玩具造型很出彩。",
+    "url": "https://store.steampowered.com/app/5525850/",
+    "imageUrl": "/covers/steam-5525850.jpg",
+    "source": "steam",
+    "sourceId": "5525850",
+    "tags": [
+      "风格化3D",
+      "箱庭探索",
+      "科幻冒险"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "steam-5625470",
+    "type": "game",
+    "title": "Train Keeper 夜间列车 22 节车厢沉浸式整理模拟",
+    "summary": "2026-12-25 发售的第一人称 3D 夜间列车经营整理模拟，在暖黄复古车厢灯光中铺床、摆桌并整理横跨 22 节车厢的 2,400 余件物理交互物件，氛围松弛细腻。",
+    "url": "https://store.steampowered.com/app/5625470/",
+    "imageUrl": "/covers/steam-5625470.jpg",
+    "source": "steam",
+    "sourceId": "5625470",
+    "tags": [
+      "3D模拟",
+      "物理整理",
+      "氛围光影"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136156928644698159",
+    "type": "shader",
+    "title": "Infinite Gadget 手绘驱动无限机械小玩意程序化生成玩具（pierscowburn）（X 收藏）",
+    "summary": "【X 收藏】@pierscowburn 开发的交互式程序化 3D 玩具：随手涂鸦就能实时生成带旋钮、线缆与工业细节的精致小设备，还可在「gadget space」随机切换风格。",
+    "url": "https://x.com/pierscowburn/status/2136156928644698159",
+    "imageUrl": "/covers/x-2136156928644698159.jpg",
+    "source": "x",
+    "sourceId": "2136156928644698159",
+    "tags": [
+      "程序化生成",
+      "交互玩具",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136243526203810127",
+    "type": "shader",
+    "title": "风格化游戏动态水体着色器实现拆解（netherglaive）（X 收藏）",
+    "summary": "【X 收藏】独立开发者 @netherglaive 分享的游戏内风格化动态水面完整技术拆解，展示河道透视折射、水波流动与岸边泡沫层次的实现思路。",
+    "url": "https://x.com/netherglaive/status/2136243526203810127",
+    "imageUrl": "/covers/x-2136243526203810127.jpg",
+    "source": "x",
+    "sourceId": "2136243526203810127",
+    "tags": [
+      "水体着色器",
+      "技术拆解",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136258125313548640",
+    "type": "shader",
+    "title": "风格化紫金夜林小女巫微缩 3D 光影场景（pradeepXkapoor）（X 收藏）",
+    "summary": "【X 收藏】@pradeepXkapoor 展示的高饱和风格化 3D 实时微缩场景：紫粉氛围雾、暖金篝火体积光与漂浮发光粒子交织，色彩与童话形体极具视觉审美参考价值。",
+    "url": "https://x.com/pradeepXkapoor/status/2136258125313548640",
+    "imageUrl": "/covers/x-2136258125313548640.jpg",
+    "source": "x",
+    "sourceId": "2136258125313548640",
+    "tags": [
+      "风格化光影",
+      "微缩3D",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136107628967182518",
+    "type": "shader",
+    "title": "Soraku 浏览器实时交互积雪压痕物理模拟（Cora_Mat）",
+    "summary": "在浏览器中直接运行的实时积雪形变与物理交互实验（基于 @sorakulabs），踩踏雪面的实时位移贴图与次表面散射质感细腻顺滑。",
+    "url": "https://x.com/Cora_Mat/status/2136107628967182518",
+    "imageUrl": "/covers/x-2136107628967182518.jpg",
+    "source": "x",
+    "sourceId": "2136107628967182518",
+    "tags": [
+      "实时雪物理",
+      "WebGPU",
+      "材质模拟"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136357641534247135",
+    "type": "shader",
+    "title": "Unity 光线步进 3D 体积云（4–7ms）与 FFT 海浪（0.5–1ms）联合渲染（unity3dvfx）",
+    "summary": "Unity 高性能实时环境着色器方案：光线步进 3D 体积云高画质仅耗 4–7ms，搭配仅占 0.5–1ms 的 FFT 频谱海面模拟，云海光影反射自然通透。",
+    "url": "https://x.com/unity3dvfx/status/2136357641534247135",
+    "imageUrl": "/covers/x-2136357641534247135.jpg",
+    "source": "x",
+    "sourceId": "2136357641534247135",
+    "tags": [
+      "Unity",
+      "体积云",
+      "FFT海洋"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136567668123549968",
+    "type": "shader",
+    "title": "Cozywater：Three.js WebGL2/WebGPU 风格化拍岸碎浪水体库（dextune）",
+    "summary": "MIT 开源的 Three.js 风格化水体着色器库，完整支持浅水波速减缓聚集、拍岸卷浪、柔焦倒影与船尾波纹漂浮，原生兼容 WebGL2 与 WebGPU。",
+    "url": "https://x.com/dextune/status/2136567668123549968",
+    "imageUrl": "/covers/x-2136567668123549968.jpg",
+    "source": "x",
+    "sourceId": "2136567668123549968",
+    "tags": [
+      "Three.js",
+      "WebGPU",
+      "风格化水体"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136510609294282856",
+    "type": "shader",
+    "title": "Three.js + GLSL 实时地形响应积雨云与山谷地形云光线步进（sasha41567676）",
+    "summary": "Three.js + GLSL 实时光线步进 3D 体积云演示：积雨云与山谷云雾会根据阿尔卑斯山脉地形起伏自动绕流聚散，日落散射层次极为逼真。",
+    "url": "https://x.com/sasha41567676/status/2136510609294282856",
+    "imageUrl": "/covers/x-2136510609294282856.jpg",
+    "source": "x",
+    "sourceId": "2136510609294282856",
+    "tags": [
+      "Three.js",
+      "GLSL",
+      "光线步进体积云"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2135908998792818763",
+    "type": "shader",
+    "title": "体积火 Vol.27：水下仰视火池实时体积着色器（keebar_techArt）",
+    "summary": "技术美术 @keebar_techArt 体积火系列第 27 期，探索在 GTX 1050 Ti 级显卡上实时渲染水下折射视角中的跃动紫焰火池，轻量且火焰体积层次清晰。",
+    "url": "https://x.com/keebar_techArt/status/2135908998792818763",
+    "imageUrl": "/covers/x-2135908998792818763.jpg",
+    "source": "x",
+    "sourceId": "2135908998792818763",
+    "tags": [
+      "体积火",
+      "技术美术",
+      "实时着色器"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136277680458977599",
+    "type": "shader",
+    "title": "体积火 Vol.28：沿火焰流线对齐高度与偏移噪声采样（keebar_techArt）",
+    "summary": "体积火系列第 28 期技术突破：将高度噪声与偏移噪声同时沿火焰流线对齐采样，即使在大倾角侧视或贴合斜坡表面时依然保持锐利丰富的火焰细节。",
+    "url": "https://x.com/keebar_techArt/status/2136277680458977599",
+    "imageUrl": "/covers/x-2136277680458977599.jpg",
+    "source": "x",
+    "sourceId": "2136277680458977599",
+    "tags": [
+      "体积火",
+      "噪声采样",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136507267323215956",
+    "type": "shader",
+    "title": "Unity GPU 实时鱼群模拟：动态感知船体与水深避让（jettelly）",
+    "summary": "Soaring Pixels Games 在 Unity 中用 GPU Compute 驱动的大规模鱼群模拟，成百上千条鱼实时响应水深变化与船只经过自动散开聚拢，清澈水面交互感拉满。",
+    "url": "https://x.com/jettelly/status/2136507267323215956",
+    "imageUrl": "/covers/x-2136507267323215956.jpg",
+    "source": "x",
+    "sourceId": "2136507267323215956",
+    "tags": [
+      "Unity",
+      "GPU集群模拟",
+      "水体交互"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136477084017217699",
+    "type": "shader",
+    "title": "Unity 手绘排线阴影与卡通 NPR 着色器方案（jettelly）",
+    "summary": "Part Time Monkey 在 Unity 中实现的钢笔交叉排线阴影（Crosshatching）加 Toon 着色器，连建筑投影都自带手绘纸本线条笔触，形体轮廓极度干练。",
+    "url": "https://x.com/jettelly/status/2136477084017217699",
+    "imageUrl": "/covers/x-2136477084017217699.jpg",
+    "source": "x",
+    "sourceId": "2136477084017217699",
+    "tags": [
+      "Unity",
+      "NPR卡通",
+      "手绘排线"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136511872186581095",
+    "type": "shader",
+    "title": "Unity VFX Graph 多元素写实/风格化龙卷风粒子特效合集（HovlStudio）",
+    "summary": "资深特效师 @HovlStudio 用 Unity VFX Graph 制作的火/风/水/雷多元素龙卷风特效，涡旋粒子层级、火星扬尘与炽热自发光过渡非常有张力。",
+    "url": "https://x.com/HovlStudio/status/2136511872186581095",
+    "imageUrl": "/covers/x-2136511872186581095.jpg",
+    "source": "x",
+    "sourceId": "2136511872186581095",
+    "tags": [
+      "Unity",
+      "VFX Graph",
+      "火焰流体"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136530981142053278",
+    "type": "shader",
+    "title": "Unity Shader Graph & VFX Graph 实时余烬溶解侵蚀特效包（DAVFXArt）",
+    "summary": "结合 Unity Shader Graph 与 VFX Graph 打造的实时溶解侵蚀（Erosion）特效，模型表面按噪声场逐块化作灼热火星飘散，节奏与边缘发光细节干净利落。",
+    "url": "https://x.com/DAVFXArt/status/2136530981142053278",
+    "imageUrl": "/covers/x-2136530981142053278.jpg",
+    "source": "x",
+    "sourceId": "2136530981142053278",
+    "tags": [
+      "Unity",
+      "Shader Graph",
+      "溶解特效"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136490149286486143",
+    "type": "shader",
+    "title": "零导入模型纯程序化地铁湿润轨道反射与体积雾（JustFly110）",
+    "summary": "全程不导入任何外部 3D 模型、纯代码程序化生成的地铁高架场景，包含湿滑铁轨镜面反射、夕阳体积薄雾与疾驰列车动态模糊，光影与材质表现震撼。",
+    "url": "https://x.com/JustFly110/status/2136490149286486143",
+    "imageUrl": "/covers/x-2136490149286486143.jpg",
+    "source": "x",
+    "sourceId": "2136490149286486143",
+    "tags": [
+      "程序化场景",
+      "湿面反射",
+      "体积雾"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136467977423732784",
+    "type": "shader",
+    "title": "つぶやきGLSL 极简代码光带折射与黑体色散着色器（HLSLGLSL）",
+    "summary": "Shadertoy / つぶやきGLSL 超短代码着色器作品：用极简数学公式生成霓虹流光绸带、镜面倒影与暖橙核心发光，纯 GPU 实时演算出梦幻流体光影。",
+    "url": "https://x.com/HLSLGLSL/status/2136467977423732784",
+    "imageUrl": "/covers/x-2136467977423732784.jpg",
+    "source": "x",
+    "sourceId": "2136467977423732784",
+    "tags": [
+      "Shadertoy",
+      "GLSL",
+      "创意编程"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136129780906922385",
+    "type": "shader",
+    "title": "程序化紫晶洞窟生成与天窗体积丁达尔光实验（MabraX）",
+    "summary": "技术美术 @MabraX 继沼泽生态后的第二季新作《The Crystal Cave》，专注程序化洞穴岩壁、紫水晶簇生成与洞顶天窗体积光瀑布渲染，氛围极佳。",
+    "url": "https://x.com/MabraX/status/2136129780906922385",
+    "imageUrl": "/covers/x-2136129780906922385.jpg",
+    "source": "x",
+    "sourceId": "2136129780906922385",
+    "tags": [
+      "程序化生成",
+      "体积光",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136390523749638351",
+    "type": "shader",
+    "title": "Portal 2.0 星空黑洞实时传送门 VFX 技术复现（doublecats1）",
+    "summary": "高还原度复现经典 Unity 星空黑洞传送门特效的实时 VFX 测试，紫粉星云视差纵深、事件视界黑核与边缘能量扭曲层次分明。",
+    "url": "https://x.com/doublecats1/status/2136390523749638351",
+    "imageUrl": "/covers/x-2136390523749638351.jpg",
+    "source": "x",
+    "sourceId": "2136390523749638351",
+    "tags": [
+      "传送门VFX",
+      "实时特效",
+      "星云着色器"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136576367814717627",
+    "type": "shader",
+    "title": "风格化高频发光水环与法术波纹实时 VFX 作品集（Elevelen）",
+    "summary": "专注水元素实时特效的个人作品集展示，蓝色能量水环的流动纹理、泡沫高光与受光通透度做得很讨喜，适合风格化动作游戏参考。",
+    "url": "https://x.com/Elevelen/status/2136576367814717627",
+    "imageUrl": "/covers/x-2136576367814717627.jpg",
+    "source": "x",
+    "sourceId": "2136576367814717627",
+    "tags": [
+      "水元素VFX",
+      "风格化特效",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136022302836035890",
+    "type": "shader",
+    "title": "Houdini FLIP 流体表面张力动态雕塑模拟（Shijuwei）",
+    "summary": "Houdini + Redshift FLIP 流体表面张力模拟与工程文件分享，高光泽金属流体在表面张力牵引下呈现雕塑般的有机液滴聚散形态。",
+    "url": "https://x.com/Shijuwei/status/2136022302836035890",
+    "imageUrl": "/covers/x-2136022302836035890.jpg",
+    "source": "x",
+    "sourceId": "2136022302836035890",
+    "tags": [
+      "Houdini",
+      "FLIP流体",
+      "表面张力"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
+    "id": "x-2136065411204649391",
+    "type": "shader",
+    "title": "Unity 3D 建模与 Live2D 融合 NPR 风格化渲染案例（unity3dvfx）",
+    "summary": "巧妙结合 3D 几何体素/网格与 Live2D 平面表现的 Unity NPR 混合渲染展示，在保证 3D 立体旋转透视的同时保留 2D 手绘般干净的面部光影与轮廓。",
+    "url": "https://x.com/unity3dvfx/status/2136065411204649391",
+    "imageUrl": "/covers/x-2136065411204649391.jpg",
+    "source": "x",
+    "sourceId": "2136065411204649391",
+    "tags": [
+      "Unity",
+      "NPR风格化",
+      "3D+Live2D"
+    ],
+    "collectedAt": "2026-12-26"
+  },
+  {
     "id": "x-2131091304549601379",
     "type": "inspiration",
     "title": "Fantasy Realms 16×16 洞穴地形图块（Booooooomstick）",
