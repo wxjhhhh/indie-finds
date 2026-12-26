@@ -1,5 +1,705 @@
 [
   {
+    "id": "x-2130569478606098483",
+    "type": "inspiration",
+    "title": "FreddyPixelart 俯视像素地牢深渊与木桥地形图块（Booooooomstick）",
+    "summary": "暗灰石砖、苔藓边缘与悬空木桥把地下深渊的纵深高差交代得极清晰，俯视地牢图块拼接很耐看。",
+    "url": "https://x.com/Booooooomstick/status/2130569478606098483",
+    "imageUrl": "/covers/x-2130569478606098483.jpg",
+    "source": "x",
+    "sourceId": "x-2130569478606098483",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129560913632014567",
+    "type": "inspiration",
+    "title": "Continental Forest 大陆森林与石崖分层俯视图块（SubtleCorpse）",
+    "summary": "草地纹理、石崖阶梯与松树灌木过渡自然，饱和度克制，适合俯视 RPG 与大地图野外生态参考。",
+    "url": "https://x.com/SubtleCorpse/status/2129560913632014567",
+    "imageUrl": "/covers/x-2129560913632014567.jpg",
+    "source": "x",
+    "sourceId": "x-2129560913632014567",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2114249620008415590",
+    "type": "inspiration",
+    "title": "森林草坪与石洞口 2D 像素 Tilemap 规范（hyabu0526）",
+    "summary": "直接展示草缘自动拼接与暗色岩壁洞口模块拆解，图块结构干净利落，便于学习 tilemap 切片规范。",
+    "url": "https://x.com/hyabu0526/status/2114249620008415590",
+    "imageUrl": "/covers/x-2114249620008415590.jpg",
+    "source": "x",
+    "sourceId": "x-2114249620008415590",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2111916158433792121",
+    "type": "inspiration",
+    "title": "GBA 翠绿复古配色地牢地形图块（DontPeek_art）",
+    "summary": "用极简五色掌机色板就做出清晰的地牢房间、水池与墙体厚度的层次，附完整调色板可直接参考。",
+    "url": "https://x.com/DontPeek_art/status/2111916158433792121",
+    "imageUrl": "/covers/x-2111916158433792121.jpg",
+    "source": "x",
+    "sourceId": "x-2111916158433792121",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2118043407855878227",
+    "type": "inspiration",
+    "title": "Mini RPG 8×8 微型森林像素地形图块（PixAssets）",
+    "summary": "仅 8×8 极小像素格就能把林间小路、溪流、木桥与树桩交代清楚，非常适合微型俯视策略/沙盒地图。",
+    "url": "https://x.com/PixAssets/status/2118043407855878227",
+    "imageUrl": "/covers/x-2118043407855878227.jpg",
+    "source": "x",
+    "sourceId": "x-2118043407855878227",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136015000934502450",
+    "type": "inspiration",
+    "title": "超大规模体素雪山与百万林海 3D 地形（darkmentat）",
+    "summary": "270 万棵体素树与远景雪山峰脊在同一体素尺度下依然保持通透的空气透视，宏大 3D 体素地貌参考。",
+    "url": "https://x.com/darkmentat/status/2136015000934502450",
+    "imageUrl": "/covers/x-2136015000934502450.jpg",
+    "source": "x",
+    "sourceId": "x-2136015000934502450",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2136078833908646368",
+    "type": "inspiration",
+    "title": "低多边形像素贴图林间营地 3D 地形（coryzarechnov）",
+    "summary": "复古低精度像素贴图搭配土路、木栏、帐篷与稀疏树林，氛围质朴统一，典型低分辨率 3D 场景地形。",
+    "url": "https://x.com/coryzarechnov/status/2136078833908646368",
+    "imageUrl": "/covers/x-2136078833908646368.jpg",
+    "source": "x",
+    "sourceId": "x-2136078833908646368",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2135711954350248244",
+    "type": "inspiration",
+    "title": "体素生存海岸岛屿与森林 3D 地形（mondunegaming）",
+    "summary": "体素海岸线、浅滩岛屿、水体倒影与远景密林衔接流畅，自然地貌生成观感很舒服。",
+    "url": "https://x.com/mondunegaming/status/2135711954350248244",
+    "imageUrl": "/covers/x-2135711954350248244.jpg",
+    "source": "x",
+    "sourceId": "x-2135711954350248244",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2136627509982564720",
+    "type": "inspiration",
+    "title": "Milestones 鲜明体素等距绿地聚落 3D 地形（playmilestones）",
+    "summary": "高明度体素草地、土路与斜坡阶梯围出清晰聚落边界，策略建设类 3D 体素地图可读性极佳。",
+    "url": "https://x.com/playmilestones/status/2136627509982564720",
+    "imageUrl": "/covers/x-2136627509982564720.jpg",
+    "source": "x",
+    "sourceId": "x-2136627509982564720",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2119561889357189456",
+    "type": "inspiration",
+    "title": "Crossing Camp 傍晚河流木栈道 3D 体素地形（Edrath_MMO）",
+    "summary": "暖色暮云下的体素河岸、木栈道、小舟与远景村落比例协调，光影柔和，兼具像素味与空间感。",
+    "url": "https://x.com/Edrath_MMO/status/2119561889357189456",
+    "imageUrl": "/covers/x-2119561889357189456.jpg",
+    "source": "x",
+    "sourceId": "x-2119561889357189456",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2118016977759580667",
+    "type": "inspiration",
+    "title": "红衣格斗家动作游戏主角像素立绘精灵（Tcatstar）",
+    "summary": "粗黑外描边配高对比红金长袍与拳套，剪影张力强、衣摆动态清晰，横版动作主角像素设计范本。",
+    "url": "https://x.com/Tcatstar/status/2118016977759580667",
+    "imageUrl": "/covers/x-2118016977759580667.jpg",
+    "source": "x",
+    "sourceId": "x-2118016977759580667",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2125226910774919438",
+    "type": "inspiration",
+    "title": "洛克人 1 代复古 8-bit 风格角色精灵对照（pa0lod82）",
+    "summary": "严格控制色数与 8-bit 像素比例，将重装机械角色与经典蓝人同框对照，复古角色可读性极高。",
+    "url": "https://x.com/pa0lod82/status/2125226910774919438",
+    "imageUrl": "/covers/x-2125226910774919438.jpg",
+    "source": "x",
+    "sourceId": "x-2125226910774919438",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2117940990275404271",
+    "type": "inspiration",
+    "title": "Aseprite 手绘像素角色半身立绘（4byssien）",
+    "summary": "细腻像素勾线与发丝高光塑造出鲜明神态与挑染发型，RPG 对话框角色半身像的优质参考。",
+    "url": "https://x.com/4byssien/status/2117940990275404271",
+    "imageUrl": "/covers/x-2117940990275404271.jpg",
+    "source": "x",
+    "sourceId": "x-2117940990275404271",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134614462695158193",
+    "type": "inspiration",
+    "title": "职场像素游戏 24 款多表情角色头像表（codewithferrer）",
+    "summary": "同一套小尺寸像素头像模板下精准区分发型、肤色与喜怒惊讶表情，NPC 群像复用效率很高。",
+    "url": "https://x.com/codewithferrer/status/2134614462695158193",
+    "imageUrl": "/covers/x-2134614462695158193.jpg",
+    "source": "x",
+    "sourceId": "x-2134614462695158193",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2128805422576570739",
+    "type": "inspiration",
+    "title": "Fantasy Portraits Vol.2 64×64 奇幻像素角色头像（yetartstudio）",
+    "summary": "64×64 尺寸涵盖沙漠游侠、海盗与北境角色，明暗体积扎实、阵营气质区分明确，适合策略/RPG 角色库。",
+    "url": "https://x.com/yetartstudio/status/2128805422576570739",
+    "imageUrl": "/covers/x-2128805422576570739.jpg",
+    "source": "x",
+    "sourceId": "x-2128805422576570739",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136565409990283274",
+    "type": "inspiration",
+    "title": "圣诞装饰等距像素卧室室内场景（zephyrLotus1）",
+    "summary": "干净暖色木地板与床榻、书桌、花环家具以等距视角排布，色彩明快温馨，2D 室内建筑布局参考。",
+    "url": "https://x.com/zephyrLotus1/status/2136565409990283274",
+    "imageUrl": "/covers/x-2136565409990283274.jpg",
+    "source": "x",
+    "sourceId": "x-2136565409990283274",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134285666712527215",
+    "type": "inspiration",
+    "title": "Cat Town 俯视像素城镇与港口建筑群地图（grenish_rai）",
+    "summary": "连片展示多区民居、街道、桥梁与海港码头，建筑体块与植被比例统一，适合俯视城镇规划参考。",
+    "url": "https://x.com/grenish_rai/status/2134285666712527215",
+    "imageUrl": "/covers/x-2134285666712527215.jpg",
+    "source": "x",
+    "sourceId": "x-2134285666712527215",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134061193442594845",
+    "type": "inspiration",
+    "title": "致敬 FFTA2 等距中世纪石砌喷泉广场建筑群（sky_dmc）",
+    "summary": "拱廊、石阶、红瓦木屋与中央喷泉构成极具纵深的等距战棋主城广场，细节与整体层次俱佳。",
+    "url": "https://x.com/sky_dmc/status/2134061193442594845",
+    "imageUrl": "/covers/x-2134061193442594845.jpg",
+    "source": "x",
+    "sourceId": "x-2134061193442594845",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132280697977246022",
+    "type": "inspiration",
+    "title": "Cozy Winter Village 冬日暖灯像素木屋村落（GYUINAUDIO）",
+    "summary": "覆雪屋顶、暖黄窗光与街边摊位形成舒适的冷暖对比，16×16/32×32 节庆村落建筑立面参考。",
+    "url": "https://x.com/GYUINAUDIO/status/2132280697977246022",
+    "imageUrl": "/covers/x-2132280697977246022.jpg",
+    "source": "x",
+    "sourceId": "x-2132280697977246022",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134029672388108496",
+    "type": "inspiration",
+    "title": "樱花夜色庭院与木质凉亭 2D 像素建筑广场（Potinhuu_）",
+    "summary": "紫蓝夜色下用暖黄地灯点亮木质凉亭、石板小径与落樱池塘，夜景城镇广场氛围感拉满。",
+    "url": "https://x.com/Potinhuu_/status/2134029672388108496",
+    "imageUrl": "/covers/x-2134029672388108496.jpg",
+    "source": "x",
+    "sourceId": "x-2134029672388108496",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127730749755228630",
+    "type": "inspiration",
+    "title": "Crocotile 3D 圆朱市烧焦塔像素贴图 3D 建筑（zaebucca）",
+    "summary": "将经典 2D 像素贴图立体化为 Crocotile 3D 日式多层古塔与林间鸟居，兼顾像素颗粒感与 3D 透视。",
+    "url": "https://x.com/zaebucca/status/2127730749755228630",
+    "imageUrl": "/covers/x-2127730749755228630.jpg",
+    "source": "x",
+    "sourceId": "x-2127730749755228630",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2115729755270222149",
+    "type": "inspiration",
+    "title": "MagicaVoxel 月夜万圣节古堡体素 3D 建筑（makiba_voxel）",
+    "summary": "满月剪影与暖黄灯笼衬托尖顶体素古堡和浮空石阶，体素尺度下的强对比夜景光影极具戏剧感。",
+    "url": "https://x.com/makiba_voxel/status/2115729755270222149",
+    "imageUrl": "/covers/x-2115729755270222149.jpg",
+    "source": "x",
+    "sourceId": "x-2115729755270222149",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2104955907146686664",
+    "type": "inspiration",
+    "title": "Town to City 欧式体素联排民居与庄园模块集（GalaxyGrovegame）",
+    "summary": "成套展示多款欧式红顶/灰顶体素城镇建筑与实景参考对照，屋顶坡度与立面开窗变化非常丰富。",
+    "url": "https://x.com/GalaxyGrovegame/status/2104955907146686664",
+    "imageUrl": "/covers/x-2104955907146686664.jpg",
+    "source": "x",
+    "sourceId": "x-2104955907146686664",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2111033258414604417",
+    "type": "inspiration",
+    "title": "Nivalis 赛博朋克高密度体素摩天大楼（abductedbypixe1）",
+    "summary": "铜锈管线、散热百叶与青绿霓虹构成极高密度的科幻体素塔楼立面，垂直建筑细节堆叠很扎实。",
+    "url": "https://x.com/abductedbypixe1/status/2111033258414604417",
+    "imageUrl": "/covers/x-2111033258414604417.jpg",
+    "source": "x",
+    "sourceId": "x-2111033258414604417",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2132942516098109637",
+    "type": "inspiration",
+    "title": "城镇大教堂双联砖砌拱门体素 3D 建筑立面（tfouuroq）",
+    "summary": "用细密体素砖色变化刻画出古典双联拱券与柱饰浮雕，写实建筑构造的体素化转译非常惊艳。",
+    "url": "https://x.com/tfouuroq/status/2132942516098109637",
+    "imageUrl": "/covers/x-2132942516098109637.jpg",
+    "source": "x",
+    "sourceId": "x-2132942516098109637",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2135797584627188102",
+    "type": "inspiration",
+    "title": "复古像素战棋 RPG 角色立绘对话窗 UI（TheEmporium83）",
+    "summary": "羊皮纸质感对话底板配左侧角色像素头像框与名牌，层次清晰不遮挡战场，经典 JRPG 对话框范式。",
+    "url": "https://x.com/TheEmporium83/status/2135797584627188102",
+    "imageUrl": "/covers/x-2135797584627188102.jpg",
+    "source": "x",
+    "sourceId": "x-2135797584627188102",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134966494505365967",
+    "type": "inspiration",
+    "title": "90 款手绘 32×32 奇幻 RPG 像素物品图标包（GhastTat）",
+    "summary": "食物、药水、装备与宝石图标色彩饱满、轮廓识别度高，32×32 背包与商店格图标的优质参考。",
+    "url": "https://x.com/GhastTat/status/2134966494505365967",
+    "imageUrl": "/covers/x-2134966494505365967.jpg",
+    "source": "x",
+    "sourceId": "x-2134966494505365967",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2122395561383100489",
+    "type": "inspiration",
+    "title": "刀鞘出鞘式血条与技能栏像素战斗 HUD（virgueui）",
+    "summary": "把生命值做成武士刀出鞘进度，下方搭配紫金边框技能槽，主题化与功能可读性结合得非常巧妙。",
+    "url": "https://x.com/virgueui/status/2122395561383100489",
+    "imageUrl": "/covers/x-2122395561383100489.jpg",
+    "source": "x",
+    "sourceId": "x-2122395561383100489",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2119157398724129157",
+    "type": "inspiration",
+    "title": "暗黑炎纹像素 RPG 属性面板与能力雷达图 UI（willuiux）",
+    "summary": "深色网格底板整合技能列表、文字说明与五维雷达图，信息密度高但分区克制利落。",
+    "url": "https://x.com/willuiux/status/2119157398724129157",
+    "imageUrl": "/covers/x-2119157398724129157.jpg",
+    "source": "x",
+    "sourceId": "x-2119157398724129157",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126158448568270877",
+    "type": "inspiration",
+    "title": "蒸汽齿轮风格像素红蓝血条与快捷栏 HUD（LostArtist_Vi）",
+    "summary": "金属铆钉与齿轮装饰包裹红蓝双状态条和底部 8 格技能槽，蒸汽朋克像素 HUD 质感很强。",
+    "url": "https://x.com/LostArtist_Vi/status/2126158448568270877",
+    "imageUrl": "/covers/x-2126158448568270877.jpg",
+    "source": "x",
+    "sourceId": "x-2126158448568270877",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2118800814512996399",
+    "type": "inspiration",
+    "title": "暗色系像素技能树与角色状态菜单 UI（willuiux）",
+    "summary": "左侧清晰排布多分支技能点图标网格，底部衔接精简状态栏，动作/RPG 成长界面布局参考。",
+    "url": "https://x.com/willuiux/status/2118800814512996399",
+    "imageUrl": "/covers/x-2118800814512996399.jpg",
+    "source": "x",
+    "sourceId": "x-2118800814512996399",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126738643645809060",
+    "type": "inspiration",
+    "title": "极简黑金边框像素装备栏与信息面板 UI（ceng_gfx）",
+    "summary": "左右双栏对称展示装备格与角色基础信息，暗黑极简细边框耐看且不抢画面重心。",
+    "url": "https://x.com/ceng_gfx/status/2126738643645809060",
+    "imageUrl": "/covers/x-2126738643645809060.jpg",
+    "source": "x",
+    "sourceId": "x-2126738643645809060",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136501695450648987",
+    "type": "inspiration",
+    "title": "奇幻金框像素战斗 HUD 血蓝条与快捷栏（ryzenxd475358）",
+    "summary": "雕花金框搭配红血条、蓝耐力条、黄大招条与 8 格道具栏，复古奇幻 RPG 战斗 HUD 完整规范。",
+    "url": "https://x.com/ryzenxd475358/status/2136501695450648987",
+    "imageUrl": "/covers/x-2136501695450648987.jpg",
+    "source": "x",
+    "sourceId": "x-2136501695450648987",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2110867812696965616",
+    "type": "inspiration",
+    "title": "Overwyld 俯视像素 RPG 背包与属性悬浮窗 HUD（playoverwyld）",
+    "summary": "游戏内实机呈现背包格子、装备属性对比弹窗与底部快捷栏，配色清爽、信息层级一目了然。",
+    "url": "https://x.com/playoverwyld/status/2110867812696965616",
+    "imageUrl": "/covers/x-2110867812696965616.jpg",
+    "source": "x",
+    "sourceId": "x-2110867812696965616",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129930198888169551",
+    "type": "inspiration",
+    "title": "Dungeon Sookuma 像素商店与仓鼠商人对话 UI（AldegadWildKim）",
+    "summary": "左侧装备、中间买卖清单与右侧立绘+对话栏三位一体，暖黄高亮选中态让商店交互非常直观。",
+    "url": "https://x.com/AldegadWildKim/status/2129930198888169551",
+    "imageUrl": "/covers/x-2129930198888169551.jpg",
+    "source": "x",
+    "sourceId": "x-2129930198888169551",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-26",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2136209782621315429",
     "type": "game",
     "title": "巨兽世界探索与动态空间声场 3D 原型（jankrom123）（X 收藏）",
