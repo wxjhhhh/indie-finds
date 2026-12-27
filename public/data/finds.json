@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-finalbossblues-fantasy-rpg-tileset-pack",
+    "type": "inspiration",
+    "title": "FinalBossBlues 幻想 RPG 俯视像素地形图块",
+    "summary": "SNES 风格的草地、土路、河流与村舍组成完整俯视野外，地形边缘与高差层次清楚。",
+    "url": "https://finalbossblues.itch.io/fantasy-rpg-tileset-pack",
+    "imageUrl": "/covers/itch-finalbossblues-fantasy-rpg-tileset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-finalbossblues-fantasy-rpg-tileset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-danilveliky-16x16-dungeon-overworld-pixel-tileset",
+    "type": "inspiration",
+    "title": "16×16 地牢与大地图俯视像素地形图块",
+    "summary": "地牢墙地与大地图路径、水面、树木并排展示，便于对照地下与野外两套地形拼接。",
+    "url": "https://danilveliky.itch.io/16x16-dungeon-overworld-pixel-tileset",
+    "imageUrl": "/covers/itch-danilveliky-16x16-dungeon-overworld-pixel-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-danilveliky-16x16-dungeon-overworld-pixel-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-koreansounds-cozy-farm-pixel-art-asset-pack",
+    "type": "inspiration",
+    "title": "Cozy Farm 舒适农场像素地形与作物",
+    "summary": "草地、田垄、池塘与土路构成清爽的农场平面，适合经营向俯视地图参考。",
+    "url": "https://koreansounds.itch.io/cozy-farm-pixel-art-asset-pack",
+    "imageUrl": "/covers/itch-koreansounds-cozy-farm-pixel-art-asset-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-koreansounds-cozy-farm-pixel-art-asset-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136980012352086069",
+    "type": "inspiration",
+    "title": "Orman Yolu 林间小路 16×16 像素地形（yavuzgamedev）",
+    "summary": "有限色板下的草地与十字土路拼接干净，小尺寸图块依然保持路径可读性。",
+    "url": "https://x.com/yavuzgamedev/status/2136980012352086069",
+    "imageUrl": "/covers/x-2136980012352086069.jpg",
+    "source": "x",
+    "sourceId": "x-2136980012352086069",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134298162882085307",
+    "type": "inspiration",
+    "title": "Kampung & Sawah 乡村稻田像素地形（Ghosebump）",
+    "summary": "稻田分块、土路与田埂色块排列整齐，适合乡村经营类俯视地图参考。",
+    "url": "https://x.com/Ghosebump/status/2134298162882085307",
+    "imageUrl": "/covers/x-2134298162882085307.jpg",
+    "source": "x",
+    "sourceId": "x-2134298162882085307",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-ladyvox-rocks-ores-trees",
+    "type": "inspiration",
+    "title": "Rocks, Ores & Trees 体素岩石、矿石与树木",
+    "summary": "体素树木、矿石与岩石散布在草地上，是生存采集类 3D 地形道具的直观参考。",
+    "url": "https://ladyvox.itch.io/rocks-ores-trees",
+    "imageUrl": "/covers/itch-ladyvox-rocks-ores-trees.jpg",
+    "source": "itch",
+    "sourceId": "itch-ladyvox-rocks-ores-trees",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-verkbit-pixel-art-nature",
+    "type": "inspiration",
+    "title": "3D Pixel Art Nature 像素化 3D 树木与岩石",
+    "summary": "低分辨率像素贴图的树木、灌木与岩石色彩柔和，典型的像素化 3D 自然环境。",
+    "url": "https://verkbit.itch.io/pixel-art-nature",
+    "imageUrl": "/covers/itch-verkbit-pixel-art-nature.jpg",
+    "source": "itch",
+    "sourceId": "itch-verkbit-pixel-art-nature",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2136108659759370520",
+    "type": "inspiration",
+    "title": "Voxel-Diorama 体素道路与城镇地景前后对比（tooandorisu）",
+    "summary": "等距体素道路、树篱与水面的前后对比，展示像素游戏地形 3D 化后的层次变化。",
+    "url": "https://x.com/tooandorisu/status/2136108659759370520",
+    "imageUrl": "/covers/x-2136108659759370520.jpg",
+    "source": "x",
+    "sourceId": "x-2136108659759370520",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2134448363856937397",
+    "type": "inspiration",
+    "title": "体素海岛与平静海浪 3D 地形（_wilfredh）",
+    "summary": "体素小岛、沙滩、树林与海面波纹风格统一，岛屿地形氛围完整耐看。",
+    "url": "https://x.com/_wilfredh/status/2134448363856937397",
+    "imageUrl": "/covers/x-2134448363856937397.jpg",
+    "source": "x",
+    "sourceId": "x-2134448363856937397",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-felson7-voxel-army-pack",
+    "type": "inspiration",
+    "title": "Voxel Army Pack 体素战略地图与聚落",
+    "summary": "体素草地、道路、树木与营地建筑构成策略沙盘，适合中世纪策略类 3D 地图参考。",
+    "url": "https://felson7.itch.io/voxel-army-pack",
+    "imageUrl": "/covers/itch-felson7-voxel-army-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-felson7-voxel-army-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-finalbossblues-time-elements-character-core-set",
+    "type": "inspiration",
+    "title": "Time Elements 角色核心像素套装",
+    "summary": "多职业角色以统一比例排列，服装与剪影区分清楚，适合 RPG 角色设计参考。",
+    "url": "https://finalbossblues.itch.io/time-elements-character-core-set",
+    "imageUrl": "/covers/itch-finalbossblues-time-elements-character-core-set.jpg",
+    "source": "itch",
+    "sourceId": "itch-finalbossblues-time-elements-character-core-set",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "as-lEzVG5",
+    "type": "inspiration",
+    "title": "游戏像素 NPC 待机与行走动画",
+    "summary": "同一角色的多方向待机与行走帧排列规范，便于参考 NPC 动画的像素节奏。",
+    "url": "https://www.artstation.com/artwork/lEzVG5",
+    "imageUrl": "/covers/as-lEzVG5.jpg",
+    "source": "artstation",
+    "sourceId": "as-lEzVG5",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-moon-tribe-pixel-avatars",
+    "type": "inspiration",
+    "title": "Pixel Character Avatars 像素角色头像表",
+    "summary": "大量像素头像覆盖不同种族、发型与职业，角色辨识度高，适合头像与对话立绘参考。",
+    "url": "https://moon-tribe.itch.io/pixel-avatars",
+    "imageUrl": "/covers/itch-moon-tribe-pixel-avatars.jpg",
+    "source": "itch",
+    "sourceId": "itch-moon-tribe-pixel-avatars",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136209455926665619",
+    "type": "inspiration",
+    "title": "另类配色像素角色精灵对照（hl08717）",
+    "summary": "同一组角色以多套配色并排展示，便于观察像素角色换色后的识别度变化。",
+    "url": "https://x.com/hl08717/status/2136209455926665619",
+    "imageUrl": "/covers/x-2136209455926665619.jpg",
+    "source": "x",
+    "sourceId": "x-2136209455926665619",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "as-P4Gy2n",
+    "type": "inspiration",
+    "title": "像素角色侧面行走循环",
+    "summary": "单角色侧面行走姿态清楚，像素块面简洁，适合角色动作循环参考。",
+    "url": "https://www.artstation.com/artwork/P4Gy2n",
+    "imageUrl": "/covers/as-P4Gy2n.jpg",
+    "source": "artstation",
+    "sourceId": "as-P4Gy2n",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-joycatdev-pixel-hamlet-seasonal-village-buildings",
+    "type": "inspiration",
+    "title": "Pixel Hamlet 四季村庄等距像素建筑",
+    "summary": "等距村屋的屋顶、墙面与季节配色统一，适合村庄建设类建筑参考。",
+    "url": "https://joycatdev.itch.io/pixel-hamlet-seasonal-village-buildings",
+    "imageUrl": "/covers/itch-joycatdev-pixel-hamlet-seasonal-village-buildings.jpg",
+    "source": "itch",
+    "sourceId": "itch-joycatdev-pixel-hamlet-seasonal-village-buildings",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-nerzul228-warlords-graphics",
+    "type": "inspiration",
+    "title": "兽人营地与人类城镇像素建筑",
+    "summary": "营地帐篷与城镇房屋并排对照，策略游戏不同阵营的建筑风格区分清楚。",
+    "url": "https://nerzul228.itch.io/warlords-graphics",
+    "imageUrl": "/covers/itch-nerzul228-warlords-graphics.jpg",
+    "source": "itch",
+    "sourceId": "itch-nerzul228-warlords-graphics",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-dorrety-the-marches",
+    "type": "inspiration",
+    "title": "The Marches 等距中世纪城镇像素建筑",
+    "summary": "等距木屋、塔楼与工坊比例协调，适合中世纪经营地图的建筑摆放参考。",
+    "url": "https://dorrety.itch.io/the-marches",
+    "imageUrl": "/covers/itch-dorrety-the-marches.jpg",
+    "source": "itch",
+    "sourceId": "itch-dorrety-the-marches",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-546546-lantern-row",
+    "type": "inspiration",
+    "title": "Lantern Row 等距中世纪药剂店建筑",
+    "summary": "等距药剂店的木构墙面、蓝瓦屋顶与暖色灯光细节完整，单体建筑可读性好。",
+    "url": "https://546546.itch.io/lantern-row",
+    "imageUrl": "/covers/itch-546546-lantern-row.jpg",
+    "source": "itch",
+    "sourceId": "itch-546546-lantern-row",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-leviathan98-hollowvale-gothic-village-buildings-free",
+    "type": "inspiration",
+    "title": "Hollowvale 哥特村庄像素建筑",
+    "summary": "哥特尖顶房屋与暖窗光营造奇幻村庄氛围，建筑轮廓鲜明。",
+    "url": "https://leviathan98.itch.io/hollowvale-gothic-village-buildings-free",
+    "imageUrl": "/covers/itch-leviathan98-hollowvale-gothic-village-buildings-free.jpg",
+    "source": "itch",
+    "sourceId": "itch-leviathan98-hollowvale-gothic-village-buildings-free",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-verkbit-pixel-art-buildings",
+    "type": "inspiration",
+    "title": "3D Pixel Art 模块化房屋、城镇与城堡",
+    "summary": "像素贴图的模块化房屋呈现低分辨率 3D 质感，适合像素风 3D 城镇搭建参考。",
+    "url": "https://verkbit.itch.io/pixel-art-buildings",
+    "imageUrl": "/covers/itch-verkbit-pixel-art-buildings.jpg",
+    "source": "itch",
+    "sourceId": "itch-verkbit-pixel-art-buildings",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-jakamx-voxel-christmas-town",
+    "type": "inspiration",
+    "title": "Voxel Christmas Town 体素雪镇建筑",
+    "summary": "体素房屋、树木与雪景组成小镇，体素建筑组合关系清楚。",
+    "url": "https://jakamx.itch.io/voxel-christmas-town",
+    "imageUrl": "/covers/itch-jakamx-voxel-christmas-town.jpg",
+    "source": "itch",
+    "sourceId": "itch-jakamx-voxel-christmas-town",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-mrquentin-hammer-and-hilt",
+    "type": "inspiration",
+    "title": "Hammer & Hilt 体素铁匠铺室内",
+    "summary": "等距体素铁匠铺展示熔炉、铁砧与武器陈列，中世纪工坊建筑参考。",
+    "url": "https://mrquentin.itch.io/hammer-and-hilt",
+    "imageUrl": "/covers/itch-mrquentin-hammer-and-hilt.jpg",
+    "source": "itch",
+    "sourceId": "itch-mrquentin-hammer-and-hilt",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-mrquentin-hearth-and-hops",
+    "type": "inspiration",
+    "title": "Hearth & Hops 体素酒馆与旅店室内",
+    "summary": "体素酒馆的吧台、桌椅与房间布局温暖清楚，经营类室内建筑参考。",
+    "url": "https://mrquentin.itch.io/hearth-and-hops",
+    "imageUrl": "/covers/itch-mrquentin-hearth-and-hops.jpg",
+    "source": "itch",
+    "sourceId": "itch-mrquentin-hearth-and-hops",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-haotianhuang-animated-monsters-weir-street",
+    "type": "inspiration",
+    "title": "Animated Monsters: Weir Street 像素 3D 小镇街道",
+    "summary": "像素化 3D 街屋、招牌与暮色氛围统一，低分辨率 3D 城镇建筑参考。",
+    "url": "https://haotianhuang.itch.io/animated-monsters-weir-street",
+    "imageUrl": "/covers/itch-haotianhuang-animated-monsters-weir-street.jpg",
+    "source": "itch",
+    "sourceId": "itch-haotianhuang-animated-monsters-weir-street",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-hexapixel-pixel-ui-kit-cozy-restaurant",
+    "type": "inspiration",
+    "title": "舒适餐厅像素 UI 套件",
+    "summary": "暖棕色面板与圆形按钮柔和统一，接近暖沙色轻像素 UI 的配色方向。",
+    "url": "https://hexapixel.itch.io/pixel-ui-kit-cozy-restaurant",
+    "imageUrl": "/covers/itch-hexapixel-pixel-ui-kit-cozy-restaurant.jpg",
+    "source": "itch",
+    "sourceId": "itch-hexapixel-pixel-ui-kit-cozy-restaurant",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-hexapixel-pixel-ui-kit-cozy-tea-house",
+    "type": "inspiration",
+    "title": "舒适茶屋像素 UI 套件",
+    "summary": "暖色对话框、选项按钮与像素字体搭配协调，适合生活经营类界面参考。",
+    "url": "https://hexapixel.itch.io/pixel-ui-kit-cozy-tea-house",
+    "imageUrl": "/covers/itch-hexapixel-pixel-ui-kit-cozy-tea-house.jpg",
+    "source": "itch",
+    "sourceId": "itch-hexapixel-pixel-ui-kit-cozy-tea-house",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tinkerer0-cozy-village-ui-icons",
+    "type": "inspiration",
+    "title": "舒适村庄 UI 与图标套件",
+    "summary": "浅色面板、图标网格与小窗口组合丰富，轻现代像素 UI 参考。",
+    "url": "https://tinkerer0.itch.io/cozy-village-ui-icons",
+    "imageUrl": "/covers/itch-tinkerer0-cozy-village-ui-icons.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinkerer0-cozy-village-ui-icons",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-aymen962-cozy-pixel-art-ui-kit-gui-pack",
+    "type": "inspiration",
+    "title": "Windowsill 舒适像素 UI 套件",
+    "summary": "明亮窗口、按钮与图标层次清楚，适合农场与生活模拟界面参考。",
+    "url": "https://aymen962.itch.io/cozy-pixel-art-ui-kit-gui-pack",
+    "imageUrl": "/covers/itch-aymen962-cozy-pixel-art-ui-kit-gui-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-aymen962-cozy-pixel-art-ui-kit-gui-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-danilveliky-pixel-art-rpg-ui-hud-pack",
+    "type": "inspiration",
+    "title": "像素 RPG UI 与 HUD 套件",
+    "summary": "深色面板配金色边框，血条、槽位与图标成套，RPG 界面结构完整。",
+    "url": "https://danilveliky.itch.io/pixel-art-rpg-ui-hud-pack",
+    "imageUrl": "/covers/itch-danilveliky-pixel-art-rpg-ui-hud-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-danilveliky-pixel-art-rpg-ui-hud-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-leenyani-cozy-korean-cafe-rpg-pixel-ui-hud",
+    "type": "inspiration",
+    "title": "韩式咖啡馆 RPG 像素 UI 与 HUD",
+    "summary": "暖色咖啡馆界面的面板、按钮与状态条风格统一，像素 UI 细节精致。",
+    "url": "https://leenyani.itch.io/cozy-korean-cafe-rpg-pixel-ui-hud",
+    "imageUrl": "/covers/itch-leenyani-cozy-korean-cafe-rpg-pixel-ui-hud.jpg",
+    "source": "itch",
+    "sourceId": "itch-leenyani-cozy-korean-cafe-rpg-pixel-ui-hud",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134515932928348320",
+    "type": "inspiration",
+    "title": "舒适卡牌构筑 9-Slice UI 套件（karxion）",
+    "summary": "多套配色的九宫格面板与按钮并排展示，便于比较舒适风 UI 的主题变化。",
+    "url": "https://x.com/karxion/status/2134515932928348320",
+    "imageUrl": "/covers/x-2134515932928348320.jpg",
+    "source": "x",
+    "sourceId": "x-2134515932928348320",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-hexapixel-pixel-ui-kit-cozy-bookshop",
+    "type": "inspiration",
+    "title": "舒适书店像素 UI 套件",
+    "summary": "暖棕木质面板与简洁按钮搭配，适合经营类商店界面参考。",
+    "url": "https://hexapixel.itch.io/pixel-ui-kit-cozy-bookshop",
+    "imageUrl": "/covers/itch-hexapixel-pixel-ui-kit-cozy-bookshop.jpg",
+    "source": "itch",
+    "sourceId": "itch-hexapixel-pixel-ui-kit-cozy-bookshop",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "as-ndWvX4",
+    "type": "inspiration",
+    "title": "Simple GUI 简洁像素界面",
+    "summary": "网格面板与简洁窗口排版克制，适合学习像素 UI 的布局与留白。",
+    "url": "https://www.artstation.com/artwork/ndWvX4",
+    "imageUrl": "/covers/as-ndWvX4.jpg",
+    "source": "artstation",
+    "sourceId": "as-ndWvX4",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-leviathan98-hollowvale-rpg-ui-kit",
+    "type": "inspiration",
+    "title": "Hollowvale 哥特奇幻 RPG UI 套件",
+    "summary": "装饰边框、按钮与图标成套，深紫底色上的界面层次分明。",
+    "url": "https://leviathan98.itch.io/hollowvale-rpg-ui-kit",
+    "imageUrl": "/covers/itch-leviathan98-hollowvale-rpg-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-leviathan98-hollowvale-rpg-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-27",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2132416543283941457",
     "type": "game",
     "title": "JungleSilicon inkwell 风格化 3D 动作冒险原型（X 收藏）",
