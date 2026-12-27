@@ -1,5 +1,645 @@
 [
   {
+    "id": "x-2132416543283941457",
+    "type": "game",
+    "title": "JungleSilicon inkwell 风格化 3D 动作冒险原型（X 收藏）",
+    "summary": "【X 收藏】@JungleSilicon 在自建世界观 inkwell 里做的风格化 3D 动作冒险原型：俯视草地、石拱门、宝箱与发光蓝水晶，披风角色带着山羊同伴探索，作者称这是同一款游戏的第 20 次左右迭代，并非一次提示词生成。",
+    "url": "https://x.com/JungleSilicon/status/2132416543283941457",
+    "imageUrl": "/covers/x-2132416543283941457.jpg",
+    "source": "x",
+    "sourceId": "2132416543283941457",
+    "tags": [
+      "风格化3D",
+      "动作冒险",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2132774197252464838",
+    "type": "game",
+    "title": "秋日枫林骑龙 3D 图形实验 Demo（pradeepXkapoor）（X 收藏）",
+    "summary": "【X 收藏】@pradeepXkapoor 用 C# 与 Direct3D 着色器做的 Windows 骑龙 Demo，1080p 约 54 fps：红衣骑手坐在蓝金双翼龙背上，掠过金黄草地、红枫与灯笼，落叶纷飞，作者称只是测试，后续想做浏览器里更宏大的游戏。",
+    "url": "https://x.com/pradeepXkapoor/status/2132774197252464838",
+    "imageUrl": "/covers/x-2132774197252464838.jpg",
+    "source": "x",
+    "sourceId": "2132774197252464838",
+    "tags": [
+      "骑龙",
+      "风格化3D",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2130425942006710491",
+    "type": "game",
+    "title": "Send More Men 像素大规模军团对冲战场（loktar00）（X 收藏）",
+    "summary": "【X 收藏】@loktar00 的 Send More Men 愿望单突破 2 万：俯视像素战场上成百上千名士兵列阵对冲，旗帜与兵潮铺满草地，开发者借里程碑感谢玩家并引导加入 Steam 愿望单。",
+    "url": "https://x.com/loktar00/status/2130425942006710491",
+    "imageUrl": "/covers/x-2130425942006710491.jpg",
+    "source": "x",
+    "sourceId": "2130425942006710491",
+    "tags": [
+      "大规模战场",
+      "像素",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2129328604999831600",
+    "type": "game",
+    "title": "Hell Operators 致敬《第九区》的像素射击（Tatermand）（X 收藏）",
+    "summary": "【X 收藏】@Tatermand 的 Hell Operators 实机：俯视像素战场里一道蓝白电弧贯穿地面，周围是红色敌军与爆炸光点，开发者说一直想亲手开一枪《第九区》里那把标志性的外星枪。",
+    "url": "https://x.com/Tatermand/status/2129328604999831600",
+    "imageUrl": "/covers/x-2129328604999831600.jpg",
+    "source": "x",
+    "sourceId": "2129328604999831600",
+    "tags": [
+      "像素射击",
+      "电弧特效",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136773741614936466",
+    "type": "game",
+    "title": "Strandwild 岛屿随探索从海中升起的 3D 冒险建造（sedat_okutan）",
+    "summary": "竖屏单手操作的 3D 冒险 + 基地建造 RPG：被困岛屿会随着探索从海中升起，玩家采集、制作并对抗骷髅。低多边形海岛与俯视基地布局清楚，已提交 App Store 审核。",
+    "url": "https://x.com/sedat_okutan/status/2136773741614936466",
+    "imageUrl": "/covers/x-2136773741614936466.jpg",
+    "source": "x",
+    "sourceId": "2136773741614936466",
+    "tags": [
+      "岛屿建造",
+      "基地建造",
+      "3D冒险"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136522866724372982",
+    "type": "game",
+    "title": "Drift Horizon Godot 低多边形黄昏漂移驾驶（threshold88）",
+    "summary": "Godot 制作的放松向黄昏驾驶游戏：与两位漂移伙伴一起找节奏过弯，霓虹城市夜景、低多边形车身和粉紫灯光，玩具感强。",
+    "url": "https://x.com/threshold88/status/2136522866724372982",
+    "imageUrl": "/covers/x-2136522866724372982.jpg",
+    "source": "x",
+    "sourceId": "2136522866724372982",
+    "tags": [
+      "Godot",
+      "低多边形",
+      "漂移"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136983478768115989",
+    "type": "game",
+    "title": "Zabun Godot 夜间攻城与夺旗占塔（ZabunStudio）",
+    "summary": "Godot 个人开发的攻城战：击败守卫后在旗杆旁等待，敌旗缓缓降下、己方旗帜升起，即可夺取瞭望塔。可单人夜袭，也在做百人规模的大规模战斗，暗夜林地氛围浓。",
+    "url": "https://x.com/ZabunStudio/status/2136983478768115989",
+    "imageUrl": "/covers/x-2136983478768115989.jpg",
+    "source": "x",
+    "sourceId": "2136983478768115989",
+    "tags": [
+      "Godot",
+      "攻城",
+      "夜间"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136590504213012708",
+    "type": "game",
+    "title": "NORTHPLOT 春季融冰：1500 块浮冰碰撞物理（northplotgame）",
+    "summary": "像素风 3D 世界 NORTHPLOT 的春季融冰：1500 块 3D 浮冰用 2D 碰撞物理和零 GC 的 Int32Array 空间哈希，与 10 个桥墩胶囊碰撞，河鸭保持 1.4 米间距，Three.js 下 60 FPS。",
+    "url": "https://x.com/northplotgame/status/2136590504213012708",
+    "imageUrl": "/covers/x-2136590504213012708.jpg",
+    "source": "x",
+    "sourceId": "2136590504213012708",
+    "tags": [
+      "Three.js",
+      "浮冰物理",
+      "像素3D"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136975741661167882",
+    "type": "game",
+    "title": "Parimia: Universe in a Nutshell 宇宙演化沙盒（LavenderSoft01）",
+    "summary": "沙盒游戏兼引擎，模拟整个宇宙：从单个细胞到文明，每个世界都有自己的故事。预告以坚果剖面里的发光细胞与星云意象呈现“宇宙装进坚果”的设定，偏上帝视角的生命与文明演化。",
+    "url": "https://x.com/LavenderSoft01/status/2136975741661167882",
+    "imageUrl": "/covers/x-2136975741661167882.jpg",
+    "source": "x",
+    "sourceId": "2136975741661167882",
+    "tags": [
+      "宇宙沙盒",
+      "文明演化",
+      "上帝视角"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2135785566080000242",
+    "type": "game",
+    "title": "Tideless 浏览器沙丘骑乘沙虫（Saisinare）",
+    "summary": "@threejs 转发的浏览器沙丘游戏：红袍旅人走在金色沙丘上，作者用 Opus 5.6 做出可以骑乘沙虫的 Dune 题材作品，发布在 itch.io（Tideless）。",
+    "url": "https://x.com/Saisinare/status/2135785566080000242",
+    "imageUrl": "/covers/x-2135785566080000242.jpg",
+    "source": "x",
+    "sourceId": "2135785566080000242",
+    "tags": [
+      "沙丘",
+      "浏览器3D",
+      "Three.js"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "steam-5639000",
+    "type": "game",
+    "title": "Frogtory 云上浮岛青蛙工厂与传送带",
+    "summary": "云端小岛上的治愈工厂游戏：让青蛙开工，睡莲叶顺着传送带滚动、坩埚冒泡，按自己的节奏经营，没有时间压力。浮岛、池塘与流水线的玩具感很强。",
+    "url": "https://store.steampowered.com/app/5639000/",
+    "imageUrl": "/covers/steam-5639000.jpg",
+    "source": "steam",
+    "sourceId": "5639000",
+    "tags": [
+      "工厂自动化",
+      "浮岛",
+      "治愈"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "steam-4720350",
+    "type": "game",
+    "title": "Ariki 太平洋群岛多人殖民地模拟",
+    "summary": "最多 10 人合作的殖民地模拟：漂到太平洋群岛，带领殖民者开垦村落，用舞蹈对决争取敌对村落，再并肩驾独木舟、靠星象航海。海岛、帆船与聚落的画面开阔。",
+    "url": "https://store.steampowered.com/app/4720350/",
+    "imageUrl": "/covers/steam-4720350.jpg",
+    "source": "steam",
+    "sourceId": "4720350",
+    "tags": [
+      "殖民地模拟",
+      "航海",
+      "合作"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "steam-5577700",
+    "type": "game",
+    "title": "Wheels Optional 下坡自制肥皂盒车物理喜剧",
+    "summary": "下坡物理喜剧：用废料拼一辆肥皂盒车，压身过跳台、点火箭推进，轮子掉了也继续冲。每前进一米赚金币解锁更离谱的零件，比如浴缸。明亮低多边形山坡与卡通角色。",
+    "url": "https://store.steampowered.com/app/5577700/",
+    "imageUrl": "/covers/steam-5577700.jpg",
+    "source": "steam",
+    "sourceId": "5577700",
+    "tags": [
+      "物理",
+      "载具拼装",
+      "低多边形"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "steam-5544570",
+    "type": "game",
+    "title": "Beast, Bumps and Kings 世代传承的中世纪村庄经营",
+    "summary": "用三对夫妇和少量金币建立中世纪村庄，跨越世代经营：村民出生、工作、结婚、衰老、死亡，玩家盖房、烤面包、挤奶，熬过冬天与瘟疫。雪地俯视村落与巨兽剪影。",
+    "url": "https://store.steampowered.com/app/5544570/",
+    "imageUrl": "/covers/steam-5544570.jpg",
+    "source": "steam",
+    "sourceId": "5544570",
+    "tags": [
+      "村庄经营",
+      "世代模拟",
+      "殖民地"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "steam-3686020",
+    "type": "game",
+    "title": "Cozy Trails 手绘步道的自然公园建造",
+    "summary": "在自己的自然公园里画出步道，沿路布置树木、服务设施与景点，看徒步者和宠物散步、赏景、抱怨厕所。治愈系公园建造，柔和手绘色调。",
+    "url": "https://store.steampowered.com/app/3686020/",
+    "imageUrl": "/covers/steam-3686020.jpg",
+    "source": "steam",
+    "sourceId": "3686020",
+    "tags": [
+      "公园建造",
+      "手绘风",
+      "治愈"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "steam-5785770",
+    "type": "game",
+    "title": "A Lot of Snow 夜间超市停车场扫雪经营",
+    "summary": "Frost Mart 停车场被雪埋住，玩家清雪、把雪烧掉换钱、解锁更大的机器，单人或合作推进。夜间雪景与霓虹招牌，轻松的进度循环。",
+    "url": "https://store.steampowered.com/app/5785770/",
+    "imageUrl": "/covers/steam-5785770.jpg",
+    "source": "steam",
+    "sourceId": "5785770",
+    "tags": [
+      "扫雪",
+      "经营",
+      "夜景"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "itch-minuano",
+    "type": "game",
+    "title": "Minuano 南里奥格兰德民俗上帝视角改造地形",
+    "summary": "受巴西南里奥格兰德州民俗启发的上帝视角策略游戏：直接改造地面，削平丘陵让村落扩张，筑土桥连到另一座岛，开坡道。风车、麦浪与巨龙剪影，手绘感强。",
+    "url": "https://othiagoleal.itch.io/minuano",
+    "imageUrl": "/covers/itch-minuano.jpg",
+    "source": "itch",
+    "sourceId": "minuano",
+    "tags": [
+      "上帝游戏",
+      "地形改造",
+      "民俗"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "itch-rising-paradise",
+    "type": "game",
+    "title": "Rising Paradise 低多边形中世纪王国建造",
+    "summary": "低多边形中世纪王国建造：在岛上选址，从市政厅和五名村民起步，把聚落养成能自给、熬过冬天并击退劫掠者的城镇。程序化地形，早期测试版 0.1.8。",
+    "url": "https://hollowbell-games.itch.io/rising-paradise",
+    "imageUrl": "/covers/itch-rising-paradise.jpg",
+    "source": "itch",
+    "sourceId": "rising-paradise",
+    "tags": [
+      "王国建造",
+      "低多边形",
+      "殖民地模拟"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "itch-critter-creek",
+    "type": "game",
+    "title": "Critter Creek Godot 低多边形复古钓鱼小镇",
+    "summary": "Godot 制作的治愈 3D 钓鱼游戏，块状复古造型：扮演獾、猫、狐狸、狗或猫头鹰，在湖、河、海钓 70 种鱼和水生生物，再去镇上消费，可单人或与朋友同乐。",
+    "url": "https://crittercreek.itch.io/critter-creek",
+    "imageUrl": "/covers/itch-critter-creek.jpg",
+    "source": "itch",
+    "sourceId": "critter-creek",
+    "tags": [
+      "Godot",
+      "低多边形",
+      "PSX复古"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "itch-mar-aberto",
+    "type": "game",
+    "title": "Mar Aberto 浏览器 3D 帆船与海况模拟",
+    "summary": "浏览器 3D 船只模拟：六种船、热带群岛和会变脸色的海。可以骑摩托艇冲浪尖、贴水划桨，或驾驶装满火炮的海盗船横渡海湾。帆船与海面光照有绘画感。",
+    "url": "https://rodrigobarreto.itch.io/mar-aberto",
+    "imageUrl": "/covers/itch-mar-aberto.jpg",
+    "source": "itch",
+    "sourceId": "mar-aberto",
+    "tags": [
+      "航海",
+      "海洋",
+      "浏览器3D"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2130373098046472393",
+    "type": "shader",
+    "title": "像素瀑布分层水体：泡沫、水雾、彩虹与倒影（AndrewMellly）（X 收藏）",
+    "summary": "【X 收藏】@ArborGame 转发的 @AndrewMellly 像素水体对比：同一场景只改水，右侧分层水体加入泡沫、水花、水雾、彩虹、涟漪、倒影、漂叶等十余层，左侧基础水面则显得平面。",
+    "url": "https://x.com/AndrewMellly/status/2130373098046472393",
+    "imageUrl": "/covers/x-2130373098046472393.jpg",
+    "source": "x",
+    "sourceId": "2130373098046472393",
+    "tags": [
+      "像素水体",
+      "瀑布",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136978304649556085",
+    "type": "shader",
+    "title": "Three.js 纯代码桌面微缩阿尔卑斯滑雪场（TraffAlex）",
+    "summary": "把一整座阿尔卑斯滑雪场切下来放在桌面上：200 多名滑雪者、3 条缆车、村庄和火车，白天过渡到夜晚再放烟花。不用 3D 模型、不用视频，全部由代码在浏览器里用 Three.js 实时运行。",
+    "url": "https://x.com/TraffAlex/status/2136978304649556085",
+    "imageUrl": "/covers/x-2136978304649556085.jpg",
+    "source": "x",
+    "sourceId": "2136978304649556085",
+    "tags": [
+      "Three.js",
+      "程序化",
+      "微缩场景"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136959243353804949",
+    "type": "shader",
+    "title": "霓虹流体着色器分叉与优化（BentwireVR）",
+    "summary": "作者 fork 并优化了一款流体着色器后公开发布：黑底上青绿、黄、粉、蓝的流体团块互相卷动，色彩饱和，适合当作交互流体背景。",
+    "url": "https://x.com/BentwireVR/status/2136959243353804949",
+    "imageUrl": "/covers/x-2136959243353804949.jpg",
+    "source": "x",
+    "sourceId": "2136959243353804949",
+    "tags": [
+      "流体",
+      "着色器",
+      "霓虹"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136952399554310248",
+    "type": "shader",
+    "title": "浮萍水面 Shader 环境 WIP（Joefy200）",
+    "summary": "环境场景更新，包含进行中的浮萍水面着色器：木栈道旁的水面铺着一层绿色浮萍，岸边有纸箱，作者说还要继续调整。",
+    "url": "https://x.com/Joefy200/status/2136952399554310248",
+    "imageUrl": "/covers/x-2136952399554310248.jpg",
+    "source": "x",
+    "sourceId": "2136952399554310248",
+    "tags": [
+      "水面",
+      "浮萍",
+      "环境"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136886386733035932",
+    "type": "shader",
+    "title": "Unity URP Frutiger Aero 玻璃岛屿（HexglowFX）",
+    "summary": "Frutiger Aero 风格小岛巡览：光泽玻璃建筑、清澈水面和 2007 年感觉的天空，全部在 Unity URP 中用自写着色器完成。",
+    "url": "https://x.com/HexglowFX/status/2136886386733035932",
+    "imageUrl": "/covers/x-2136886386733035932.jpg",
+    "source": "x",
+    "sourceId": "2136886386733035932",
+    "tags": [
+      "Unity",
+      "玻璃",
+      "风格化"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136795505153790096",
+    "type": "shader",
+    "title": "Water Shader Lab：Three.js 写实水体交互拆解（hakimieiqbal）",
+    "summary": "免费交互工具 Water Shader Lab，用 Three.js 展示游戏写实水体着色器如何工作，可以逐项调节参数观察效果，而不是反复让 AI 改提示词。",
+    "url": "https://x.com/hakimieiqbal/status/2136795505153790096",
+    "imageUrl": "/covers/x-2136795505153790096.jpg",
+    "source": "x",
+    "sourceId": "2136795505153790096",
+    "tags": [
+      "水体",
+      "Three.js",
+      "交互工具"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136960261344956593",
+    "type": "shader",
+    "title": "同一水体 Shader 参数切换 7 种画风（BeyondTheBoxCN）",
+    "summary": "基于 @wobsobby 的水体 Shader，底层不改，只调参数就得到 7 种画风：卡通三渲二、像素风、赛博合成波、熔岩等，并公开 Three.js / GLSL 实验仓库。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2136960261344956593",
+    "imageUrl": "/covers/x-2136960261344956593.jpg",
+    "source": "x",
+    "sourceId": "2136960261344956593",
+    "tags": [
+      "水体",
+      "风格化",
+      "Three.js"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136956139443196411",
+    "type": "shader",
+    "title": "WebGPU + WGSL 岩石内部发光实验（LuisBizarro）",
+    "summary": "WebGPU 与 WGSL 岩石实验：黑色背景中一块岩石裂开，内部透出蓝色晶体般的光，作者用来展示 WebGPU 还能挖出的表现空间。",
+    "url": "https://x.com/LuisBizarro/status/2136956139443196411",
+    "imageUrl": "/covers/x-2136956139443196411.jpg",
+    "source": "x",
+    "sourceId": "2136956139443196411",
+    "tags": [
+      "WebGPU",
+      "WGSL",
+      "岩石"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136913556767420923",
+    "type": "shader",
+    "title": "Rust + WGSL 程序化森林、水、火与天空（Christi4193340）",
+    "summary": "单人项目，用 Rust 和 WGSL 基于 wgpu 编写：树、水、火、天空和声音全部由计算生成，程序约 30 MB，Windows Demo 放在 GitHub。画面包含林间光柱、燃烧的树林、帆船与海面落日。",
+    "url": "https://x.com/Christi4193340/status/2136913556767420923",
+    "imageUrl": "/covers/x-2136913556767420923.jpg",
+    "source": "x",
+    "sourceId": "2136913556767420923",
+    "tags": [
+      "wgpu",
+      "程序化",
+      "火与水"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136817761808678970",
+    "type": "shader",
+    "title": "Three.js meshlet 音乐响应环境与自定义光线追踪水面（HialStann）",
+    "summary": "用 Three.js meshlet 做音乐响应环境，实时跑数亿三角形，自写快速光线追踪，并改编 @wobsobby 的水体。画面是蓝色发光网格铺成的通道。",
+    "url": "https://x.com/HialStann/status/2136817761808678970",
+    "imageUrl": "/covers/x-2136817761808678970.jpg",
+    "source": "x",
+    "sourceId": "2136817761808678970",
+    "tags": [
+      "Three.js",
+      "meshlet",
+      "光线追踪"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136909332952367534",
+    "type": "shader",
+    "title": "程序化阿尔卑斯河谷村落：河流求解与无贴图生成（Shat_o0）",
+    "summary": "从一张照片出发，用脚本程序化生成阿尔卑斯河谷村落：河流求解、无照片贴图、无下载模型。俯视可见河道、桥梁与两岸屋舍。",
+    "url": "https://x.com/Shat_o0/status/2136909332952367534",
+    "imageUrl": "/covers/x-2136909332952367534.jpg",
+    "source": "x",
+    "sourceId": "2136909332952367534",
+    "tags": [
+      "程序化生成",
+      "河流",
+      "村落"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136869651946602813",
+    "type": "shader",
+    "title": "Godot 光线步进极光（Miskatonic Studio，jettelly）",
+    "summary": "@jettelly 展示 Miskatonic Studio 在 Godot 中用光线步进做出的绿色极光：光幕在夜空中垂落、流动。",
+    "url": "https://x.com/jettelly/status/2136869651946602813",
+    "imageUrl": "/covers/x-2136869651946602813.jpg",
+    "source": "x",
+    "sourceId": "2136869651946602813",
+    "tags": [
+      "Godot",
+      "光线步进",
+      "极光"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136748865764164030",
+    "type": "shader",
+    "title": "Unity 水面涟漪模拟移植到 Godot（Crigz，jettelly）",
+    "summary": "原本是 Unity 着色器的水面涟漪，由 Crigz 移植到 Godot：白色水槽中落下一滴，激起同心波纹。",
+    "url": "https://x.com/jettelly/status/2136748865764164030",
+    "imageUrl": "/covers/x-2136748865764164030.jpg",
+    "source": "x",
+    "sourceId": "2136748865764164030",
+    "tags": [
+      "Godot",
+      "水面涟漪",
+      "模拟"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136922499325575443",
+    "type": "shader",
+    "title": "Godot 曲线电弧着色器（jettelly）",
+    "summary": "一条简单曲线在 Godot 里变成电弧：灰色背景上橙黄色的闪电沿曲线扭动分叉。",
+    "url": "https://x.com/jettelly/status/2136922499325575443",
+    "imageUrl": "/covers/x-2136922499325575443.jpg",
+    "source": "x",
+    "sourceId": "2136922499325575443",
+    "tags": [
+      "Godot",
+      "电弧",
+      "着色器"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136963992031723531",
+    "type": "shader",
+    "title": "浏览器 Three.js 场景 7500 万棵树（theshanergy）",
+    "summary": "@threejs 转发：浏览器里的 Three.js 场景放下 7500 万棵树，整体不到 30MB。画面是层层叠叠的针叶树冠。",
+    "url": "https://x.com/theshanergy/status/2136963992031723531",
+    "imageUrl": "/covers/x-2136963992031723531.jpg",
+    "source": "x",
+    "sourceId": "2136963992031723531",
+    "tags": [
+      "Three.js",
+      "植被",
+      "大规模实例"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136788302133170193",
+    "type": "shader",
+    "title": "Last Xmas 冰封未来的小机器人送礼（christmasxp / makio64）",
+    "summary": "圣诞倒数第 24 天：平安夜一切停摆，小机器人在 makio64 打造的冰封未来里送出最后一份礼物。蓝色像素风场景、发光拱门与雪夜氛围。",
+    "url": "https://x.com/christmasxp/status/2136788302133170193",
+    "imageUrl": "/covers/x-2136788302133170193.jpg",
+    "source": "x",
+    "sourceId": "2136788302133170193",
+    "tags": [
+      "像素风3D",
+      "雪景",
+      "Three.js"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136483043653410997",
+    "type": "shader",
+    "title": "Three.js 浏览器实时海啸冲击城市（ZazaGDev）",
+    "summary": "不是实拍也不是 Blender：用 Three.js 在浏览器里实时模拟海啸冲击城市，可交互、自由镜头、暂停继续，带声音。俯视密集屋顶与街区间的水面。",
+    "url": "https://x.com/ZazaGDev/status/2136483043653410997",
+    "imageUrl": "/covers/x-2136483043653410997.jpg",
+    "source": "x",
+    "sourceId": "2136483043653410997",
+    "tags": [
+      "Three.js",
+      "海啸",
+      "流体模拟"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136875351380824183",
+    "type": "shader",
+    "title": "风格化冰面与雪地角色渲染（netherglaive）",
+    "summary": "@netherglaive 展示冰面效果：雪地里的小角色站在泛蓝的冰面上，周围是冬季植被，作者说对冰的效果比较满意。",
+    "url": "https://x.com/netherglaive/status/2136875351380824183",
+    "imageUrl": "/covers/x-2136875351380824183.jpg",
+    "source": "x",
+    "sourceId": "2136875351380824183",
+    "tags": [
+      "冰面",
+      "风格化",
+      "冬季"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136927932400775349",
+    "type": "shader",
+    "title": "Godot 合成器效果实现旷野之息式辉光（ad_astra_saturn）",
+    "summary": "免费教程：用 Godot compositor effects 做塞尔达旷野之息 / 王国之泪式的辉光。林克造型角色周围漂浮着橙色与白色光球。",
+    "url": "https://x.com/ad_astra_saturn/status/2136927932400775349",
+    "imageUrl": "/covers/x-2136927932400775349.jpg",
+    "source": "x",
+    "sourceId": "2136927932400775349",
+    "tags": [
+      "Godot",
+      "辉光",
+      "风格化"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
+    "id": "x-2136869042736574763",
+    "type": "shader",
+    "title": "暗黑哥特林间的风格化像素渲染实验（JanOrszulik）",
+    "summary": "做了六年风格化像素渲染的作者，花一个下午试验现在的技术能做到什么：月光下的哥特林地、枯树、石径与紫色光点，暗调体积氛围。",
+    "url": "https://x.com/JanOrszulik/status/2136869042736574763",
+    "imageUrl": "/covers/x-2136869042736574763.jpg",
+    "source": "x",
+    "sourceId": "2136869042736574763",
+    "tags": [
+      "风格化像素",
+      "哥特",
+      "渲染实验"
+    ],
+    "collectedAt": "2026-12-27"
+  },
+  {
     "id": "x-2130569478606098483",
     "type": "inspiration",
     "title": "FreddyPixelart 俯视像素地牢深渊与木桥地形图块（Booooooomstick）",
