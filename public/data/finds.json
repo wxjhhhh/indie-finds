@@ -1,5 +1,705 @@
 [
   {
+    "id": "itch-godboyhappy-hexfall-hex-strategy-map-tileset",
+    "type": "inspiration",
+    "title": "HEXFALL 六边形策略地图像素图块",
+    "summary": "六边形草地、山地、森林与路径拼成上帝视角战略地图，地形分区和行军路线一眼可读。",
+    "url": "https://godboyhappy.itch.io/hexfall-hex-strategy-map-tileset",
+    "imageUrl": "/covers/itch-godboyhappy-hexfall-hex-strategy-map-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-godboyhappy-hexfall-hex-strategy-map-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-friedspin-pixel-hex-strategy-tiles",
+    "type": "inspiration",
+    "title": "Pixel Hex Strategy Tiles 六边形策略像素地形",
+    "summary": "六边形草地、沙地、山地与河流道路并排展示，适合 4X 战略地图的地形拼接参考。",
+    "url": "https://friedspin.itch.io/pixel-hex-strategy-tiles",
+    "imageUrl": "/covers/itch-friedspin-pixel-hex-strategy-tiles.jpg",
+    "source": "itch",
+    "sourceId": "itch-friedspin-pixel-hex-strategy-tiles",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-atlaschief-hex-terrain-series",
+    "type": "inspiration",
+    "title": "Hex Terrain Series 六边形战略地图套件",
+    "summary": "六边形山地、河流、道路与城镇标记组成完整战略地图，单位棋子让阵营关系清楚。",
+    "url": "https://atlaschief.itch.io/hex-terrain-series",
+    "imageUrl": "/covers/itch-atlaschief-hex-terrain-series.jpg",
+    "source": "itch",
+    "sourceId": "itch-atlaschief-hex-terrain-series",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-studio-garrigue-la-petite-tile-maps",
+    "type": "inspiration",
+    "title": "La petite tile 六边形世界地图",
+    "summary": "柔和色块的六边形大陆、森林、雪原与海岸连成一张手绘感世界地图，适合上帝视角大地图。",
+    "url": "https://studio-garrigue.itch.io/la-petite-tile-maps",
+    "imageUrl": "/covers/itch-studio-garrigue-la-petite-tile-maps.jpg",
+    "source": "itch",
+    "sourceId": "itch-studio-garrigue-la-petite-tile-maps",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-tinkerer0-cozy-village-scenery",
+    "type": "inspiration",
+    "title": "Cozy Village 舒适村庄 16×16 俯视地形",
+    "summary": "四季村庄地面、小路与屋舍并置，暖色与冷色季节对照清楚，适合轻松俯视村落地图。",
+    "url": "https://tinkerer0.itch.io/cozy-village-scenery",
+    "imageUrl": "/covers/itch-tinkerer0-cozy-village-scenery.jpg",
+    "source": "itch",
+    "sourceId": "itch-tinkerer0-cozy-village-scenery",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-visiospectra786-voxel-forest-nature-pack",
+    "type": "inspiration",
+    "title": "Voxel Forest Nature Pack 体素森林自然场景",
+    "summary": "体素树木、灌木与林间空地组成一座小岛森林，低分辨率 3D 地形层次清楚。",
+    "url": "https://visiospectra786.itch.io/voxel-forest-nature-pack",
+    "imageUrl": "/covers/itch-visiospectra786-voxel-forest-nature-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-visiospectra786-voxel-forest-nature-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-visiospectra786-voxel-winter-forest-pack",
+    "type": "inspiration",
+    "title": "Voxel Winter Forest Pack 体素冬季森林",
+    "summary": "积雪体素松树与小屋构成冬季林地，冷白雪色和暖色屋顶形成对比。",
+    "url": "https://visiospectra786.itch.io/voxel-winter-forest-pack",
+    "imageUrl": "/covers/itch-visiospectra786-voxel-winter-forest-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-visiospectra786-voxel-winter-forest-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-oatmilkbuilds-voxel-nature-kit-220-3d-models-in-4-seasons-glb-obj-vox",
+    "type": "inspiration",
+    "title": "Voxel Nature Kit 体素自然地形套件",
+    "summary": "四季体素树木、池塘与草地围成圆形自然岛，适合上帝视角自然地形参考。",
+    "url": "https://oatmilkbuilds.itch.io/voxel-nature-kit-220-3d-models-in-4-seasons-glb-obj-vox",
+    "imageUrl": "/covers/itch-oatmilkbuilds-voxel-nature-kit-220-3d-models-in-4-seasons-glb-obj-vox.jpg",
+    "source": "itch",
+    "sourceId": "itch-oatmilkbuilds-voxel-nature-kit-220-3d-models-in-4-seasons-glb-obj-vox",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-friedspin-isometric-pixel-tiles-32x32",
+    "type": "inspiration",
+    "title": "Isometric Pixel Tiles 等距像素方块地形",
+    "summary": "像素纹理方块堆成等距小岛，草地、沙岸与水面分层，是像素化 3D 地形的直接参考。",
+    "url": "https://friedspin.itch.io/isometric-pixel-tiles-32x32",
+    "imageUrl": "/covers/itch-friedspin-isometric-pixel-tiles-32x32.jpg",
+    "source": "itch",
+    "sourceId": "itch-friedspin-isometric-pixel-tiles-32x32",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-yairtalmy-blocky-rocks-and-nature",
+    "type": "inspiration",
+    "title": "Blocky Rocks & Nature 方块岩石与自然道具",
+    "summary": "方块岩石、水晶与蘑菇组成低分辨率自然景物，色彩明快，适合体素地形点缀。",
+    "url": "https://yairtalmy.itch.io/blocky-rocks-and-nature",
+    "imageUrl": "/covers/itch-yairtalmy-blocky-rocks-and-nature.jpg",
+    "source": "itch",
+    "sourceId": "itch-yairtalmy-blocky-rocks-and-nature",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-spriteforgestudio-hearthwood-cozy-farmers-villagers-townsfolk",
+    "type": "inspiration",
+    "title": "Hearthwood 舒适农夫与村民像素角色",
+    "summary": "农夫与村民沿村庄小路排开，16×16 角色轮廓清楚，暖色乡村氛围适合生活模拟。",
+    "url": "https://spriteforgestudio.itch.io/hearthwood-cozy-farmers-villagers-townsfolk",
+    "imageUrl": "/covers/itch-spriteforgestudio-hearthwood-cozy-farmers-villagers-townsfolk.jpg",
+    "source": "itch",
+    "sourceId": "itch-spriteforgestudio-hearthwood-cozy-farmers-villagers-townsfolk",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-nogitsunegurl-cobblewick-townsfolk",
+    "type": "inspiration",
+    "title": "Cobblewick Townsfolk 舒适奇幻村庄角色",
+    "summary": "紫框中的村民角色造型简洁，服装色块区分身份，适合村庄 NPC 参考。",
+    "url": "https://nogitsunegurl.itch.io/cobblewick-townsfolk",
+    "imageUrl": "/covers/itch-nogitsunegurl-cobblewick-townsfolk.jpg",
+    "source": "itch",
+    "sourceId": "itch-nogitsunegurl-cobblewick-townsfolk",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-cuic5772-field-friends-64-animated-pixel-villagers",
+    "type": "inspiration",
+    "title": "Field Friends 64 个动画像素村民",
+    "summary": "多职业村民以待机姿态排列，服饰差异清楚，适合俯视村庄人群。",
+    "url": "https://cuic5772.itch.io/field-friends-64-animated-pixel-villagers",
+    "imageUrl": "/covers/itch-cuic5772-field-friends-64-animated-pixel-villagers.jpg",
+    "source": "itch",
+    "sourceId": "itch-cuic5772-field-friends-64-animated-pixel-villagers",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-dncstudio-the-living-world",
+    "type": "inspiration",
+    "title": "The Living World 40 个动画像素 NPC 与肖像",
+    "summary": "多方向 NPC 成套展示，角色身份和造型差异都容易辨认。",
+    "url": "https://dncstudio.itch.io/the-living-world",
+    "imageUrl": "/covers/itch-dncstudio-the-living-world.jpg",
+    "source": "itch",
+    "sourceId": "itch-dncstudio-the-living-world",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-danilveliky-topdown-pixel-rpg-characters",
+    "type": "inspiration",
+    "title": "Top-Down Pixel RPG 俯视角色精灵",
+    "summary": "骑士、法师、商人等俯视角色按职业排列，适合 RPG 队伍与职业设计。",
+    "url": "https://danilveliky.itch.io/topdown-pixel-rpg-characters",
+    "imageUrl": "/covers/itch-danilveliky-topdown-pixel-rpg-characters.jpg",
+    "source": "itch",
+    "sourceId": "itch-danilveliky-topdown-pixel-rpg-characters",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-mutterpixel-studio-chinese-temple-gardens-top-down-pixel-art-pack",
+    "type": "inspiration",
+    "title": "Chinese Temple & Gardens 中式寺庙与园林俯视像素建筑",
+    "summary": "绿瓦寺庙、石阶与园林树木构成完整院落，建筑轴线和庭院层次清楚。",
+    "url": "https://mutterpixel-studio.itch.io/chinese-temple-gardens-top-down-pixel-art-pack",
+    "imageUrl": "/covers/itch-mutterpixel-studio-chinese-temple-gardens-top-down-pixel-art-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-mutterpixel-studio-chinese-temple-gardens-top-down-pixel-art-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-pocketharbor-drizzle-quay",
+    "type": "inspiration",
+    "title": "Drizzle Quay 雨港小镇与商店像素图块",
+    "summary": "港口街屋、码头与店铺组成俯视港镇，建筑立面和临水布局适合城镇地图。",
+    "url": "https://pocketharbor.itch.io/drizzle-quay",
+    "imageUrl": "/covers/itch-pocketharbor-drizzle-quay.jpg",
+    "source": "itch",
+    "sourceId": "itch-pocketharbor-drizzle-quay",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-jye9-hi-bit-isometric-village-64px-medieval-town-summer-winter-292-sprites",
+    "type": "inspiration",
+    "title": "Hi-Bit Isometric Village 高像素等距中世纪村庄",
+    "summary": "等距木屋以夏日与雪顶两季对照展示，中世纪村舍体块和材质清楚。",
+    "url": "https://jye9.itch.io/hi-bit-isometric-village-64px-medieval-town-summer-winter-292-sprites",
+    "imageUrl": "/covers/itch-jye9-hi-bit-isometric-village-64px-medieval-town-summer-winter-292-sprites.jpg",
+    "source": "itch",
+    "sourceId": "itch-jye9-hi-bit-isometric-village-64px-medieval-town-summer-winter-292-sprites",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-pixelsonultra-crownkeep-castle-construction-siege-tileset",
+    "type": "inspiration",
+    "title": "Crownkeep 城堡建造与攻城像素图块",
+    "summary": "城堡、城墙、塔楼与攻城器械铺成策略场景，适合中世纪建造与战争地图。",
+    "url": "https://pixelsonultra.itch.io/crownkeep-castle-construction-siege-tileset",
+    "imageUrl": "/covers/itch-pixelsonultra-crownkeep-castle-construction-siege-tileset.jpg",
+    "source": "itch",
+    "sourceId": "itch-pixelsonultra-crownkeep-castle-construction-siege-tileset",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-kosonm-old-realm-village-buildings-vol-1",
+    "type": "inspiration",
+    "title": "Old Realm Village Buildings 旧王国村庄建筑",
+    "summary": "风车、木屋与蘑菇屋等村庄建筑并排展示，造型鲜明且像素结构清楚。",
+    "url": "https://kosonm.itch.io/old-realm-village-buildings-vol-1",
+    "imageUrl": "/covers/itch-kosonm-old-realm-village-buildings-vol-1.jpg",
+    "source": "itch",
+    "sourceId": "itch-kosonm-old-realm-village-buildings-vol-1",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-cozyvoxelworks-floating-potion-shop",
+    "type": "inspiration",
+    "title": "Floating Potion Shop 浮空药水店体素建筑",
+    "summary": "紫色尖顶药水店坐落在浮空岛上，体素建筑与周边道具层次丰富。",
+    "url": "https://cozyvoxelworks.itch.io/floating-potion-shop",
+    "imageUrl": "/covers/itch-cozyvoxelworks-floating-potion-shop.jpg",
+    "source": "itch",
+    "sourceId": "itch-cozyvoxelworks-floating-potion-shop",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-cozyvoxelworks-smugglers-cottage",
+    "type": "inspiration",
+    "title": "Smuggler's Cottage 走私者小屋体素建筑",
+    "summary": "木构小屋、码头与小船组成临水体素场景，建筑结构可读。",
+    "url": "https://cozyvoxelworks.itch.io/smugglers-cottage",
+    "imageUrl": "/covers/itch-cozyvoxelworks-smugglers-cottage.jpg",
+    "source": "itch",
+    "sourceId": "itch-cozyvoxelworks-smugglers-cottage",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-cozyvoxelworks-old-observatory",
+    "type": "inspiration",
+    "title": "Old Observatory 旧天文台体素建筑",
+    "summary": "圆顶天文台与附属小屋立在小岛上，体素体块和屋顶轮廓清楚。",
+    "url": "https://cozyvoxelworks.itch.io/old-observatory",
+    "imageUrl": "/covers/itch-cozyvoxelworks-old-observatory.jpg",
+    "source": "itch",
+    "sourceId": "itch-cozyvoxelworks-old-observatory",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-oatmilkbuilds-voxel-medieval-village-201-3d-models-modular-kit-glb-obj-vox",
+    "type": "inspiration",
+    "title": "Voxel Medieval Village 体素中世纪村庄",
+    "summary": "红顶木屋、石屋与市集摊位组成中世纪村落，适合上帝视角村庄搭建。",
+    "url": "https://oatmilkbuilds.itch.io/voxel-medieval-village-201-3d-models-modular-kit-glb-obj-vox",
+    "imageUrl": "/covers/itch-oatmilkbuilds-voxel-medieval-village-201-3d-models-modular-kit-glb-obj-vox.jpg",
+    "source": "itch",
+    "sourceId": "itch-oatmilkbuilds-voxel-medieval-village-201-3d-models-modular-kit-glb-obj-vox",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-mrquentin-cauldron-and-cork",
+    "type": "inspiration",
+    "title": "Cauldron & Cork 体素炼金术士商店",
+    "summary": "剖开的炼金商店室内摆满书架、坩埚与货架，体素室内建筑细节丰富。",
+    "url": "https://mrquentin.itch.io/cauldron-and-cork",
+    "imageUrl": "/covers/itch-mrquentin-cauldron-and-cork.jpg",
+    "source": "itch",
+    "sourceId": "itch-mrquentin-cauldron-and-cork",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-ratepuffin-cozy-minimal-pixel-ui-kit",
+    "type": "inspiration",
+    "title": "Cozy Minimal Pixel UI 舒适极简像素界面",
+    "summary": "深蓝底上的浅色面板、柔和按钮与状态条干净克制，接近轻现代像素界面。",
+    "url": "https://ratepuffin.itch.io/cozy-minimal-pixel-ui-kit",
+    "imageUrl": "/covers/itch-ratepuffin-cozy-minimal-pixel-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-ratepuffin-cozy-minimal-pixel-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-genmadejams-desktop-days-pixel-ui-pack",
+    "type": "inspiration",
+    "title": "Desktop Days 桌面窗口风像素 UI",
+    "summary": "浅色窗口、柔蓝标题栏与彩色进度条像桌面应用，适合轻量菜单参考。",
+    "url": "https://genmadejams.itch.io/desktop-days-pixel-ui-pack",
+    "imageUrl": "/covers/itch-genmadejams-desktop-days-pixel-ui-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-genmadejams-desktop-days-pixel-ui-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-patchthefennec-soft-stitch-pixel-ui-free-sample",
+    "type": "inspiration",
+    "title": "Soft Stitch 缝线风像素 UI",
+    "summary": "蓝色缝线面板、滑条与开关排列整齐，柔和蓝色适合设置界面。",
+    "url": "https://patchthefennec.itch.io/soft-stitch-pixel-ui-free-sample",
+    "imageUrl": "/covers/itch-patchthefennec-soft-stitch-pixel-ui-free-sample.jpg",
+    "source": "itch",
+    "sourceId": "itch-patchthefennec-soft-stitch-pixel-ui-free-sample",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-jade-forge-studio-cozy-harvest-pixel-farming-kit",
+    "type": "inspiration",
+    "title": "Cozy Harvest 舒适收获经营像素 UI",
+    "summary": "羊皮纸色面板展示作物、农具与日期，暖沙色经营界面层次清楚。",
+    "url": "https://jade-forge-studio.itch.io/cozy-harvest-pixel-farming-kit",
+    "imageUrl": "/covers/itch-jade-forge-studio-cozy-harvest-pixel-farming-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-jade-forge-studio-cozy-harvest-pixel-farming-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-eno-m-hearthui",
+    "type": "inspiration",
+    "title": "HearthUI 壁炉舒适像素 UI",
+    "summary": "壁炉场景旁的木质按钮与对话条温暖柔和，适合舒适 RPG 菜单。",
+    "url": "https://eno-m.itch.io/hearthui",
+    "imageUrl": "/covers/itch-eno-m-hearthui.jpg",
+    "source": "itch",
+    "sourceId": "itch-eno-m-hearthui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-focusdesklabs-hearthwood-cozy-rpg-ui-kit",
+    "type": "inspiration",
+    "title": "Hearthwood RPG UI 舒适 RPG 像素界面",
+    "summary": "彩色菜单按钮、状态条与物品栏叠在村庄背景上，界面分区清楚。",
+    "url": "https://focusdesklabs.itch.io/hearthwood-cozy-rpg-ui-kit",
+    "imageUrl": "/covers/itch-focusdesklabs-hearthwood-cozy-rpg-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-focusdesklabs-hearthwood-cozy-rpg-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-dandawn-lantern-ledger-alchemy-ui",
+    "type": "inspiration",
+    "title": "Lantern Ledger 灯笼账本炼金背包 UI",
+    "summary": "深蓝底上的物品格与属性条排列整齐，适合背包与图鉴界面。",
+    "url": "https://dandawn.itch.io/lantern-ledger-alchemy-ui",
+    "imageUrl": "/covers/itch-dandawn-lantern-ledger-alchemy-ui.jpg",
+    "source": "itch",
+    "sourceId": "itch-dandawn-lantern-ledger-alchemy-ui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-mberk-chronicle-rpg-ui-pack-16x16-pixel-art-hud-9-slice-panels-48-icons-4-themes",
+    "type": "inspiration",
+    "title": "Chronicle RPG UI 编年史 RPG 像素界面",
+    "summary": "物品栏、生命魔力条与按钮组成完整 HUD，面板边框和状态反馈清楚。",
+    "url": "https://mberk.itch.io/chronicle-rpg-ui-pack-16x16-pixel-art-hud-9-slice-panels-48-icons-4-themes",
+    "imageUrl": "/covers/itch-mberk-chronicle-rpg-ui-pack-16x16-pixel-art-hud-9-slice-panels-48-icons-4-themes.jpg",
+    "source": "itch",
+    "sourceId": "itch-mberk-chronicle-rpg-ui-pack-16x16-pixel-art-hud-9-slice-panels-48-icons-4-themes",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-luizcesarjr-cozy-alchemy-shop",
+    "type": "inspiration",
+    "title": "Cozy Alchemy Shop 舒适炼金商店像素图标与界面",
+    "summary": "紫色面板上的药水与材料图标排列整齐，适合商店与背包格子。",
+    "url": "https://luizcesarjr.itch.io/cozy-alchemy-shop",
+    "imageUrl": "/covers/itch-luizcesarjr-cozy-alchemy-shop.jpg",
+    "source": "itch",
+    "sourceId": "itch-luizcesarjr-cozy-alchemy-shop",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-okajilab-retro-jrpg-ui-overlays",
+    "type": "inspiration",
+    "title": "Retro JRPG Dialogue 复古 JRPG 对话框",
+    "summary": "蓝色对话框、等级提升提示与状态条还原经典 JRPG 对话界面。",
+    "url": "https://okajilab.itch.io/retro-jrpg-ui-overlays",
+    "imageUrl": "/covers/itch-okajilab-retro-jrpg-ui-overlays.jpg",
+    "source": "itch",
+    "sourceId": "itch-okajilab-retro-jrpg-ui-overlays",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-28",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "itch-landborn",
     "type": "game",
     "title": "Landborn 六边形地块卡牌聚落与大寒冬",
