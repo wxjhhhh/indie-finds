@@ -1,5 +1,662 @@
 [
   {
+    "id": "itch-landborn",
+    "type": "game",
+    "title": "Landborn 六边形地块卡牌聚落与大寒冬",
+    "summary": "用卡牌在六边形地块上扩建聚落：抽牌放置地形与建筑，发展人口，并在“大寒冬”到来前做好准备。俯视六边形岛屿、秋色树林与山脉，带轻度肉鸽构筑。",
+    "url": "https://wik304.itch.io/landborn",
+    "imageUrl": "/covers/itch-landborn.jpg",
+    "source": "itch",
+    "sourceId": "landborn",
+    "tags": [
+      "六边形",
+      "卡牌构筑",
+      "聚落建造"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-claylings",
+    "type": "game",
+    "title": "Claylings Unity 空中浮岛上的平静殖民地建造",
+    "summary": "Unity 制作的轻松殖民地建造：黏土小人在漂浮于天空的岛屿上伐木、采石、盖屋，慢慢把浮岛经营成小聚落。低多边形浮岛、层叠绿地与柔和光照。",
+    "url": "https://tabbycow.itch.io/claylings-game",
+    "imageUrl": "/covers/itch-claylings.jpg",
+    "source": "itch",
+    "sourceId": "claylings-game",
+    "tags": [
+      "殖民地模拟",
+      "浮岛",
+      "Unity"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-valewright",
+    "type": "game",
+    "title": "Valewright Godot 木桁架村庄、产业链与鲜活村民",
+    "summary": "Godot 制作的德语建造策略早期试玩：木桁架小屋沿河铺开，村民按产业链搬运货物，从村庄经营到统治一方。俯视河谷、红瓦屋顶与农田，聚落有生活气息。",
+    "url": "https://odenforge.itch.io/valewright",
+    "imageUrl": "/covers/itch-valewright.jpg",
+    "source": "itch",
+    "sourceId": "valewright",
+    "tags": [
+      "Godot",
+      "殖民地模拟",
+      "产业链"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-crown-of-vines",
+    "type": "game",
+    "title": "Crown of Vines 意大利葡萄酒庄园建造",
+    "summary": "经营一座意大利葡萄酒庄园：从两片葡萄园起步，扩建酒窖、庭院，直到在葡萄藤间盖起旅馆。俯视托斯卡纳式庄园、泳池与成排葡萄藤，暖色阳光。",
+    "url": "https://ternwickstudio.itch.io/crown-of-vines-free",
+    "imageUrl": "/covers/itch-crown-of-vines.jpg",
+    "source": "itch",
+    "sourceId": "crown-of-vines-free",
+    "tags": [
+      "庄园建造",
+      "经营",
+      "意大利"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-appledell",
+    "type": "game",
+    "title": "Appledell 低多边形治愈农场到村庄",
+    "summary": "治愈系 3D 农场游戏：收获、烘焙、送货，把一座旧农场慢慢发展成整个村庄。低多边形农田、小火车与红顶农舍，色彩明快。",
+    "url": "https://jope-nyau.itch.io/appledell",
+    "imageUrl": "/covers/itch-appledell.jpg",
+    "source": "itch",
+    "sourceId": "appledell",
+    "tags": [
+      "低多边形",
+      "农场",
+      "村庄建造"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-whale-city",
+    "type": "game",
+    "title": "Whale City 洪水后在鲸鱼背上建城",
+    "summary": "泰语 3D 城市建造：洪水过后救出猫咪，在一头巨鲸背上搭建小镇。蓝鲸浮在海面，背上是彩色小屋、风车与码头，童话感强。",
+    "url": "https://nickvirgofx-dev.itch.io/whale-city",
+    "imageUrl": "/covers/itch-whale-city.jpg",
+    "source": "itch",
+    "sourceId": "whale-city",
+    "tags": [
+      "城市建造",
+      "鲸鱼",
+      "童话风"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-rival-shores",
+    "type": "game",
+    "title": "Rival Shores Unity 热带岛屿海滩度假村经营",
+    "summary": "Unity 制作的 3D 度假村经营：在热带岛屿上搭建海滩度假村，客人各有脾气。木栈道小屋伸向碧蓝海水，棕榈与沙滩色彩饱和。",
+    "url": "https://akx10.itch.io/rival-shores",
+    "imageUrl": "/covers/itch-rival-shores.jpg",
+    "source": "itch",
+    "sourceId": "rival-shores",
+    "tags": [
+      "度假村经营",
+      "热带岛屿",
+      "Unity"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-lundii",
+    "type": "game",
+    "title": "Lundii 水彩墨线画风的切叶蚁殖民地",
+    "summary": "化身布宜诺斯艾利斯花园里的一只切叶蚁，体验蚁群生活。画面用水彩与墨线绘制，泥土、草叶和蚂蚁都带手绘质感，偏教育向殖民地模拟。",
+    "url": "https://sfgamesarg.itch.io/lundii",
+    "imageUrl": "/covers/itch-lundii.jpg",
+    "source": "itch",
+    "sourceId": "lundii",
+    "tags": [
+      "殖民地模拟",
+      "水彩手绘",
+      "蚂蚁"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-windward-bastion",
+    "type": "game",
+    "title": "Windward Bastion Godot 低多边形用风吹走哥布林的塔防",
+    "summary": "Godot 制作的低多边形塔防：画出风向，用阵风把哥布林从浮空岛上吹下去。浮岛、风车与彩色低模地形，玩法围绕风的流动。",
+    "url": "https://halnygames.itch.io/windward-bastion",
+    "imageUrl": "/covers/itch-windward-bastion.jpg",
+    "source": "itch",
+    "sourceId": "windward-bastion",
+    "tags": [
+      "Godot",
+      "低多边形",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "itch-blood-border",
+    "type": "game",
+    "title": "Blood & Border 从一座小镇开始的程序生成 4X 大战略",
+    "summary": "程序生成、没有既定历史的世界里，从一座小镇起步，通过联姻、谋划、贸易与战争逐步统治全境。俯视 3D 地形上河流、森林与城镇边界清晰，偏大战略经营。",
+    "url": "https://michaelpolevoy.itch.io/blood-border",
+    "imageUrl": "/covers/itch-blood-border.jpg",
+    "source": "itch",
+    "sourceId": "blood-border",
+    "tags": [
+      "4X",
+      "大战略",
+      "程序生成"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "steam-5764780",
+    "type": "game",
+    "title": "Fearground: Monster Carnival Tycoon 怪物嘉年华乐园建造",
+    "summary": "建造一座怪物真实存在的恐怖嘉年华：铺设过山车与摩天轮，点击查看乘客，喂饱并安抚笼中怪物，恰到好处地吓唬游客。夜景霓虹与密集的玩具乐园布局，色彩饱和。",
+    "url": "https://store.steampowered.com/app/5764780/",
+    "imageUrl": "/covers/steam-5764780.jpg",
+    "source": "steam",
+    "sourceId": "5764780",
+    "tags": [
+      "乐园建造",
+      "霓虹",
+      "经营"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "steam-5686750",
+    "type": "game",
+    "title": "Mars47: Spaceport 沙漠海岸上的太空港建造",
+    "summary": "免费的太空港经营：在一段沙漠海岸上铺路、供电，权衡新研究实验室与下一次发射的成本，测试发动机。等距视角下的发射台、道路网格与海岸线。",
+    "url": "https://store.steampowered.com/app/5686750/",
+    "imageUrl": "/covers/steam-5686750.jpg",
+    "source": "steam",
+    "sourceId": "5686750",
+    "tags": [
+      "太空港",
+      "等距建造",
+      "免费"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "steam-5699470",
+    "type": "game",
+    "title": "Animal Folk 粉色治愈小岛生活模拟",
+    "summary": "治愈系岛屿生活模拟：在小岛上安家、结交朋友、放慢节奏。粉色树林、糖果色小屋与圆润角色，饱和玩具风。",
+    "url": "https://store.steampowered.com/app/5699470/",
+    "imageUrl": "/covers/steam-5699470.jpg",
+    "source": "steam",
+    "sourceId": "5699470",
+    "tags": [
+      "生活模拟",
+      "治愈",
+      "玩具风"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "steam-5687620",
+    "type": "game",
+    "title": "CampingSim 湖边露营地建造（最多 4 人合作）",
+    "summary": "把爷爷的草地变成自己的露营地，单人或最多 3 位朋友在线合作：接待露营者，在湖边搭建设施、雇人手，修复旧农场。俯视草地、湖水与帐篷。",
+    "url": "https://store.steampowered.com/app/5687620/",
+    "imageUrl": "/covers/steam-5687620.jpg",
+    "source": "steam",
+    "sourceId": "5687620",
+    "tags": [
+      "营地建造",
+      "合作",
+      "经营"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "steam-5609300",
+    "type": "game",
+    "title": "Gates Of Utgard 浮空岛家园与符文之门异世界",
+    "summary": "在浮空岛上建造家园，再打开符文之门前往奇异世界：采矿、制作、耕种，解救被石化的村民，骑乘斯雷普尼尔并挑战生态域首领。俯视浮岛、石阵与林地。",
+    "url": "https://store.steampowered.com/app/5609300/",
+    "imageUrl": "/covers/steam-5609300.jpg",
+    "source": "steam",
+    "sourceId": "5609300",
+    "tags": [
+      "浮空岛",
+      "生存建造",
+      "北欧"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "steam-5794980",
+    "type": "game",
+    "title": "Flowerbank: Roots to Riches 路边花圃苗圃经营",
+    "summary": "经营一家路边植物苗圃：选择播种什么，了解每种植物对照料的反应，用种出来的花填满店铺，雇帮手，给客人留一处花丛中喝咖啡的角落。等距温室与花坛，清新明亮。",
+    "url": "https://store.steampowered.com/app/5794980/",
+    "imageUrl": "/covers/steam-5794980.jpg",
+    "source": "steam",
+    "sourceId": "5794980",
+    "tags": [
+      "苗圃经营",
+      "等距",
+      "治愈"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137306619981570529",
+    "type": "game",
+    "title": "Pyra City 用 Three.js + WebGPU 重建波兹南的 3D 城市飞行驾驶",
+    "summary": "Pyra City 是用 Three.js 和 WebGPU 做的 3D 城市游戏，按真实的波兰波兹南重建：老市场广场、市中心电车、赛道与瓦尔塔河。视频展示在城市上空飞行与驾车穿行，红瓦屋顶密集。",
+    "url": "https://x.com/PyraCityGame/status/2137306619981570529",
+    "imageUrl": "/covers/x-2137306619981570529.jpg",
+    "source": "x",
+    "sourceId": "2137306619981570529",
+    "tags": [
+      "Three.js",
+      "WebGPU",
+      "城市"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137285456312013080",
+    "type": "game",
+    "title": "FactorHex 六边形网格上的小工厂自动化",
+    "summary": "FactorHex 免费试玩已上 Steam：在六边形地块上经营小工厂，放钻机采矿、画传送带，让铁、铜和电路自己流动。没有计时和敌人，专注看工厂自己运转。抢先体验预计 2027 年第一季度。",
+    "url": "https://x.com/CaladeGames/status/2137285456312013080",
+    "imageUrl": "/covers/x-2137285456312013080.jpg",
+    "source": "x",
+    "sourceId": "2137285456312013080",
+    "tags": [
+      "六边形",
+      "工厂自动化",
+      "Steam试玩"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137343518184190202",
+    "type": "game",
+    "title": "浏览器里的雪地要塞小镇：城墙、11 栋可升级建筑与随从任务",
+    "summary": "作者怀念魔兽世界的要塞，于是在浏览器标签页里自己做一个：一天之内做出雪地里的城墙小镇，11 栋可升级建筑、可派出去执行任务的随从、可骑乘的纸灯笼雄鹿，以及一间屋子。低多边形雪景与暖色灯笼。",
+    "url": "https://x.com/TanylShips/status/2137343518184190202",
+    "imageUrl": "/covers/x-2137343518184190202.jpg",
+    "source": "x",
+    "sourceId": "2137343518184190202",
+    "tags": [
+      "浏览器3D",
+      "基地建造",
+      "雪景"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137337739657740534",
+    "type": "game",
+    "title": "Coral 浏览器开放世界海岸驾驶城市（Three.js + Rapier 物理）",
+    "summary": "不用 Unity 或 Unreal，只用 Three.js 和 Rapier WASM 物理，在浏览器标签页里跑一个开放世界海岸驾驶城市。Coral（作者 @kyron_k7）开场从夕阳下的摩天楼之间俯冲，进入实时的市中心路网、海滩与海岸公路。",
+    "url": "https://x.com/NotInYourFeed/status/2137337739657740534",
+    "imageUrl": "/covers/x-2137337739657740534.jpg",
+    "source": "x",
+    "sourceId": "2137337739657740534",
+    "tags": [
+      "Three.js",
+      "物理",
+      "开放世界驾驶"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137350115207639246",
+    "type": "game",
+    "title": "The First Hundred Unity 整颗星球上的百人文明求生",
+    "summary": "本来想做生存游戏，结果做出了一整颗星球。The First Hundred 早期开发：接下来要让 100 名幸存者从零开始建立文明。画面是一颗悬浮在黑色太空中的低多边形地球，海洋与大陆清晰可辨。",
+    "url": "https://x.com/Vibedado/status/2137350115207639246",
+    "imageUrl": "/covers/x-2137350115207639246.jpg",
+    "source": "x",
+    "sourceId": "2137350115207639246",
+    "tags": [
+      "星球",
+      "文明",
+      "Unity"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137315280745353477",
+    "type": "shader",
+    "title": "Godot 海滩项目新增水面 Shader（pelvisbass1）",
+    "summary": "“十二月的海滩日”：作者给 Godot 项目加上了水面 shader。黄色沙滩、棕榈与浅蓝海水，角色站在岸边，水面带明亮的卡通色块。",
+    "url": "https://x.com/pelvisbass1/status/2137315280745353477",
+    "imageUrl": "/covers/x-2137315280745353477.jpg",
+    "source": "x",
+    "sourceId": "2137315280745353477",
+    "tags": [
+      "Godot",
+      "水面",
+      "风格化"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137280731067896131",
+    "type": "shader",
+    "title": "Unity 计算着色器模拟水上颜料流动：Ebru 艺术家模拟器（jettelly）",
+    "summary": "Stillwater Studio 在 Unity 里用 compute shader 模拟颜料在水面上流动，做成 Ebru（土耳其水拓画）艺术家模拟器。俯视水盘里蓝绿色漩涡颜料被工具搅开，旁边是颜料与工具栏。",
+    "url": "https://x.com/jettelly/status/2137280731067896131",
+    "imageUrl": "/covers/x-2137280731067896131.jpg",
+    "source": "x",
+    "sourceId": "2137280731067896131",
+    "tags": [
+      "Unity",
+      "计算着色器",
+      "流体"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137232317349236886",
+    "type": "shader",
+    "title": "首个 Minecraft 光影包：水面反射与焦散（VVLoex）",
+    "summary": "作者的第一个 Minecraft shader，兼容 Iris 与 Sodium，重点展示水面反射和焦散。宽阔河流穿过森林与远山，水面映出天空与岸边树影。",
+    "url": "https://x.com/VVLoex/status/2137232317349236886",
+    "imageUrl": "/covers/x-2137232317349236886.jpg",
+    "source": "x",
+    "sourceId": "2137232317349236886",
+    "tags": [
+      "水面",
+      "焦散",
+      "反射"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137171657542242373",
+    "type": "shader",
+    "title": "走过常春藤时藤蔓像流体一样分开（NightInk，Welcome to Lightford）",
+    "summary": "NightInk 在“Welcome to Lightford”里把常春藤模拟成流体：角色穿过藤蔓时，藤叶会向两侧分开。画面是雾气弥漫的林地与垂挂的藤蔓。",
+    "url": "https://x.com/jettelly/status/2137171657542242373",
+    "imageUrl": "/covers/x-2137171657542242373.jpg",
+    "source": "x",
+    "sourceId": "2137171657542242373",
+    "tags": [
+      "植被交互",
+      "流体",
+      "Unity"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137347800203489589",
+    "type": "shader",
+    "title": "Rust + WebGPU 零贴图零模型的峡谷雨林实时渲染（konstipaulus）",
+    "summary": "用 Rust 与 WebGPU 手写、零贴图零模型，60 个 Rust 文件配 41 个 WGSL 着色器实时渲染峡谷雨林：环境光遮蔽加上空气与水下两套丁达尔光效，苔藓瀑布、碧绿深潭与雨林植被。项目 MIT 开源。",
+    "url": "https://x.com/cfenghub/status/2137347800203489589",
+    "imageUrl": "/covers/x-2137347800203489589.jpg",
+    "source": "x",
+    "sourceId": "2137347800203489589",
+    "tags": [
+      "WebGPU",
+      "WGSL",
+      "程序化",
+      "体积光"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137346865850876403",
+    "type": "shader",
+    "title": "Starheart Visualizer WebGPU 霓虹环形视觉 Demo（millerrjames）",
+    "summary": "Starheart Visualizer 的 WebGPU 演示：夜色水面上一圈粉蓝霓虹光环，周围漂浮着粉色水母状光体，倒影落在水面上，赛博氛围浓。",
+    "url": "https://x.com/millerrjames/status/2137346865850876403",
+    "imageUrl": "/covers/x-2137346865850876403.jpg",
+    "source": "x",
+    "sourceId": "2137346865850876403",
+    "tags": [
+      "WebGPU",
+      "霓虹",
+      "视觉Demo"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137343297588805891",
+    "type": "shader",
+    "title": "Live at Raven’s Gate：Three.js 金属乐队体育场现场（javpixel_art）",
+    "summary": "javpixel_art 用 Three.js 搭建的新场景“Live at Raven’s Gate”：自创金属乐队 Raven Coven 在坐满 7200 名观众的体育场舞台上演出，红色光束从舞台扫向人群。作者想继续推进 3D 场景里的人物表现。",
+    "url": "https://x.com/javpixel_art/status/2137343297588805891",
+    "imageUrl": "/covers/x-2137343297588805891.jpg",
+    "source": "x",
+    "sourceId": "2137343297588805891",
+    "tags": [
+      "Three.js",
+      "舞台灯光",
+      "人群"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137335623476445249",
+    "type": "shader",
+    "title": "Three.js 湿地面水洼反射：干湿对比，无光追（initcore）",
+    "summary": "在 Three.js 里试验水面反射：同一辆车、同一排路灯、同一块地面，左边干燥、右边湿润。在浏览器 WebGL2 上运行，不用光线追踪；水洼不重新渲染一遍场景，而是复用上一帧。",
+    "url": "https://x.com/initcore/status/2137335623476445249",
+    "imageUrl": "/covers/x-2137335623476445249.jpg",
+    "source": "x",
+    "sourceId": "2137335623476445249",
+    "tags": [
+      "Three.js",
+      "湿地面",
+      "反射"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137346405912195157",
+    "type": "shader",
+    "title": "Godot 火焰命中后附着在角色身上的特效对比（Celestial Array）",
+    "summary": "三消肉鸽 Celestial Array 的视觉测试：对比两种火焰效果，B 版本中火焰在命中后会附着在角色身上继续燃烧。红色火焰特效与像素角色。",
+    "url": "https://x.com/shynecoll/status/2137346405912195157",
+    "imageUrl": "/covers/x-2137346405912195157.jpg",
+    "source": "x",
+    "sourceId": "2137346405912195157",
+    "tags": [
+      "Godot",
+      "火焰",
+      "VFX"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137322649667932450",
+    "type": "shader",
+    "title": "RuneVeil 程序化分支生长的等距法术环：金色书法与花纹符文（rm2kdev）",
+    "summary": "等距 RPG 的法术圈通常依赖笨重的序列帧。rm2kdev 在 RuneVeil 的 EffectMaker 里改用程序化分支生长，让发光的金色书法与花纹符文在地面范围上实时向外描画。",
+    "url": "https://x.com/NotInYourFeed/status/2137322649667932450",
+    "imageUrl": "/covers/x-2137322649667932450.jpg",
+    "source": "x",
+    "sourceId": "2137322649667932450",
+    "tags": [
+      "程序化",
+      "法术特效",
+      "等距"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137254136492028270",
+    "type": "shader",
+    "title": "手绘法线实现风格化绘画感角色（raouf_cgi，Blender）",
+    "summary": "作者测试通过手绘法线获得风格化的绘画感：角色由本人制作，面部绑定来自 Blender Studio 的高级面部绑定课程。光头角色面部有蓝、橙、紫的手绘色块。",
+    "url": "https://x.com/raouf_cgi/status/2137254136492028270",
+    "imageUrl": "/covers/x-2137254136492028270.jpg",
+    "source": "x",
+    "sourceId": "2137254136492028270",
+    "tags": [
+      "风格化",
+      "手绘",
+      "法线"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137305518100406632",
+    "type": "shader",
+    "title": "Bullet Time Tech：Shadertoy 橙红爆炸火球着色器（HLSLGLSL）",
+    "summary": "HLSLGLSL 发布的 Shadertoy 作品“Bullet Time Tech”：黑色背景中一团橙红色爆炸火球向外迸射火花与碎片，高对比发光。",
+    "url": "https://x.com/HLSLGLSL/status/2137305518100406632",
+    "imageUrl": "/covers/x-2137305518100406632.jpg",
+    "source": "x",
+    "sourceId": "2137305518100406632",
+    "tags": [
+      "Shadertoy",
+      "爆炸",
+      "火焰"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137294494592831875",
+    "type": "shader",
+    "title": "Storm：Shadertoy 雷暴闪电着色器（HLSLGLSL）",
+    "summary": "HLSLGLSL 的 Shadertoy 作品“Storm”：紫灰色风暴云下两道蓝白色闪电劈落，照亮云层。另一条相关帖说明闪电造型基于一张闪电照片。",
+    "url": "https://x.com/HLSLGLSL/status/2137294494592831875",
+    "imageUrl": "/covers/x-2137294494592831875.jpg",
+    "source": "x",
+    "sourceId": "2137294494592831875",
+    "tags": [
+      "Shadertoy",
+      "闪电",
+      "风暴"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137294406336348350",
+    "type": "shader",
+    "title": "Facets：XorDev 红蓝发光切面纹理着色器",
+    "summary": "XorDev 的“Facets”：红、蓝、青色的发光线条沿斜向切面交错，形成类似晶体或电路板的纹理，局部有亮斑。",
+    "url": "https://x.com/XorDev/status/2137294406336348350",
+    "imageUrl": "/covers/x-2137294406336348350.jpg",
+    "source": "x",
+    "sourceId": "2137294406336348350",
+    "tags": [
+      "程序化",
+      "发光",
+      "纹理"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137201851271376990",
+    "type": "shader",
+    "title": "Unity GPU 模拟封箱胶带（Parasol Corp，Cozy Game Restoration）",
+    "summary": "连封箱胶带都用 GPU 模拟：Parasol Corp 在 Unity 中为“Cozy Game Restoration”制作，编辑器视图里一条半透明胶带从卷轴拉出，带有物理形变。",
+    "url": "https://x.com/jettelly/status/2137201851271376990",
+    "imageUrl": "/covers/x-2137201851271376990.jpg",
+    "source": "x",
+    "sourceId": "2137201851271376990",
+    "tags": [
+      "Unity",
+      "GPU物理",
+      "模拟"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137111245711192229",
+    "type": "shader",
+    "title": "Godot 一个 Shader 同时处理下落岩浆与冒泡岩浆池（Zenoken，Magemsoft）",
+    "summary": "Magemsoft 在 Godot 游戏 Zenoken 中用一个 shader 同时处理下落的岩浆和冒泡的岩浆池：像素风场景里橙黄色岩浆从高处倾泻，底部岩浆池翻泡。",
+    "url": "https://x.com/jettelly/status/2137111245711192229",
+    "imageUrl": "/covers/x-2137111245711192229.jpg",
+    "source": "x",
+    "sourceId": "2137111245711192229",
+    "tags": [
+      "Godot",
+      "岩浆",
+      "像素风"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137236902227116350",
+    "type": "shader",
+    "title": "雨夜高速路湿滑路面反射与车灯（three.js 官方转发）",
+    "summary": "@threejs 转发的实时画面：雨夜高速公路，湿滑路面映出红色尾灯与白色车灯，路牌与高架在雨雾中，反射随车流变化。",
+    "url": "https://x.com/threejs/status/2137236902227116350",
+    "imageUrl": "/covers/x-2137236902227116350.jpg",
+    "source": "x",
+    "sourceId": "2137236902227116350",
+    "tags": [
+      "湿地面",
+      "反射",
+      "雨夜"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137294018182795528",
+    "type": "shader",
+    "title": "干冰波浪：浏览器中纯代码模拟的 WebGPU 流体（KelacuMelam）",
+    "summary": "“Dry ice waves”，配有音乐，全部在浏览器中用代码模拟。竖屏画面里灰白色的烟雾状波浪层层起伏，像干冰雾在流动。",
+    "url": "https://x.com/KelacuMelam/status/2137294018182795528",
+    "imageUrl": "/covers/x-2137294018182795528.jpg",
+    "source": "x",
+    "sourceId": "2137294018182795528",
+    "tags": [
+      "WebGPU",
+      "流体",
+      "烟雾"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137071142212927926",
+    "type": "shader",
+    "title": "Three.js 纯代码生成艺术《一千扇窗》：停电的団地夜景",
+    "summary": "一座団地停电，千扇窗同时熄灭。画面中不出现人物，只靠灯光颜色、窗帘、蒸汽和掠过墙面的影子表现有人居住。无拍摄、无素材、无视频生成 AI，完全由代码写成，使用 Three.js 实时生成。",
+    "url": "https://x.com/Live_life_style/status/2137071142212927926",
+    "imageUrl": "/covers/x-2137071142212927926.jpg",
+    "source": "x",
+    "sourceId": "2137071142212927926",
+    "tags": [
+      "Three.js",
+      "生成艺术",
+      "夜景"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2136858978931847640",
+    "type": "shader",
+    "title": "Godot 4 体积火焰与烟雾：光线步进燃烧的树（JohnFlowers25）",
+    "summary": "游戏里燃烧的树原本是扁平的橙色贴片加低多边形漂浮块，作者换成 Godot 4 Forward+ 中 24 层切片的 GPU 计算着色器光线步进体积火与烟，并加上带余烬裂纹的焦黑树皮。前后对比图。",
+    "url": "https://x.com/JohnFlowers25/status/2136858978931847640",
+    "imageUrl": "/covers/x-2136858978931847640.jpg",
+    "source": "x",
+    "sourceId": "2136858978931847640",
+    "tags": [
+      "Godot",
+      "体积火",
+      "烟雾"
+    ],
+    "collectedAt": "2026-12-28"
+  },
+  {
     "id": "itch-finalbossblues-fantasy-rpg-tileset-pack",
     "type": "inspiration",
     "title": "FinalBossBlues 幻想 RPG 俯视像素地形图块",
