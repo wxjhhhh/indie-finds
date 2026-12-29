@@ -1,5 +1,617 @@
 [
   {
+    "id": "x-2137237113380982841",
+    "type": "game",
+    "title": "FxaBit 俯视像素场景：打开小巴后备箱（X 收藏）",
+    "summary": "【X 收藏】俯视像素游戏场景：角色可以与车辆互动，打开一辆小巴的后备箱。黄色荒地上散布着红皮小巴、破旧车辆和杂物。",
+    "url": "https://x.com/FxaBit/status/2137237113380982841",
+    "imageUrl": "/covers/x-2137237113380982841.jpg",
+    "source": "x",
+    "sourceId": "2137237113380982841",
+    "tags": [
+      "像素",
+      "游戏交互",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137178739796582807",
+    "type": "game",
+    "title": "TW 受击反馈与布娃娃物理（Steader29）（X 收藏）",
+    "summary": "【X 收藏】展示游戏 TW 的受击反应和布娃娃物理系统，测试场上有持械角色与多个训练目标；作者称愿望单刚突破 11 万。",
+    "url": "https://x.com/Steader29/status/2137178739796582807",
+    "imageUrl": "/covers/x-2137178739796582807.jpg",
+    "source": "x",
+    "sourceId": "2137178739796582807",
+    "tags": [
+      "物理",
+      "布娃娃",
+      "动作游戏",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-verdant-crown-3d-planet-strategy",
+    "type": "game",
+    "title": "Verdant Crown 千格六边形星球实时战略",
+    "summary": "可旋转的 3D 星球铺满 1,002 个六边形地块，玩家在战争迷雾中探索大陆，并按地形建造农场、矿场、船坞和箭塔。星球上有明亮的森林、河流与紫色晶簇。",
+    "url": "https://zhouxiongshi.itch.io/verdant-crown-3d-planet-strategy",
+    "imageUrl": "/covers/itch-verdant-crown-3d-planet-strategy.jpg",
+    "source": "itch",
+    "sourceId": "verdant-crown-3d-planet-strategy",
+    "tags": [
+      "六边形",
+      "星球",
+      "实时战略"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-draftworld",
+    "type": "game",
+    "title": "Draftworld 低多边形绘画风物理沙盒",
+    "summary": "边走边生成的低多边形沙盒世界，包含森林、沙漠、冰川、河流和沼泽，有昼夜变化、下雨和降雪。玩家可以随意搭建形体、赋予物理效果并丢出去，还能倒水。",
+    "url": "https://ashencat23.itch.io/draftworld",
+    "imageUrl": "/covers/itch-draftworld.jpg",
+    "source": "itch",
+    "sourceId": "draftworld",
+    "tags": [
+      "低多边形",
+      "程序化生成",
+      "物理沙盒"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-coin-and-crown",
+    "type": "game",
+    "title": "Coin & Crown 沿河画路的低多边形中世纪城镇",
+    "summary": "从两个帐篷和一堆篝火开始，沿河画出第一条路，让中世纪小村逐步发展到自铸硬币、成为王国。俯视视角下，村舍、道路和田地随地形生长。",
+    "url": "https://nevaehni.itch.io/coin-and-crown",
+    "imageUrl": "/covers/itch-coin-and-crown.jpg",
+    "source": "itch",
+    "sourceId": "coin-and-crown",
+    "tags": [
+      "低多边形",
+      "城市建造",
+      "道路"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-above-the-flood",
+    "type": "game",
+    "title": "Above the Flood 洪水淹没的克拉科夫城建",
+    "summary": "设定在被洪水淹没的克拉科夫真实街区：从圆形市场屋顶起步，拆旧楼取砖修防洪墙，或保留房子安置幸存者。先用船运砖，再用传送带和浮桥恢复街区。",
+    "url": "https://n3at18.itch.io/above-the-flood",
+    "imageUrl": "/covers/itch-above-the-flood.jpg",
+    "source": "itch",
+    "sourceId": "above-the-flood",
+    "tags": [
+      "城市建造",
+      "洪水",
+      "体素"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-polkapolis-demo",
+    "type": "game",
+    "title": "Polkapolis Godot 跨时代微缩城市建造",
+    "summary": "Godot 制作的微缩模型风城建：河畔村庄从木桥和炉火演变到石板路、蒸汽机、电车与现代天际线。玩家铺路架桥、规划住宅和工坊，并管理电力、供水与垃圾。",
+    "url": "https://minty1st.itch.io/polkapolis-demo",
+    "imageUrl": "/covers/itch-polkapolis-demo.jpg",
+    "source": "itch",
+    "sourceId": "polkapolis-demo",
+    "tags": [
+      "Godot",
+      "城市建造",
+      "微缩模型"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-hexguard",
+    "type": "game",
+    "title": "HexGuard Godot 浮空岛六边形王国塔防",
+    "summary": "Godot 制作的六边形塔防：在漂浮于天空的岛屿上布置迷宫、发展经济，再亲自操控 3D 英雄战斗。粉色天空下是一块长满草地和树木的浮岛。",
+    "url": "https://lycodes-technology-inc.itch.io/hexguard",
+    "imageUrl": "/covers/itch-hexguard.jpg",
+    "source": "itch",
+    "sourceId": "hexguard",
+    "tags": [
+      "Godot",
+      "六边形",
+      "塔防"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-inca-cities-of-gold",
+    "type": "game",
+    "title": "Inca: Cities of Gold 安第斯梯田与引水城建",
+    "summary": "扮演为库斯科统治者管理城镇的印卡地方首领：铺设街道吸引移民，在谷地种玉米，用石渠从泉水引水，并把山坡修成梯田，储备粮食过霜冻和旱年。",
+    "url": "https://stephencroome.itch.io/inca-cities-of-gold",
+    "imageUrl": "/covers/itch-inca-cities-of-gold.jpg",
+    "source": "itch",
+    "sourceId": "inca-cities-of-gold",
+    "tags": [
+      "城市建造",
+      "水利",
+      "文化题材"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-glimmertal",
+    "type": "game",
+    "title": "Glimmertal 以火光驱散迷雾的增量城建",
+    "summary": "在寒冷山谷中维持火光，只能在有光照的地方建造。砍来的木头既可盖房，也能烧掉以驱散迷雾、换取技能火花，村庄随着火堆逐渐扩大。",
+    "url": "https://justincommander1.itch.io/glimmertal",
+    "imageUrl": "/covers/itch-glimmertal.jpg",
+    "source": "itch",
+    "sourceId": "glimmertal",
+    "tags": [
+      "城市建造",
+      "光照",
+      "增量"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "itch-terra-origin-lab",
+    "type": "game",
+    "title": "TERRA: Origin Lab 自主发展的上帝视角文明模拟",
+    "summary": "把十四个人放进未知世界，观察他们自行建立聚落、组成家庭、发明技术并探索远岛。每位居民都有自己的性格和记忆，玩家可以观察或施加影响，而不必控制每个决定。",
+    "url": "https://chubzy9.itch.io/terra-origin-lab",
+    "imageUrl": "/covers/itch-terra-origin-lab.jpg",
+    "source": "itch",
+    "sourceId": "terra-origin-lab",
+    "tags": [
+      "上帝视角",
+      "文明模拟",
+      "沙盒"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137633761298903482",
+    "type": "game",
+    "title": "Transit Mundi 斯德哥尔摩结冰后的交通城建",
+    "summary": "展示冬季的交通与城市建造场景：斯德哥尔摩结冰后，角色可以一直滑冰经过市政厅。画面是积雪覆盖的河岸和红色钟楼建筑。",
+    "url": "https://x.com/transitmundiapp/status/2137633761298903482",
+    "imageUrl": "/covers/x-2137633761298903482.jpg",
+    "source": "x",
+    "sourceId": "2137633761298903482",
+    "tags": [
+      "交通模拟",
+      "城市建造",
+      "浏览器"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137617902425547210",
+    "type": "game",
+    "title": "ducktilegames 随树木长高的六边形小屋城建",
+    "summary": "轻松向城建：小屋每紧邻一棵树就长高一层。开发者在中间放了一棵树，周围六栋小屋一起长高；画面是彩色六边形地块上的橙顶小屋。",
+    "url": "https://x.com/ducktilegames/status/2137617902425547210",
+    "imageUrl": "/covers/x-2137617902425547210.jpg",
+    "source": "x",
+    "sourceId": "2137617902425547210",
+    "tags": [
+      "六边形",
+      "城市建造",
+      "邻接规则"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137192791528853962",
+    "type": "game",
+    "title": "cemilsizanoglu Unity 河谷城市建造与殖民地管理",
+    "summary": "Unity 制作的城市建造与殖民地管理游戏，开发者持续扩建和改进。俯视画面中，河流穿过绿色山谷，木屋、石屋和田地连成村落。",
+    "url": "https://x.com/cemilsizanoglu/status/2137192791528853962",
+    "imageUrl": "/covers/x-2137192791528853962.jpg",
+    "source": "x",
+    "sourceId": "2137192791528853962",
+    "tags": [
+      "Unity",
+      "城市建造",
+      "殖民地模拟"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137559727487832483",
+    "type": "game",
+    "title": "diecorpo Godot PSX 风马戏团剧场",
+    "summary": "Godot 制作的 PSX 风格独立游戏场景：镜头对着满座观众的剧场，红色灯架和巨大屏幕上是诡异的小丑，低分辨率画面带有不安气氛。",
+    "url": "https://x.com/diecorpo/status/2137559727487832483",
+    "imageUrl": "/covers/x-2137559727487832483.jpg",
+    "source": "x",
+    "sourceId": "2137559727487832483",
+    "tags": [
+      "PSX",
+      "Godot",
+      "哥特诡异"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137560268943085681",
+    "type": "game",
+    "title": "Métro Boulot Dodo Three.js 2050 纽约垃圾车游戏",
+    "summary": "Three.js 制作的 3D 浏览器游戏：在 2050 年纽约捡垃圾、开垃圾车，努力凑够当晚的开销。街道是高饱和的玩具城市风格，彩虹下有彩色楼房和车辆。",
+    "url": "https://x.com/Trixxlab/status/2137560268943085681",
+    "imageUrl": "/covers/x-2137560268943085681.jpg",
+    "source": "x",
+    "sourceId": "2137560268943085681",
+    "tags": [
+      "Three.js",
+      "城市",
+      "浏览器"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137334612825436258",
+    "type": "game",
+    "title": "Rapid Tide 动态天气网页快艇竞速",
+    "summary": "浏览器里的 3D 快艇竞速，有六艘艇、四种环境、动态天气和实时水面反射，并由 AI 对手参与比赛。热带赛道两旁是棕榈和山崖。",
+    "url": "https://x.com/CaffinatedAK/status/2137334612825436258",
+    "imageUrl": "/covers/x-2137334612825436258.jpg",
+    "source": "x",
+    "sourceId": "2137334612825436258",
+    "tags": [
+      "竞速",
+      "水体",
+      "动态天气"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "steam-5704650",
+    "type": "game",
+    "title": "Cloud Town 俯视 AI 数据中心经营",
+    "summary": "讽刺题材的经营游戏：从租来的车库开始经营 AI 数据中心，布置机房、铺电缆、维持散热和供电，同时争取镇上居民的支持。俯视小镇由整齐的厂房、电缆和住宅组成。",
+    "url": "https://store.steampowered.com/app/5704650/",
+    "imageUrl": "/covers/steam-5704650.jpg",
+    "source": "steam",
+    "sourceId": "5704650",
+    "tags": [
+      "经营",
+      "城市建造",
+      "基础设施"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137423387459047570",
+    "type": "shader",
+    "title": "秋叶实时互投影与透光效果（dycwjb5992363）（X 收藏）",
+    "summary": "【X 收藏】作者为游戏尝试新的光照技术：树叶之间实时互相投射阴影，叶片透光度随光照强度变化，再加轻微滤镜，让秋日场景像一幅画。",
+    "url": "https://x.com/dycwjb5992363/status/2137423387459047570",
+    "imageUrl": "/covers/x-2137423387459047570.jpg",
+    "source": "x",
+    "sourceId": "2137423387459047570",
+    "tags": [
+      "光照",
+      "叶片",
+      "风格化",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137183771724284228",
+    "type": "shader",
+    "title": "侵蚀模拟生成海岸悬崖地形（ineongo）（X 收藏）",
+    "summary": "【X 收藏】通过侵蚀作用模拟来生成地形。画面是一片海边岩壁，白色陡崖被侵蚀出沟壑，顶部覆盖绿色森林，下方是蓝色海水。",
+    "url": "https://x.com/ineongo/status/2137183771724284228",
+    "imageUrl": "/covers/x-2137183771724284228.jpg",
+    "source": "x",
+    "sourceId": "2137183771724284228",
+    "tags": [
+      "程序化生成",
+      "地形",
+      "侵蚀",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137226519349281210",
+    "type": "shader",
+    "title": "雪地黑色长影动画实验（pradeepXkapoor）（X 收藏）",
+    "summary": "【X 收藏】作者用 Opus 5.6 尝试新的动画，并加入了风格提示词。四段视频之一展示积雪覆盖的小块地形，雪地上投下一道长长的黑色影子。",
+    "url": "https://x.com/pradeepXkapoor/status/2137226519349281210",
+    "imageUrl": "/covers/x-2137226519349281210.jpg",
+    "source": "x",
+    "sourceId": "2137226519349281210",
+    "tags": [
+      "动画",
+      "3D",
+      "雪地",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137622541883887982",
+    "type": "shader",
+    "title": "上帝游戏中的实时海水涌入（RootieDaHoodie）",
+    "summary": "为自制上帝游戏实现的实时海水涌入效果。俯视沙滩上，清澈的蓝绿色海水带着白色浪花向岸边推进。",
+    "url": "https://x.com/RootieDaHoodie/status/2137622541883887982",
+    "imageUrl": "/covers/x-2137622541883887982.jpg",
+    "source": "x",
+    "sourceId": "2137622541883887982",
+    "tags": [
+      "上帝视角",
+      "水体",
+      "模拟"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137708426776224042",
+    "type": "shader",
+    "title": "Three.js 纯代码生成的多层积雪场景",
+    "summary": "免费 Three.js 演示，完全用代码生成冬季场景，包含 12 个可切换图层，从雪晶闪光到会逐渐被新雪填满的脚印。雪松之间有一只狐狸。",
+    "url": "https://x.com/VibeDevHQ/status/2137708426776224042",
+    "imageUrl": "/covers/x-2137708426776224042.jpg",
+    "source": "x",
+    "sourceId": "2137708426776224042",
+    "tags": [
+      "Three.js",
+      "雪",
+      "程序化生成"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137704862582509732",
+    "type": "shader",
+    "title": "体积火 Vol.32：直立火焰的动态分支优化（keebar_techArt）",
+    "summary": "系列新作：直立火焰完全跳过流线反向求解以节省计算，作者把这一特殊情况作为动态分支加入火池 shader，并保持与 SRP Batcher 兼容。",
+    "url": "https://x.com/keebar_techArt/status/2137704862582509732",
+    "imageUrl": "/covers/x-2137704862582509732.jpg",
+    "source": "x",
+    "sourceId": "2137704862582509732",
+    "tags": [
+      "火",
+      "体积渲染",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137648192338428291",
+    "type": "shader",
+    "title": "Godot 高密度草地、野花与鹿（eridots）",
+    "summary": "作者展示持续打磨的 Godot 世界，强调画面不是 AI 视频也没有使用 Unreal。草、野花和鹿大多从零制作，地面与岩石使用了部分扫描素材；近景是铺满黄紫色花朵的草甸。",
+    "url": "https://x.com/eridots/status/2137648192338428291",
+    "imageUrl": "/covers/x-2137648192338428291.jpg",
+    "source": "x",
+    "sourceId": "2137648192338428291",
+    "tags": [
+      "Godot",
+      "草地",
+      "植被"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137612888596779069",
+    "type": "shader",
+    "title": "像素风火山熔岩流体 Shader（devcalcedo）",
+    "summary": "为火山制作的像素画风流体 shader。橙黄色熔岩从火山口倾泻而下，周围是蓝紫色岩石，熔岩表面有分明的流动纹理。",
+    "url": "https://x.com/devcalcedo/status/2137612888596779069",
+    "imageUrl": "/covers/x-2137612888596779069.jpg",
+    "source": "x",
+    "sourceId": "2137612888596779069",
+    "tags": [
+      "流体",
+      "熔岩",
+      "像素"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137605956422824372",
+    "type": "shader",
+    "title": "Caustica 纯 Shader 光与水物理沙盒",
+    "summary": "浏览器中的交互式光与水物理沙盒，不使用 Three.js 或 3D 素材，完全由原生 shader 构成。深色场景中密布细长的波动结构，边缘有亮光。",
+    "url": "https://x.com/omnyphil/status/2137605956422824372",
+    "imageUrl": "/covers/x-2137605956422824372.jpg",
+    "source": "x",
+    "sourceId": "2137605956422824372",
+    "tags": [
+      "Shader",
+      "水体",
+      "光照"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137710687778730367",
+    "type": "shader",
+    "title": "Tombai WebGPU 体积光与墨线程序化天空（neocronomicon）",
+    "summary": "Tombai 的实时 WebGPU 引擎结合了考虑阴影的体积光束、按深度变化的大气渐变和带墨线的程序化天空，完全程序化的世界提供暖黄昏与翡翠绿光束两种光照。",
+    "url": "https://x.com/neocronomicon/status/2137710687778730367",
+    "imageUrl": "/covers/x-2137710687778730367.jpg",
+    "source": "x",
+    "sourceId": "2137710687778730367",
+    "tags": [
+      "WebGPU",
+      "体积光",
+      "程序化生成"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137673194496528397",
+    "type": "shader",
+    "title": "Intertidal WebGPU 数百万粒子潮间带水体",
+    "summary": "浏览器中运行的 WebGPU 水体模拟，每滴水都是模拟粒子；高画质下约有三百万个粒子驱动水流，表面再绘制泡沫和飞沫。画面是深色礁石间翻涌的海水。",
+    "url": "https://x.com/Machinedelusion/status/2137673194496528397",
+    "imageUrl": "/covers/x-2137673194496528397.jpg",
+    "source": "x",
+    "sourceId": "2137673194496528397",
+    "tags": [
+      "WebGPU",
+      "流体",
+      "粒子"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137663776874754242",
+    "type": "shader",
+    "title": "Three.js 可滚动查看闪电的海上风暴（alldayonrepete）",
+    "summary": "Three.js 制作的海上风暴模拟，作者重点打磨了水花飞溅。用户可以滚动浏览一次次雷击；乌云下闪电劈向翻滚的海面。",
+    "url": "https://x.com/alldayonrepete/status/2137663776874754242",
+    "imageUrl": "/covers/x-2137663776874754242.jpg",
+    "source": "x",
+    "sourceId": "2137663776874754242",
+    "tags": [
+      "Three.js",
+      "风暴",
+      "水体"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137698087930052821",
+    "type": "shader",
+    "title": "彩色玻璃与地面反射的哥特区域（netherglaive）",
+    "summary": "开发者测试游戏的不同区域和怪物，这一区域以彩色玻璃和反射为重点。紫色石厅里，橙紫色花窗的图案映在地面上。",
+    "url": "https://x.com/netherglaive/status/2137698087930052821",
+    "imageUrl": "/covers/x-2137698087930052821.jpg",
+    "source": "x",
+    "sourceId": "2137698087930052821",
+    "tags": [
+      "哥特",
+      "反射",
+      "彩色玻璃"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137598201024688349",
+    "type": "shader",
+    "title": "Unity 顶点着色器制作卡通烟雾（jettelly）",
+    "summary": "Alex 的 Unity Shader Graph 教程：每一团卡通烟雾都从一个球体开始，通过顶点着色器改变网格形状。画面中的烟团带有橙色和蓝色的分段明暗。",
+    "url": "https://x.com/jettelly/status/2137598201024688349",
+    "imageUrl": "/covers/x-2137598201024688349.jpg",
+    "source": "x",
+    "sourceId": "2137598201024688349",
+    "tags": [
+      "Unity",
+      "烟雾",
+      "卡通渲染"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137534043625263426",
+    "type": "shader",
+    "title": "Godot 光线步进实现可融合凝胶（jettelly）",
+    "summary": "CatPie 在 Godot 中用光线步进重现《传送门 2》式凝胶。蓝色液滴相互接触时融合成一体，表面光滑有高光。",
+    "url": "https://x.com/jettelly/status/2137534043625263426",
+    "imageUrl": "/covers/x-2137534043625263426.jpg",
+    "source": "x",
+    "sourceId": "2137534043625263426",
+    "tags": [
+      "Godot",
+      "流体",
+      "光线步进"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137443438026973679",
+    "type": "shader",
+    "title": "Godot GPU 模拟海洋球池（jettelly）",
+    "summary": "Late as usual 在 Godot 中使用 GPU 模拟整个球池，一个红色大球落入后会短暂沉没在密集的小球之间。",
+    "url": "https://x.com/jettelly/status/2137443438026973679",
+    "imageUrl": "/covers/x-2137443438026973679.jpg",
+    "source": "x",
+    "sourceId": "2137443438026973679",
+    "tags": [
+      "Godot",
+      "GPU",
+      "物理模拟"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137308562552504641",
+    "type": "shader",
+    "title": "Three.js 虹彩磁流体模拟（sat_s6）",
+    "summary": "用 Three.js 模拟带虹彩色泽的磁流体：液体表面长出尖刺，尖刺跟随磁场移动。圆形容器中排列着银绿色的尖刺。",
+    "url": "https://x.com/sat_s6/status/2137308562552504641",
+    "imageUrl": "/covers/x-2137308562552504641.jpg",
+    "source": "x",
+    "sourceId": "2137308562552504641",
+    "tags": [
+      "Three.js",
+      "虹彩",
+      "流体"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137078637199560854",
+    "type": "shader",
+    "title": "WebGPU 光线步进的虹彩线纹球体（nismit_）",
+    "summary": "使用 WebGPU 和 WGSL 光线步进制作的视觉作品：深色背景中，一颗由密集流线构成的球体中央留有空洞，线条泛着银白与淡紫色光泽。",
+    "url": "https://x.com/nismit_/status/2137078637199560854",
+    "imageUrl": "/covers/x-2137078637199560854.jpg",
+    "source": "x",
+    "sourceId": "2137078637199560854",
+    "tags": [
+      "WebGPU",
+      "WGSL",
+      "光线步进"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137399264946933807",
+    "type": "shader",
+    "title": "Three.js 拉巴斯互动微缩城市与缆车（jchelo21）",
+    "summary": "Three.js 和 WebGL 制作的玻利维亚拉巴斯互动 3D 微缩模型，使用程序化 PBR 纹理，还原山谷城市、伊利马尼雪山和五条运行中的缆车线路。",
+    "url": "https://x.com/jchelo21/status/2137399264946933807",
+    "imageUrl": "/covers/x-2137399264946933807.jpg",
+    "source": "x",
+    "sourceId": "2137399264946933807",
+    "tags": [
+      "Three.js",
+      "微缩城市",
+      "程序化纹理"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137679460040401155",
+    "type": "shader",
+    "title": "手绘涂鸦生成 3D 微缩景观（pradeepXkapoor）",
+    "summary": "开源交互式创作工具，可以通过涂鸦生成微缩模型风格的景观、城市、地下城市和怪物。画面是一块中央画着黑色曲线的绿色森林地形。",
+    "url": "https://x.com/pradeepXkapoor/status/2137679460040401155",
+    "imageUrl": "/covers/x-2137679460040401155.jpg",
+    "source": "x",
+    "sourceId": "2137679460040401155",
+    "tags": [
+      "程序化生成",
+      "微缩模型",
+      "开源"
+    ],
+    "collectedAt": "2026-12-29"
+  },
+  {
     "id": "itch-godboyhappy-hexfall-hex-strategy-map-tileset",
     "type": "inspiration",
     "title": "HEXFALL 六边形策略地图像素图块",
