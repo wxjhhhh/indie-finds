@@ -1,5 +1,705 @@
 [
   {
+    "id": "x-2122676133275852823",
+    "type": "inspiration",
+    "title": "Lulu Land 等距滨海社区地形",
+    "summary": "斜向道路与蓝色运河穿过草地，围栏、树木和房屋明确划分了滨海社区。",
+    "url": "https://x.com/GiantTreeGames/status/2122676133275852823",
+    "imageUrl": "/covers/x-2122676133275852823.jpg",
+    "source": "x",
+    "sourceId": "x-2122676133275852823",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-DYmlWo",
+    "type": "inspiration",
+    "title": "Lighthome 雪镇岔路像素地形",
+    "summary": "积雪道路在街灯和石墙之间分成多个岔口，低饱和的灰紫色让冬季地面显得安静。",
+    "url": "https://www.artstation.com/artwork/DYmlWo",
+    "imageUrl": "/covers/as-DYmlWo.jpg",
+    "source": "artstation",
+    "sourceId": "as-DYmlWo",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-lEx9Xe",
+    "type": "inspiration",
+    "title": "横版泥土与苔藓像素地形图块",
+    "summary": "分层泥土、苔藓覆盖的平台和独立树木拆开展示，适合参考横版地形的组合方式。",
+    "url": "https://www.artstation.com/artwork/lEx9Xe",
+    "imageUrl": "/covers/as-lEx9Xe.jpg",
+    "source": "artstation",
+    "sourceId": "as-lEx9Xe",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2129906479662506327",
+    "type": "inspiration",
+    "title": "大陆森林像素图块",
+    "summary": "高低错落的森林与石砌遗迹交织，树冠层次让大片林地不显单调。",
+    "url": "https://x.com/SubtleCorpse/status/2129906479662506327",
+    "imageUrl": "/covers/x-2129906479662506327.jpg",
+    "source": "x",
+    "sourceId": "x-2129906479662506327",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2130256018793746460",
+    "type": "inspiration",
+    "title": "世界地图路线规划像素地形",
+    "summary": "起伏的草地、土路和河流上叠加敌群与规划路线，适合上帝视角战略地图参考。",
+    "url": "https://x.com/TnTGameWorks/status/2130256018793746460",
+    "imageUrl": "/covers/x-2130256018793746460.jpg",
+    "source": "x",
+    "sourceId": "x-2130256018793746460",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132869984653345206",
+    "type": "inspiration",
+    "title": "体素 RPG 海岸与草地地形",
+    "summary": "体素草地、树木和蓝色海水在低角度阳光下形成鲜明色块，展示了可玩的 3D 地貌。",
+    "url": "https://x.com/nezox0713/status/2132869984653345206",
+    "imageUrl": "/covers/x-2132869984653345206.jpg",
+    "source": "x",
+    "sourceId": "x-2132869984653345206",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-fernflowerpixels-kupala-forest-kit",
+    "type": "inspiration",
+    "title": "Kupala 夜间体素白桦森林",
+    "summary": "白桦、发光蘑菇和岩石组成幽暗的夜间森林，低分辨率体素保持了清晰轮廓。",
+    "url": "https://fernflowerpixels.itch.io/kupala-forest-kit",
+    "imageUrl": "/covers/itch-fernflowerpixels-kupala-forest-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-fernflowerpixels-kupala-forest-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "80lv-impressive-3d-voxel-environment-set-up-in-unity",
+    "type": "inspiration",
+    "title": "Unity 体素荒野与铁轨环境",
+    "summary": "Cloud Gardens 开发者搭建的低分辨率 3D 荒野中，木质轨道穿过草丛，呈现柔和的微缩景观。",
+    "url": "https://80.lv/articles/impressive-3d-voxel-environment-set-up-in-unity",
+    "imageUrl": "/covers/80lv-impressive-3d-voxel-environment-set-up-in-unity.jpg",
+    "source": "80lv",
+    "sourceId": "80lv-impressive-3d-voxel-environment-set-up-in-unity",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2127763648416305538",
+    "type": "inspiration",
+    "title": "Valumo 村边体素草地空地",
+    "summary": "淡绿色草地连接土路和零散树木，稀疏布置的植被为体素场景留下充足空间。",
+    "url": "https://x.com/YoruRenz/status/2127763648416305538",
+    "imageUrl": "/covers/x-2127763648416305538.jpg",
+    "source": "x",
+    "sourceId": "x-2127763648416305538",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "as-Nq9Z4g",
+    "type": "inspiration",
+    "title": "方块风海底珊瑚与海草地形",
+    "summary": "蓝绿色海水中分布着方块珊瑚、沙地和海草，为水下体素地形提供了配色参考。",
+    "url": "https://www.artstation.com/artwork/Nq9Z4g",
+    "imageUrl": "/covers/as-Nq9Z4g.jpg",
+    "source": "artstation",
+    "sourceId": "as-Nq9Z4g",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2135282067869180412",
+    "type": "inspiration",
+    "title": "合金弹头风格像素群像",
+    "summary": "大小统一的战斗人员与敌人姿势各异，剪影和服装配色便于区分角色类型。",
+    "url": "https://x.com/Dez_sprites/status/2135282067869180412",
+    "imageUrl": "/covers/x-2135282067869180412.jpg",
+    "source": "x",
+    "sourceId": "x-2135282067869180412",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137555429840584753",
+    "type": "inspiration",
+    "title": "异族村民 RPG 像素精灵",
+    "summary": "十位兽人与其他异族 NPC 并列展示，耳朵、尾巴和服饰让每个村民都容易辨认。",
+    "url": "https://x.com/oxygenome/status/2137555429840584753",
+    "imageUrl": "/covers/x-2137555429840584753.jpg",
+    "source": "x",
+    "sourceId": "x-2137555429840584753",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2126142834705420694",
+    "type": "inspiration",
+    "title": "四位冒险者前后视角像素精灵",
+    "summary": "多位角色并排展示正面与背面形象，适合 RPG 队伍不同方向的行走精灵参考。",
+    "url": "https://x.com/dimpsy_boots/status/2126142834705420694",
+    "imageUrl": "/covers/x-2126142834705420694.jpg",
+    "source": "x",
+    "sourceId": "x-2126142834705420694",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-happytoonsstudio-sunvale-townfolk-npcs",
+    "type": "inspiration",
+    "title": "Sunvale 城镇居民动画像素角色",
+    "summary": "多位小镇居民分布在街道与建筑之间，人物比例与俯视地图场景协调一致。",
+    "url": "https://happytoonsstudio.itch.io/sunvale-townfolk-npcs",
+    "imageUrl": "/covers/itch-happytoonsstudio-sunvale-townfolk-npcs.jpg",
+    "source": "itch",
+    "sourceId": "itch-happytoonsstudio-sunvale-townfolk-npcs",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "as-Ba9O2r",
+    "type": "inspiration",
+    "title": "暗色奇幻原创像素角色合集",
+    "summary": "六位角色以统一站姿展示不同发型、长袍和配色，适合角色阵容设计参考。",
+    "url": "https://www.artstation.com/artwork/Ba9O2r",
+    "imageUrl": "/covers/as-Ba9O2r.jpg",
+    "source": "artstation",
+    "sourceId": "as-Ba9O2r",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134242426529153468",
+    "type": "inspiration",
+    "title": "同一像素木屋的三种调色板氛围",
+    "summary": "同一栋木屋切换白天、紫色黄昏和蓝色雪夜，只改调色板就改变了建筑氛围。",
+    "url": "https://x.com/sky_dmc/status/2134242426529153468",
+    "imageUrl": "/covers/x-2134242426529153468.jpg",
+    "source": "x",
+    "sourceId": "x-2134242426529153468",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2133200494638022888",
+    "type": "inspiration",
+    "title": "增加生活痕迹前后的像素村屋",
+    "summary": "烟囱炊烟、晾衣绳和窗边花盆让空房子变成有人居住的村庄建筑。",
+    "url": "https://x.com/sky_dmc/status/2133200494638022888",
+    "imageUrl": "/covers/x-2133200494638022888.jpg",
+    "source": "x",
+    "sourceId": "x-2133200494638022888",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "as-ndEm04",
+    "type": "inspiration",
+    "title": "等距像素风车与稻米磨坊",
+    "summary": "白色风车、旋转叶片和加工器具组合紧凑，是生产型村庄建筑的清晰范例。",
+    "url": "https://www.artstation.com/artwork/ndEm04",
+    "imageUrl": "/covers/as-ndEm04.jpg",
+    "source": "artstation",
+    "sourceId": "as-ndEm04",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "as-egxJxX",
+    "type": "inspiration",
+    "title": "紫色巨型蘑菇像素小屋",
+    "summary": "巨大的紫色蘑菇伞盖直接成为房屋屋顶，圆润轮廓与前景草地形成鲜明对比。",
+    "url": "https://www.artstation.com/artwork/egxJxX",
+    "imageUrl": "/covers/as-egxJxX.jpg",
+    "source": "artstation",
+    "sourceId": "as-egxJxX",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "as-Z03z2G",
+    "type": "inspiration",
+    "title": "PrismVille 森林中的像素公会小屋",
+    "summary": "双层公会小屋被大树、蓝花和石径环绕，建筑与周围植被融合成一个完整场景。",
+    "url": "https://www.artstation.com/artwork/Z03z2G",
+    "imageUrl": "/covers/as-Z03z2G.jpg",
+    "source": "artstation",
+    "sourceId": "as-Z03z2G",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "as-KenXyX",
+    "type": "inspiration",
+    "title": "夜间体素乡村小屋",
+    "summary": "暖黄色灯光从体素小屋的窗户透出，围栏和台阶让小型居住地更具生活感。",
+    "url": "https://www.artstation.com/artwork/KenXyX",
+    "imageUrl": "/covers/as-KenXyX.jpg",
+    "source": "artstation",
+    "sourceId": "as-KenXyX",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2127536572962635912",
+    "type": "inspiration",
+    "title": "巨型蘑菇王国体素城堡",
+    "summary": "红色城堡依山而建，蘑菇、港口和小屋构成轮廓丰富的奇幻聚落。",
+    "url": "https://x.com/MinfiniteBUILD/status/2127536572962635912",
+    "imageUrl": "/covers/x-2127536572962635912.jpg",
+    "source": "x",
+    "sourceId": "x-2127536572962635912",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2127415272122495387",
+    "type": "inspiration",
+    "title": "体素乡村农场与红色谷仓",
+    "summary": "红色谷仓、风车、筒仓和金黄色麦田组成完整农场，适合生产型建筑的体块设计。",
+    "url": "https://x.com/Blocksxh/status/2127415272122495387",
+    "imageUrl": "/covers/x-2127415272122495387.jpg",
+    "source": "x",
+    "sourceId": "x-2127415272122495387",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "as-ZZn6N",
+    "type": "inspiration",
+    "title": "体素中世纪城墙要塞村落",
+    "summary": "浅色城墙和多座塔楼围住密集的木屋，适合参考战略地图中的防御城市布局。",
+    "url": "https://www.artstation.com/artwork/ZZn6N",
+    "imageUrl": "/covers/as-ZZn6N.jpg",
+    "source": "artstation",
+    "sourceId": "as-ZZn6N",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "as-Pmka83",
+    "type": "inspiration",
+    "title": "临水围栏体素村庄",
+    "summary": "红顶农舍、风车式建筑和木栅栏沿河分布，整体呈现温暖的乡村聚落。",
+    "url": "https://www.artstation.com/artwork/Pmka83",
+    "imageUrl": "/covers/as-Pmka83.jpg",
+    "source": "artstation",
+    "sourceId": "as-Pmka83",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2127378661615534405",
+    "type": "inspiration",
+    "title": "羊皮纸魔法书 RPG 像素 UI",
+    "summary": "米色书页上排列法术列表与图标，象牙色面板与棕色边框温暖而清晰。",
+    "url": "https://x.com/PDZN_/status/2127378661615534405",
+    "imageUrl": "/covers/x-2127378661615534405.jpg",
+    "source": "x",
+    "sourceId": "x-2127378661615534405",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "as-zzXKbQ",
+    "type": "inspiration",
+    "title": "Cozy Pixel 暖棕色 UI 与 HUD 套件",
+    "summary": "奶油色对话框、棕色面板和多色状态条风格统一，适合温馨 RPG 的整体界面。",
+    "url": "https://www.artstation.com/artwork/zzXKbQ",
+    "imageUrl": "/covers/as-zzXKbQ.jpg",
+    "source": "artstation",
+    "sourceId": "as-zzXKbQ",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135420098080883169",
+    "type": "inspiration",
+    "title": "Cozy UI Start 暖色像素界面组件",
+    "summary": "暖褐色九宫格面板配上绿色按钮和物品栏，组件齐全且配色柔和。",
+    "url": "https://x.com/CoppercrumbArt/status/2135420098080883169",
+    "imageUrl": "/covers/x-2135420098080883169.jpg",
+    "source": "x",
+    "sourceId": "x-2135420098080883169",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134479537077690435",
+    "type": "inspiration",
+    "title": "朝鲜韩屋丹青像素界面",
+    "summary": "韩式丹青纹样装饰菜单与对话框，传统纹样为游戏界面提供了鲜明的文化识别。",
+    "url": "https://x.com/edgenius_store/status/2134479537077690435",
+    "imageUrl": "/covers/x-2134479537077690435.jpg",
+    "source": "x",
+    "sourceId": "x-2134479537077690435",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-crispslice-crispslice-rpg-icons",
+    "type": "inspiration",
+    "title": "CrispSlice 舒适 RPG 16×16 图标",
+    "summary": "每件武器都放在独立的深色格子里，小尺寸图标依靠清晰轮廓区分种类。",
+    "url": "https://crispslice.itch.io/crispslice-rpg-icons",
+    "imageUrl": "/covers/itch-crispslice-crispslice-rpg-icons.jpg",
+    "source": "itch",
+    "sourceId": "itch-crispslice-crispslice-rpg-icons",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-havi-io-pixel-ui-hud-kit",
+    "type": "inspiration",
+    "title": "奇幻、科幻与温馨主题像素 HUD",
+    "summary": "三套 HUD 对比展示生命条、背包和按钮，便于比较不同主题下的同一布局。",
+    "url": "https://havi-io.itch.io/pixel-ui-hud-kit",
+    "imageUrl": "/covers/itch-havi-io-pixel-ui-hud-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-havi-io-pixel-ui-hud-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137283619999883573",
+    "type": "inspiration",
+    "title": "暗色动画 HUD 与背包界面",
+    "summary": "青绿色细边框连接背包网格、状态条和底部快捷栏，暗色界面中的信息分区规整。",
+    "url": "https://x.com/ZombotXiii/status/2137283619999883573",
+    "imageUrl": "/covers/x-2137283619999883573.jpg",
+    "source": "x",
+    "sourceId": "x-2137283619999883573",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135529238401102288",
+    "type": "inspiration",
+    "title": "伐木生活技能成长像素图标",
+    "summary": "从一级到四级的伐木奖励图标体现物品升级，适合背包与科技奖励的视觉设计。",
+    "url": "https://x.com/J4VART/status/2135529238401102288",
+    "imageUrl": "/covers/x-2135529238401102288.jpg",
+    "source": "x",
+    "sourceId": "x-2135529238401102288",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132847501845615041",
+    "type": "inspiration",
+    "title": "Last Light 生存游戏背包界面改版",
+    "summary": "上下对照展示背包改版前后的布局，手持装备区与储存格分开，便于快速查看物品。",
+    "url": "https://x.com/DaisyLegacyDev/status/2132847501845615041",
+    "imageUrl": "/covers/x-2132847501845615041.jpg",
+    "source": "x",
+    "sourceId": "x-2132847501845615041",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2127505609800982960",
+    "type": "inspiration",
+    "title": "羊皮纸风格像素世界地图界面",
+    "summary": "城市标记、地图插针和放大区域放在羊皮纸地图上，适合战略游戏的世界导航界面。",
+    "url": "https://x.com/littleKitchenBW/status/2127505609800982960",
+    "imageUrl": "/covers/x-2127505609800982960.jpg",
+    "source": "x",
+    "sourceId": "x-2127505609800982960",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-29",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2137237113380982841",
     "type": "game",
     "title": "FxaBit 俯视像素场景：打开小巴后备箱（X 收藏）",
