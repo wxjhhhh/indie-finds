@@ -1,5 +1,689 @@
 [
   {
+    "id": "x-2137903641570783359",
+    "type": "game",
+    "title": "They Knew the Risks 雾夜小镇（X 收藏）",
+    "summary": "【X 收藏】作者重做了游戏的夜间景象，加入浓雾与灯光，并为这款游戏暂定名为 They Knew the Risks。画面中，墨绿森林环绕着一座灯火零散的山间小镇。",
+    "url": "https://x.com/WrongRiteGames/status/2137903641570783359",
+    "imageUrl": "/covers/x-2137903641570783359.jpg",
+    "source": "x",
+    "sourceId": "2137903641570783359",
+    "tags": [
+      "体积雾",
+      "夜景",
+      "恐怖",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137724218452369862",
+    "type": "game",
+    "title": "Lovemandoo 草地上的动作 RPG 野外战斗（X 收藏）",
+    "summary": "【X 收藏】独立动作 RPG 的野外战斗测试。几名角色在长满青草的石柱废墟旁交战，作者吐槽同伴站在一旁不动，准备尽快制作同伴 AI。",
+    "url": "https://x.com/Lovemandoo/status/2137724218452369862",
+    "imageUrl": "/covers/x-2137724218452369862.jpg",
+    "source": "x",
+    "sourceId": "2137724218452369862",
+    "tags": [
+      "动作RPG",
+      "战斗",
+      "AI",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2136646836782047722",
+    "type": "game",
+    "title": "独立开发者 AI 游戏趣味榜单（诺鸭船长3）（X 收藏）",
+    "summary": "【X 收藏】一张题为“用 AI 做游戏 :)”的趣味表情图，按不同表达方式调侃独立开发者使用 AI 制作游戏时的各种情况。作者注明只是图一乐。",
+    "url": "https://x.com/noahduck283/status/2136646836782047722",
+    "imageUrl": "/covers/x-2136646836782047722.jpg",
+    "source": "x",
+    "sourceId": "2136646836782047722",
+    "tags": [
+      "独立开发",
+      "AI游戏",
+      "趣图",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2136327397859631383",
+    "type": "game",
+    "title": "资深设计师四天制作的俯视建造游戏（X 收藏）",
+    "summary": "【X 收藏】帖子介绍一位曾在 Microsoft、Bandai Namco 等工作的资深游戏设计师用四天独立制作的游戏，并讨论 AI 对新手和专业开发者的影响。画面是俯视角的绿色草地、林地与建筑。",
+    "url": "https://x.com/JOJO_cryptoinfo/status/2136327397859631383",
+    "imageUrl": "/covers/x-2136327397859631383.jpg",
+    "source": "x",
+    "sourceId": "2136327397859631383",
+    "tags": [
+      "独立开发",
+      "俯视",
+      "建造",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138034609593942194",
+    "type": "game",
+    "title": "迷雾笼罩的中世纪岛屿村庄（kingswayfarers）",
+    "summary": "中世纪村庄建造游戏，初始时大部分土地被迷雾覆盖，只有旗塔周围可见，需要派侦察兵骑马探索。村民按日程去教堂，商人维持集市，玩家还能修建兵营、城墙和城门。",
+    "url": "https://x.com/kingswayfarers/status/2138034609593942194",
+    "imageUrl": "/covers/x-2138034609593942194.jpg",
+    "source": "x",
+    "sourceId": "2138034609593942194",
+    "tags": [
+      "城市建造",
+      "战争迷雾",
+      "生活模拟"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138010691881615396",
+    "type": "game",
+    "title": "Shamans: Sacred Earth 萨满上帝游戏",
+    "summary": "使用 Ogre3D 开发的独立上帝游戏兼实时战略游戏。作者用龙卷风横扫丘陵村庄的实机片段，解释游戏中人们为什么需要建造石头建筑。",
+    "url": "https://x.com/paroj7/status/2138010691881615396",
+    "imageUrl": "/covers/x-2138010691881615396.jpg",
+    "source": "x",
+    "sourceId": "2138010691881615396",
+    "tags": [
+      "上帝游戏",
+      "实时战略",
+      "自然灾害"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137958941669855512",
+    "type": "game",
+    "title": "World Creator 拖动鼠标生成城市（addynoven）",
+    "summary": "免费开源的城市生成工具：拖动鼠标就能长出各不相同的小房子，还能拉高楼塔，随后可以直接走进街道或飞越屋顶。演示画面是粉橙色暮光下的低多边形城市。",
+    "url": "https://x.com/addynoven/status/2137958941669855512",
+    "imageUrl": "/covers/x-2137958941669855512.jpg",
+    "source": "x",
+    "sourceId": "2137958941669855512",
+    "tags": [
+      "低多边形",
+      "城市生成",
+      "开源"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-hearth-and-warhorn",
+    "type": "game",
+    "title": "Hearth & Warhorn 低多边形城建与实时战争",
+    "summary": "Godot 制作的俯视低多边形城建游戏。玩家在明亮的大陆上修农场、筑城墙，士兵全部来自自己的市民：征兵太多田地会荒废，太少又挡不住邻国。",
+    "url": "https://papachee3.itch.io/hearth-and-warhorn",
+    "imageUrl": "/covers/itch-hearth-and-warhorn.jpg",
+    "source": "itch",
+    "sourceId": "hearth-and-warhorn",
+    "tags": [
+      "Godot",
+      "低多边形",
+      "城市建造",
+      "实时战略"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-little-crater",
+    "type": "game",
+    "title": "Little Crater 粉紫色月球殖民地",
+    "summary": "在月球环形山上整理地形，把小小前哨建成住满宇航员的聚落。可以拉伸建筑、把冰转化为水、空气和燃料，在穹顶下种花园，并铺设道路、铁路和管道。",
+    "url": "https://little-crater.itch.io/little-crater",
+    "imageUrl": "/covers/itch-little-crater.jpg",
+    "source": "itch",
+    "sourceId": "little-crater",
+    "tags": [
+      "殖民地",
+      "星球",
+      "资源模拟"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-emberworlds",
+    "type": "game",
+    "title": "Emberworlds 餘烬世界 五颗星球上帝游戏",
+    "summary": "3D 低多边形上帝游戏：在太阳熄灭前引导一个物种走向星空。五颗星球各有不同生命，玩家可以升降地形、降下雨水、闪电和火山，观察居民建村、发明、发动战争。",
+    "url": "https://dirk616.itch.io/emberworlds",
+    "imageUrl": "/covers/itch-emberworlds.jpg",
+    "source": "itch",
+    "sourceId": "emberworlds",
+    "tags": [
+      "上帝游戏",
+      "星球",
+      "低多边形",
+      "文明模拟"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-orbe-horizons",
+    "type": "game",
+    "title": "ORBE · Horizons 从彗星开始的星球演化",
+    "summary": "从一颗彗星开始，牵引流星撞击表面，让海洋填满山谷。星球会经历 20 个时代，火山喷发、文明出现；玩家可以登陆地表，独自或与朋友扫描 100 种生物。",
+    "url": "https://sulvera-group.itch.io/orbe-horizons",
+    "imageUrl": "/covers/itch-orbe-horizons.jpg",
+    "source": "itch",
+    "sourceId": "orbe-horizons",
+    "tags": [
+      "上帝游戏",
+      "星球",
+      "生态演化"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-smallways",
+    "type": "game",
+    "title": "Smallways 沿街生长的低多边形海港小镇",
+    "summary": "海港山坡上的低多边形建镇沙盒，没有金币和解锁。拖出一条街道，两侧就会长出一排房子，玩家可以继续调整屋顶，看居民搬进小镇。",
+    "url": "https://84boxes.itch.io/smallways",
+    "imageUrl": "/covers/itch-smallways.jpg",
+    "source": "itch",
+    "sourceId": "smallways",
+    "tags": [
+      "低多边形",
+      "城市建造",
+      "道路"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-disasterbrick",
+    "type": "game",
+    "title": "Disasterbrick 积木城市与物理毁灭",
+    "summary": "用小方块建设城市，铺路、划分住宅和商业区并维持供电。房屋里有楼层和家具，陨石砸下后，高楼会倾斜、倒塌，而不是直接消失。",
+    "url": "https://wolverineisland.itch.io/disasterbrick",
+    "imageUrl": "/covers/itch-disasterbrick.jpg",
+    "source": "itch",
+    "sourceId": "disasterbrick",
+    "tags": [
+      "体素",
+      "物理",
+      "城市建造",
+      "破坏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-critter-village",
+    "type": "game",
+    "title": "Critter Village 群岛体素小屋",
+    "summary": "Godot 制作的群岛体素游戏，玩家清理、粉刷和装饰荒废的小屋，等待小动物住进来。画面是一座有红色农庄、温室、风车和小船的微缩岛屿。",
+    "url": "https://ramiky.itch.io/critter-village",
+    "imageUrl": "/covers/itch-critter-village.jpg",
+    "source": "itch",
+    "sourceId": "critter-village",
+    "tags": [
+      "Godot",
+      "体素",
+      "微缩模型"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-fell-by-night",
+    "type": "game",
+    "title": "Fell by Night 日间建城夜间守城",
+    "summary": "从篝火、一间小屋和四只刺猬开始，在森林与河流间铺设街道，逐步发展房屋、生产和城墙。白天能预判夜间怪物的数量和来向，入夜后检验防线。",
+    "url": "https://aldersky.itch.io/fell-by-night",
+    "imageUrl": "/covers/itch-fell-by-night.jpg",
+    "source": "itch",
+    "sourceId": "fell-by-night",
+    "tags": [
+      "城市建造",
+      "塔防",
+      "风格化",
+      "昼夜循环"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-cursed-auction-demo",
+    "type": "game",
+    "title": "Cursed Auction PS1 风格诅咒拍卖",
+    "summary": "1994 年地下当铺里的 PS1 风格心理恐怖桌游。玩家与瘟疫炼金术士面对面，决定收下、转交、加价或烧掉桌上的古董，从中分辨诅咒物品。",
+    "url": "https://lovielot.itch.io/cursed-auction-demo",
+    "imageUrl": "/covers/itch-cursed-auction-demo.jpg",
+    "source": "itch",
+    "sourceId": "cursed-auction-demo",
+    "tags": [
+      "PSX",
+      "低多边形",
+      "恐怖"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "itch-wonderants",
+    "type": "game",
+    "title": "WonderAnts 玻璃蚁巢实时观察模拟",
+    "summary": "Three.js 制作的收割蚁群落模拟。初始只有一只蚁后和四只工蚁，玩家只投放种子、水等物品，观察蚂蚁挖洞、觅食、分享食物、育幼和清理蚁巢。",
+    "url": "https://qzqstudio.itch.io/wonderants",
+    "imageUrl": "/covers/itch-wonderants.jpg",
+    "source": "itch",
+    "sourceId": "wonderants",
+    "tags": [
+      "Three.js",
+      "殖民地模拟",
+      "生物模拟"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "steam-5587850",
+    "type": "game",
+    "title": "Seabreeze Atelier 海滨岛屿建造",
+    "summary": "可以塑造海岸线、开凿河流，并用小路和桥梁连接花园与小屋的海岛建造游戏。俯视画面中，绿岛和白色沙滩被清澈的蓝色海水包围。",
+    "url": "https://store.steampowered.com/app/5587850/",
+    "imageUrl": "/covers/steam-5587850.jpg",
+    "source": "steam",
+    "sourceId": "5587850",
+    "tags": [
+      "岛屿建造",
+      "地形编辑",
+      "河流"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "steam-3462780",
+    "type": "game",
+    "title": "Bee Space 六边形岛屿太空蜜蜂",
+    "summary": "扮演来自太空的蜜蜂，在六边形网格的小岛上种花、部署轨道科技并改造环境。游戏结合卡牌构筑，还要应对变化的天气、奇怪生物和其他干扰。",
+    "url": "https://store.steampowered.com/app/3462780/",
+    "imageUrl": "/covers/steam-3462780.jpg",
+    "source": "steam",
+    "sourceId": "3462780",
+    "tags": [
+      "六边形",
+      "星球改造",
+      "策略"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-98385",
+    "type": "game",
+    "title": "Bridge Stress Test 微缩铁路桥梁物理沙盒",
+    "summary": "Three.js 制作的微缩铁路模型游戏。玩家用木材、绳索、钢铁和石料画桥，再让火车通过，实时查看红蓝应力热力图；画面采用移轴景深。",
+    "url": "https://discourse.threejs.org/t/bridge-stress-test-three-js-miniature-railway-bridge-builder-with-tilt-shift-dof-and-truss-stress-shaders/98385",
+    "imageUrl": "/covers/threejs-forum-98385.jpg",
+    "source": "threejs",
+    "sourceId": "forum-98385",
+    "tags": [
+      "Three.js",
+      "物理",
+      "微缩模型",
+      "建造"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137882515151138831",
+    "type": "shader",
+    "title": "luccacerf 三维动画制作流程（X 收藏）",
+    "summary": "【X 收藏】作者用四个月改进自己的 3D 动画效果，这条帖子分享了相应的工作流程。画面左侧是流程说明，右侧是编辑界面和多组 3D 模型。",
+    "url": "https://x.com/luccacerf/status/2137882515151138831",
+    "imageUrl": "/covers/x-2137882515151138831.jpg",
+    "source": "x",
+    "sourceId": "2137882515151138831",
+    "tags": [
+      "3D动画",
+      "工作流",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137681499168415881",
+    "type": "shader",
+    "title": "四季变化的程序化中世纪大地图（cfenghub）（X 收藏）",
+    "summary": "【X 收藏】15 秒展示一座由算法生成的中世纪小镇，依次经历春雪消融、夏季麦浪、秋季风车与温暖灯光，以及冬季白雪覆盖松林和屋顶。",
+    "url": "https://x.com/cfenghub/status/2137681499168415881",
+    "imageUrl": "/covers/x-2137681499168415881.jpg",
+    "source": "x",
+    "sourceId": "2137681499168415881",
+    "tags": [
+      "程序化生成",
+      "季节",
+      "手绘风",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137593048309563437",
+    "type": "shader",
+    "title": "三百万草叶的小星球割草动画（devteamdrew）（X 收藏）",
+    "summary": "【X 收藏】用 6000 多行 Python 和自写渲染器制作的 3D 动画，小星球单镜头约有三百万根草，割草机会压倒并切断草叶。场景还包括布料模拟、透光效果和随位置变化的金色阳光。",
+    "url": "https://x.com/devteamdrew/status/2137593048309563437",
+    "imageUrl": "/covers/x-2137593048309563437.jpg",
+    "source": "x",
+    "sourceId": "2137593048309563437",
+    "tags": [
+      "草地",
+      "布料模拟",
+      "程序化",
+      "星球",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2133138227217224023",
+    "type": "shader",
+    "title": "草甸上的手绘大树（raygeas，Unity）（X 收藏）",
+    "summary": "【X 收藏】Unity 风格化自然场景：蓝天白云下，一棵巨大的阔叶树立在花草繁茂的山坡上，一条土路穿过前景，远处是松林。",
+    "url": "https://x.com/raygeas/status/2133138227217224023",
+    "imageUrl": "/covers/x-2133138227217224023.jpg",
+    "source": "x",
+    "sourceId": "2133138227217224023",
+    "tags": [
+      "Unity",
+      "手绘叶片",
+      "草地",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138015192269135977",
+    "type": "shader",
+    "title": "仿广重浮世绘的实时雨景 Shader（nmxmxh）",
+    "summary": "作者研究歌川广重浮世绘的雨景技法，把它做成可在浏览器中运行的实时 Shader。画面是蓝色调的山林、人物和密集的斜向雨丝。",
+    "url": "https://x.com/nmxmxh/status/2138015192269135977",
+    "imageUrl": "/covers/x-2138015192269135977.jpg",
+    "source": "x",
+    "sourceId": "2138015192269135977",
+    "tags": [
+      "雨",
+      "NPR",
+      "手绘风",
+      "Shader"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138063913568866514",
+    "type": "shader",
+    "title": "Eternal Summer 日本夏日岛屿（sousu011216）",
+    "summary": "Babylon.js 与 WebGPU 开发的 3D 探索项目，灵感来自日本夏季岛屿。当前画面是阳光照亮的海边岩石、鸟居和繁茂植被，作者正在改进光照、氛围与渲染。",
+    "url": "https://x.com/sousu011216/status/2138063913568866514",
+    "imageUrl": "/covers/x-2138063913568866514.jpg",
+    "source": "x",
+    "sourceId": "2138063913568866514",
+    "tags": [
+      "WebGPU",
+      "Babylon.js",
+      "光照",
+      "植被"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138051015018709365",
+    "type": "shader",
+    "title": "Three Waterworks 实时水面引擎（ravisparikh）",
+    "summary": "面向 Three.js 游戏的实时水引擎，目标是在浏览器中表现泡沫、飞溅、急流、拍岸浪，以及船只与水的互动。",
+    "url": "https://x.com/ravisparikh/status/2138051015018709365",
+    "imageUrl": "/covers/x-2138051015018709365.jpg",
+    "source": "x",
+    "sourceId": "2138051015018709365",
+    "tags": [
+      "Three.js",
+      "水",
+      "流体",
+      "泡沫"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138038483138609482",
+    "type": "shader",
+    "title": "单个种子生成的纯代码岛屿（jdnichollsc）",
+    "summary": "Three.js 项目由一个数字生成整座岛屿，包括鲸鱼、瀑布、随风摆动的树木、村庄和房屋内部。演示中没有任何 3D 模型或图片文件。",
+    "url": "https://x.com/jdnichollsc/status/2138038483138609482",
+    "imageUrl": "/covers/x-2138038483138609482.jpg",
+    "source": "x",
+    "sourceId": "2138038483138609482",
+    "tags": [
+      "Three.js",
+      "程序化生成",
+      "水",
+      "岛屿"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2138014001434923465",
+    "type": "shader",
+    "title": "WebGPU 地下宫殿九千块碎片崩塌（kargayasor）",
+    "summary": "Three.js WebGPU 重现伊斯坦布尔地下宫殿，并用 Jolt 预计算 9,505 块碎片的崩塌物理。橙黄色灯光下，成排石柱倒映在水面上。",
+    "url": "https://x.com/kargayasor/status/2138014001434923465",
+    "imageUrl": "/covers/x-2138014001434923465.jpg",
+    "source": "x",
+    "sourceId": "2138014001434923465",
+    "tags": [
+      "WebGPU",
+      "Three.js",
+      "物理破坏",
+      "水"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137896430660620301",
+    "type": "shader",
+    "title": "Godot 随海滩坡度变化的近岸浪（PlasticFossil）",
+    "summary": "Godot 海浪演示：海浪接近岸边时会减速，海滩坡度也会改变浪形。低垂的太阳在海面上投下一条柔和的反光。",
+    "url": "https://x.com/jettelly/status/2137896430660620301",
+    "imageUrl": "/covers/x-2137896430660620301.jpg",
+    "source": "x",
+    "sourceId": "2137896430660620301",
+    "tags": [
+      "Godot",
+      "水",
+      "海浪",
+      "Shader"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137922696478335035",
+    "type": "shader",
+    "title": "Unity 十六种实时魔法护盾（DrMaxVFX）",
+    "summary": "Unity 6 HDRP 实时特效，用自定义 HLSL Shader 和粒子制作十六种球形魔法护盾，包括火焰、冰霜、风暴、星系、血液和黑洞。",
+    "url": "https://x.com/DrMaxVFX/status/2137922696478335035",
+    "imageUrl": "/covers/x-2137922696478335035.jpg",
+    "source": "x",
+    "sourceId": "2137922696478335035",
+    "tags": [
+      "Unity",
+      "VFX",
+      "火焰",
+      "HLSL"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "x-2137840200231293346",
+    "type": "shader",
+    "title": "proto-cel 可扩散明暗边界的卡通 Shader（piparkaq）",
+    "summary": "卡通渲染 Shader，保留常见的明暗分界和可切换的投射阴影、自阴影，并允许明暗边界向两侧产生类似颜色晕染的过渡。",
+    "url": "https://x.com/piparkaq/status/2137840200231293346",
+    "imageUrl": "/covers/x-2137840200231293346.jpg",
+    "source": "x",
+    "sourceId": "2137840200231293346",
+    "tags": [
+      "NPR",
+      "卡通渲染",
+      "Shader"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-99436",
+    "type": "shader",
+    "title": "Nebula Lab WebGPU 可交互体积星云",
+    "summary": "使用自定义 WebGPU 体积光线步进渲染星云，程序化三维密度场包含空腔、丝状结构和吸收光的尘埃，并带体积自阴影。访客可以穿行其中并改变星云形状。",
+    "url": "https://discourse.threejs.org/t/nebula-lab-interactive-volumetric-nebulae-with-three-js-and-webgpu/99436",
+    "imageUrl": "/covers/threejs-forum-99436.jpg",
+    "source": "threejs",
+    "sourceId": "forum-99436",
+    "tags": [
+      "WebGPU",
+      "体积光",
+      "光线步进"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-99332",
+    "type": "shader",
+    "title": "Rahwan 无贴图沙丘与双世界变换",
+    "summary": "React Three Fiber 制作的滚动叙事场景，使用自定义 Shader 绘制地形、天空和草地。地标会随着类似侵蚀的材质效果从地面升起，埃及沙漠还可以以一圈扩散波变成土耳其草地。",
+    "url": "https://discourse.threejs.org/t/rahwan-a-scroll-told-horse-ride-through-two-worlds-r3f-custom-shaders/99332",
+    "imageUrl": "/covers/threejs-forum-99332.jpg",
+    "source": "threejs",
+    "sourceId": "forum-99332",
+    "tags": [
+      "Three.js",
+      "程序化地形",
+      "沙",
+      "草地"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-99805",
+    "type": "shader",
+    "title": "Three.js 花朵随风弯曲的春日草甸（Tibi）",
+    "summary": "Three.js 春日场景中，苔藓和小花长满字母，花瓣以不同速度绽放，蝴蝶要等花朵开够才会出现。同一个顶点着色器计算既弯曲花茎，也控制蜜蜂握住花朵时的位置。",
+    "url": "https://discourse.threejs.org/t/spring-scene-my-website/99805",
+    "imageUrl": "/covers/threejs-forum-99805.jpg",
+    "source": "threejs",
+    "sourceId": "forum-99805",
+    "tags": [
+      "Three.js",
+      "草地",
+      "风",
+      "顶点着色器"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-99808",
+    "type": "shader",
+    "title": "Too Cold to Fly 冰块折射与暴风雪（Tibi）",
+    "summary": "Three.js 冬日场景：一只戴着长围巾的蜜蜂在暴风雪中走过冰面。自定义 GLSL Shader 让冻在浊冰中的字母随着冰层产生折射扭曲。",
+    "url": "https://discourse.threejs.org/t/cold-scene-for-winter-for-my-website/99808",
+    "imageUrl": "/covers/threejs-forum-99808.jpg",
+    "source": "threejs",
+    "sourceId": "forum-99808",
+    "tags": [
+      "Three.js",
+      "冰",
+      "折射",
+      "雪"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-98401",
+    "type": "shader",
+    "title": "The Lone Oak 黄金时刻草原与体积光线",
+    "summary": "Three.js 草原场景，受影视作品开场启发。作者用自己的草地系统铺满山坡，再通过后期调色和屏幕空间光线表现黄昏阳光，总资源约 5 MB。",
+    "url": "https://discourse.threejs.org/t/the-lone-oak-realistic-grass-environment-in-three-js-inspired-by-a-knight-of-the-seven-kingdoms/98401",
+    "imageUrl": "/covers/threejs-forum-98401.jpg",
+    "source": "threejs",
+    "sourceId": "forum-98401",
+    "tags": [
+      "Three.js",
+      "草地",
+      "体积光",
+      "黄金时刻"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-98620",
+    "type": "shader",
+    "title": "Secret Garden 会生长信件的浮空花园",
+    "summary": "Three.js 浏览器小世界，每个人都有一座浮空花园。写给朋友或未来自己的信被封进种子，浇水后植物生长，完全成熟才能读信，也可以访问别人的花园。",
+    "url": "https://discourse.threejs.org/t/secret-garden-a-world-of-floating-gardens-where-letters-grow-into-flowers/98620",
+    "imageUrl": "/covers/threejs-forum-98620.jpg",
+    "source": "threejs",
+    "sourceId": "forum-98620",
+    "tags": [
+      "Three.js",
+      "低多边形",
+      "浮空岛",
+      "生长模拟"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-98380",
+    "type": "shader",
+    "title": "Kamimichi 八公里程序化鸟居山林",
+    "summary": "Three.js 浏览器步道，连续 8 公里穿过 3,776 座鸟居、杉树林、竹林和锦鲤池。地形与植被按区域流式生成，光照包含昼夜、月相和夜晚萤火虫。",
+    "url": "https://discourse.threejs.org/t/kamimichi-an-8-km-3d-trail-of-3-776-japanese-torii-gates-in-three-js/98380",
+    "imageUrl": "/covers/threejs-forum-98380.jpg",
+    "source": "threejs",
+    "sourceId": "forum-98380",
+    "tags": [
+      "Three.js",
+      "程序化生成",
+      "森林",
+      "昼夜循环"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "threejs-forum-99528",
+    "type": "shader",
+    "title": "A Little Christmas Village 维多利亚雪夜小镇",
+    "summary": "Three.js 制作的雪景球式维多利亚小镇。夜晚积雪覆盖屋顶，窗内透出暖光；玩家可以点亮广场圣诞树、乘坐火车，村民也会按自己的日程活动。",
+    "url": "https://discourse.threejs.org/t/a-little-christmas-village-an-explorable-victorian-village-in-three-js/99528",
+    "imageUrl": "/covers/threejs-forum-99528.jpg",
+    "source": "threejs",
+    "sourceId": "forum-99528",
+    "tags": [
+      "Three.js",
+      "雪",
+      "微缩城市",
+      "夜景"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
+    "id": "godot-forum-148990",
+    "type": "shader",
+    "title": "Shanhe Atlas Godot 一百五十九国实时战争地图",
+    "summary": "Godot 4.8 的全球大战略地图 Shanhe Atlas，用 18 个纯 GDScript 模块模拟 159 个国家的战争、围城、冬季损耗和贸易网络。地图还包含微型城市和实时雪线，作者称 4K 下可达 121–156 FPS。",
+    "url": "https://forum.godotengine.org/t/120-fps-in-4k-with-159-nations-at-war-in-pure-gdscript-workerthreadpool-12-phase-frame-slicing-18-module-sim-godot-4-8/148990",
+    "imageUrl": "/covers/godot-forum-148990.jpg",
+    "source": "godot",
+    "sourceId": "forum-148990",
+    "tags": [
+      "Godot",
+      "上帝视角",
+      "大战略",
+      "世界模拟"
+    ],
+    "collectedAt": "2026-12-30"
+  },
+  {
     "id": "x-2122676133275852823",
     "type": "inspiration",
     "title": "Lulu Land 等距滨海社区地形",
