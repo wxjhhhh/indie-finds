@@ -1,5 +1,705 @@
 [
   {
+    "id": "x-2137507206815785033",
+    "type": "inspiration",
+    "title": "中世纪海岛村庄像素战略地图",
+    "summary": "俯视角融合海岸线、密林、村落与小地图框，适合参考上帝视角 4X 大地图的地貌排布。",
+    "url": "https://x.com/PokeIndie/status/2137507206815785033",
+    "imageUrl": "/covers/x-2137507206815785033.jpg",
+    "source": "x",
+    "sourceId": "x-2137507206815785033",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135883149242753465",
+    "type": "inspiration",
+    "title": "樱花林与鸟居像素俯视地形",
+    "summary": "粉白樱花树、红鸟居、石灯笼与石板路交错，色彩明快且地面层次自然。",
+    "url": "https://x.com/TnTGameWorks/status/2135883149242753465",
+    "imageUrl": "/covers/x-2135883149242753465.jpg",
+    "source": "x",
+    "sourceId": "x-2135883149242753465",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137362900217974913",
+    "type": "inspiration",
+    "title": "宝可梦风像素草甸与林地过场地形",
+    "summary": "柔和绿调的草丛、灌木与花朵自然过渡，展示了经典俯视角野外的地面拼接质感。",
+    "url": "https://x.com/PokeOrbRPG/status/2137362900217974913",
+    "imageUrl": "/covers/x-2137362900217974913.jpg",
+    "source": "x",
+    "sourceId": "x-2137362900217974913",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134982682941567209",
+    "type": "inspiration",
+    "title": "横版视差森林道路像素地形图块",
+    "summary": "无缝循环的 16-bit 草坪、土坡、松树与远景云层，色彩干净且层次分明。",
+    "url": "https://x.com/ansimuz/status/2134982682941567209",
+    "imageUrl": "/covers/x-2134982682941567209.jpg",
+    "source": "x",
+    "sourceId": "x-2134982682941567209",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134944036893151553",
+    "type": "inspiration",
+    "title": "16×16 像素地牢自动拼接图块集",
+    "summary": "纯手绘无 AI 的石墓壁、苔藓遗迹与地砖自动拼接套组，结构规整实用。",
+    "url": "https://x.com/karxion/status/2134944036893151553",
+    "imageUrl": "/covers/x-2134944036893151553.jpg",
+    "source": "x",
+    "sourceId": "x-2134944036893151553",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-mileswd-switchback-mine",
+    "type": "inspiration",
+    "title": "Switchback Mine 体素矿山与铁轨微缩地形",
+    "summary": "多层草坪、岩壁、林木与矿车铁轨构成紧凑的立体微缩地貌，高低落差清晰。",
+    "url": "https://mileswd.itch.io/switchback-mine",
+    "imageUrl": "/covers/itch-mileswd-switchback-mine.jpg",
+    "source": "itch",
+    "sourceId": "itch-mileswd-switchback-mine",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-visiospectra786-voxel-farm-crops-pack",
+    "type": "inspiration",
+    "title": "体素农场与作物微缩岛地形",
+    "summary": "耕地、水渠、木栅栏与风车围合成明快的体素农田板块，适合参考 3D 地块生态。",
+    "url": "https://visiospectra786.itch.io/voxel-farm-crops-pack",
+    "imageUrl": "/covers/itch-visiospectra786-voxel-farm-crops-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-visiospectra786-voxel-farm-crops-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-themeanonedev-low-poly-blocky-world-free-pack",
+    "type": "inspiration",
+    "title": "Blocky World 方块体素溪流与樱花林地形",
+    "summary": "浅蓝溪流穿过草地与樱花树林，低多边形体素边缘清晰、色彩清爽。",
+    "url": "https://themeanonedev.itch.io/low-poly-blocky-world-free-pack",
+    "imageUrl": "/covers/itch-themeanonedev-low-poly-blocky-world-free-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-themeanonedev-low-poly-blocky-world-free-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2137520739603640626",
+    "type": "inspiration",
+    "title": "Crimson Forest 绯红森林体素光影地形",
+    "summary": "高对比绯红树冠与冷白月光交织，用体素块堆叠出极具氛围感的纵深密林。",
+    "url": "https://x.com/Vonavski/status/2137520739603640626",
+    "imageUrl": "/covers/x-2137520739603640626.jpg",
+    "source": "x",
+    "sourceId": "x-2137520739603640626",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-pocket-heart-voxel-space-armada",
+    "type": "inspiration",
+    "title": "火星红岩峡谷体素地貌与前哨",
+    "summary": "赤红岩台、砂地与体素前哨基地形成硬朗的异星地形轮廓，材质色块辨识度高。",
+    "url": "https://pocket-heart.itch.io/voxel-space-armada",
+    "imageUrl": "/covers/itch-pocket-heart-voxel-space-armada.jpg",
+    "source": "itch",
+    "sourceId": "itch-pocket-heart-voxel-space-armada",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2136817556765782205",
+    "type": "inspiration",
+    "title": "像素角色 96px/48px/32px 多尺寸缩放参考",
+    "summary": "同一角色在三种像素分辨率下的精简取舍对比，极适合推敲游戏角色像素比例。",
+    "url": "https://x.com/eida_no_da/status/2136817556765782205",
+    "imageUrl": "/covers/x-2136817556765782205.jpg",
+    "source": "x",
+    "sourceId": "x-2136817556765782205",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136587532834157042",
+    "type": "inspiration",
+    "title": "经典横版动作像素角色完整精灵表",
+    "summary": "高密度动作精灵表涵盖奔跑、攻击、跳跃与特效帧，轮廓紧凑且动态可读性强。",
+    "url": "https://x.com/Saxxzon/status/2136587532834157042",
+    "imageUrl": "/covers/x-2136587532834157042.jpg",
+    "source": "x",
+    "sourceId": "x-2136587532834157042",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135044253029986323",
+    "type": "inspiration",
+    "title": "16-bit 紫色战斗无人机充能精灵表",
+    "summary": "3×3 帧序列完整呈现漂浮与蓄力开火动画，剪影利落、亮黄电光点缀醒目。",
+    "url": "https://x.com/ansimuz/status/2135044253029986323",
+    "imageUrl": "/covers/x-2135044253029986323.jpg",
+    "source": "x",
+    "sourceId": "x-2135044253029986323",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2132668138676244483",
+    "type": "inspiration",
+    "title": "像素人物从结构线稿到上色拆分",
+    "summary": "并排展示像素角色的骨架线稿、基础铺色与光影细化，清晰呈现像素造型流程。",
+    "url": "https://x.com/hl08717/status/2132668138676244483",
+    "imageUrl": "/covers/x-2132668138676244483.jpg",
+    "source": "x",
+    "sourceId": "x-2132668138676244483",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134121551679168712",
+    "type": "inspiration",
+    "title": "百种花色微缩像素猫咪精灵合集",
+    "summary": "高密度排列的不同品种与毛色像素猫头像，极简像素格内仍保持高辨识度。",
+    "url": "https://x.com/MeowlightStudio/status/2134121551679168712",
+    "imageUrl": "/covers/x-2134121551679168712.jpg",
+    "source": "x",
+    "sourceId": "x-2134121551679168712",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137960943229288927",
+    "type": "inspiration",
+    "title": "等距像素建筑五阶段建造与损毁演化",
+    "summary": "同一建筑拆分地基、半成品、完工、受损、废墟五态，极适合策略与城建游戏参考。",
+    "url": "https://x.com/MAZ_HQC/status/2137960943229288927",
+    "imageUrl": "/covers/x-2137960943229288927.jpg",
+    "source": "x",
+    "sourceId": "x-2137960943229288927",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137274613059244287",
+    "type": "inspiration",
+    "title": "冰封暗黑哥特像素城堡",
+    "summary": "高耸尖塔、雪覆城墙与冷灰蓝夜景营造厚重史诗感，建筑群剪影极具张力。",
+    "url": "https://x.com/DemonsRevival/status/2137274613059244287",
+    "imageUrl": "/covers/x-2137274613059244287.jpg",
+    "source": "x",
+    "sourceId": "x-2137274613059244287",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138022851152146880",
+    "type": "inspiration",
+    "title": "等距像素大木船与暖灯码头",
+    "summary": "精准等距视角下的帆船、木栈道与灯火小屋，水面反光与木质细节十分耐看。",
+    "url": "https://x.com/HermitPixl/status/2138022851152146880",
+    "imageUrl": "/covers/x-2138022851152146880.jpg",
+    "source": "x",
+    "sourceId": "x-2138022851152146880",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137866105087783307",
+    "type": "inspiration",
+    "title": "雨夜中世纪像素城堡大门",
+    "summary": "石砌城门、红蓝旌旗与雨夜水洼倒影相互呼应，展现出色的 2D 建筑氛围塑造。",
+    "url": "https://x.com/ForgetMeVale/status/2137866105087783307",
+    "imageUrl": "/covers/x-2137866105087783307.jpg",
+    "source": "x",
+    "sourceId": "x-2137866105087783307",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136388573469323691",
+    "type": "inspiration",
+    "title": "俯视角中世纪奇幻木石民居",
+    "summary": "红瓦木梁屋顶、石砌墙面与门口木桶杂物搭配草地石路，城镇建筑质感自然。",
+    "url": "https://x.com/WinlusoftGames/status/2136388573469323691",
+    "imageUrl": "/covers/x-2136388573469323691.jpg",
+    "source": "x",
+    "sourceId": "x-2136388573469323691",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-mileswd-gable-and-glow",
+    "type": "inspiration",
+    "title": "Gable & Glow 体素青瓦尖顶商铺",
+    "summary": "16px/32px 精度的青瓦木构街铺，暖黄橱窗灯光与屋檐细节让体素建筑充满生机。",
+    "url": "https://mileswd.itch.io/gable-and-glow",
+    "imageUrl": "/covers/itch-mileswd-gable-and-glow.jpg",
+    "source": "itch",
+    "sourceId": "itch-mileswd-gable-and-glow",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-niphon-cozy-voxel-village-3d-pack",
+    "type": "inspiration",
+    "title": "Cozy Voxel Village 温馨体素村庄建筑套组",
+    "summary": "红瓦农舍、风车与石井组成模块化体素村落模型，造型简洁清爽、色彩和谐。",
+    "url": "https://niphon.itch.io/cozy-voxel-village-3d-pack",
+    "imageUrl": "/covers/itch-niphon-cozy-voxel-village-3d-pack.jpg",
+    "source": "itch",
+    "sourceId": "itch-niphon-cozy-voxel-village-3d-pack",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-marginwright-pho-street-voxel",
+    "type": "inspiration",
+    "title": "Pho Street 夜间越南街区体素建筑群",
+    "summary": "骑楼商铺、霓虹招牌与街头摊位以体素细致还原，暖色夜景照明氛围浓郁。",
+    "url": "https://marginwright.itch.io/pho-street-voxel",
+    "imageUrl": "/covers/itch-marginwright-pho-street-voxel.jpg",
+    "source": "itch",
+    "sourceId": "itch-marginwright-pho-street-voxel",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-pocket-heart-nightwire",
+    "type": "inspiration",
+    "title": "Nightwire 赛博朋克霓虹体素城市街区",
+    "summary": "高密度立体体素楼宇与粉青霓虹灯箱交织，展示了复杂现代体素建筑群的排布。",
+    "url": "https://pocket-heart.itch.io/nightwire",
+    "imageUrl": "/covers/itch-pocket-heart-nightwire.jpg",
+    "source": "itch",
+    "sourceId": "itch-pocket-heart-nightwire",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2137031779567742999",
+    "type": "inspiration",
+    "title": "黑石与青瓦体素异界传送门建筑",
+    "summary": "对称暗石雕柱、提灯与青绿瓦顶包覆紫色能量门，建筑比例稳重且配色克制。",
+    "url": "https://x.com/Blocksxh/status/2137031779567742999",
+    "imageUrl": "/covers/x-2137031779567742999.jpg",
+    "source": "x",
+    "sourceId": "x-2137031779567742999",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2133485241767690385",
+    "type": "inspiration",
+    "title": "Valendor 像素策略游戏科技树面板",
+    "summary": "清晰的分阶段节点卡片、图标与暖金细框，直接可参考 4X 战略游戏的科技树排版。",
+    "url": "https://x.com/IberWolfStudios/status/2133485241767690385",
+    "imageUrl": "/covers/x-2133485241767690385.jpg",
+    "source": "x",
+    "sourceId": "x-2133485241767690385",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134287640841089060",
+    "type": "inspiration",
+    "title": "Taskbar Kingdom 三分支像素技能树 UI",
+    "summary": "三大分支列清晰分区，顶部资源条与按钮层次分明，紧凑界面下信息依然易读。",
+    "url": "https://x.com/EfalGames/status/2134287640841089060",
+    "imageUrl": "/covers/x-2134287640841089060.jpg",
+    "source": "x",
+    "sourceId": "x-2134287640841089060",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137933276048425018",
+    "type": "inspiration",
+    "title": "Lume's Compendium 暖米黄像素图鉴界面",
+    "summary": "左侧深棕物品格配右侧暖沙象牙白详情页，极贴合轻暖沙色像素面板的视觉方向。",
+    "url": "https://x.com/jasonkab/status/2137933276048425018",
+    "imageUrl": "/covers/x-2137933276048425018.jpg",
+    "source": "x",
+    "sourceId": "x-2137933276048425018",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2134618692092895476",
+    "type": "inspiration",
+    "title": "像素养成游戏主界面与属性状态栏",
+    "summary": "暖棕木质细框包裹角色数值、日历与功能按钮，像素图标与文字对齐考究。",
+    "url": "https://x.com/luda_press/status/2134618692092895476",
+    "imageUrl": "/covers/x-2134618692092895476.jpg",
+    "source": "x",
+    "sourceId": "x-2134618692092895476",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2135884126037397693",
+    "type": "inspiration",
+    "title": "像素轮盘技能选择与武器属性 HUD",
+    "summary": "中心放射状圆环选单搭配左下简洁武器数值条，深色底面上高亮焦点明确。",
+    "url": "https://x.com/Sp3culo/status/2135884126037397693",
+    "imageUrl": "/covers/x-2135884126037397693.jpg",
+    "source": "x",
+    "sourceId": "x-2135884126037397693",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2136206987105009778",
+    "type": "inspiration",
+    "title": "Pixel Glitch 151 节点放射状像素技能树",
+    "summary": "红绿青三色连线展开大型像素天赋网络，展示了高节点密度下的视觉分组方式。",
+    "url": "https://x.com/TinyDepthStudio/status/2136206987105009778",
+    "imageUrl": "/covers/x-2136206987105009778.jpg",
+    "source": "x",
+    "sourceId": "x-2136206987105009778",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137830402429776235",
+    "type": "inspiration",
+    "title": "Scrapwood 像素卡牌诊断与战斗 HUD",
+    "summary": "顶部血条回合状态与底部像素卡牌区布局利落，数值图标直观易扫读。",
+    "url": "https://x.com/playmorustudio/status/2137830402429776235",
+    "imageUrl": "/covers/x-2137830402429776235.jpg",
+    "source": "x",
+    "sourceId": "x-2137830402429776235",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-humblepixel-super-asset-bundle-5-mini-pocket-status",
+    "type": "inspiration",
+    "title": "Mini Pocket Status 暖沙米白口袋状态与地图 UI",
+    "summary": "米白纸面底板配轻像素边框，涵盖角色状态卡与世界地图页，清爽现代不厚重。",
+    "url": "https://humblepixel.itch.io/super-asset-bundle-5-mini-pocket-status",
+    "imageUrl": "/covers/itch-humblepixel-super-asset-bundle-5-mini-pocket-status.jpg",
+    "source": "itch",
+    "sourceId": "itch-humblepixel-super-asset-bundle-5-mini-pocket-status",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-paperhatlizard-cryos-mini-gui",
+    "type": "inspiration",
+    "title": "Cryo's Mini GUI 复古羊皮纸像素属性面板",
+    "summary": "温暖羊皮纸底色搭配清晰像素小图标与数值列表，小尺寸面板可读性出色。",
+    "url": "https://paperhatlizard.itch.io/cryos-mini-gui",
+    "imageUrl": "/covers/itch-paperhatlizard-cryos-mini-gui.jpg",
+    "source": "itch",
+    "sourceId": "itch-paperhatlizard-cryos-mini-gui",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-toffeecraft-ui-user-interface-medieval",
+    "type": "inspiration",
+    "title": "中世纪暖米色像素游戏 UI 套件",
+    "summary": "暖沙奶油色面板配轻木质按钮、血条与头像框，贴合轻量现代像素 UI 风格。",
+    "url": "https://toffeecraft.itch.io/ui-user-interface-medieval",
+    "imageUrl": "/covers/itch-toffeecraft-ui-user-interface-medieval.jpg",
+    "source": "itch",
+    "sourceId": "itch-toffeecraft-ui-user-interface-medieval",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2026-12-30",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "x-2137903641570783359",
     "type": "game",
     "title": "They Knew the Risks 雾夜小镇（X 收藏）",
