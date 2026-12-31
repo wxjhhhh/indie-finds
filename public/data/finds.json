@@ -1,5 +1,684 @@
 [
   {
+    "id": "x-2138215419391713505",
+    "type": "game",
+    "title": "Mostly Sunny 僵尸生存实机（X 收藏）",
+    "summary": "【X 收藏】韩国独立开发者 @arti_memo 发布的僵尸生存游戏《Mostly Sunny》开发实录，演示面对大群僵尸时权衡风险与收益、放弃搜刮商店转往他处的生存探索体验。",
+    "url": "https://x.com/arti_memo/status/2138215419391713505",
+    "imageUrl": "/covers/x-2138215419391713505.jpg",
+    "source": "x",
+    "sourceId": "2138215419391713505",
+    "tags": [
+      "生存",
+      "僵尸",
+      "俯视",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2137924149515538889",
+    "type": "game",
+    "title": "Poita_ 独立 RTS 开发日志（X 收藏）",
+    "summary": "【X 收藏】独立开发者 @Poita_ 分享自研 RTS 的重要里程碑：在不作弊的前提下，游戏内的 AI 首次在完整对局中击败了开发者本人。",
+    "url": "https://x.com/Poita_/status/2137924149515538889",
+    "imageUrl": "/covers/x-2137924149515538889.jpg",
+    "source": "x",
+    "sourceId": "2137924149515538889",
+    "tags": [
+      "RTS",
+      "策略",
+      "AI",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2137885416418336881",
+    "type": "game",
+    "title": "RE_TACOS 独立动作 RPG 武器实机（X 收藏）",
+    "summary": "【X 收藏】日本开发者 @RE_TACOS 展示自研动作 RPG 中刚解锁的强力新武器实机表现，打击反馈与视觉特效非常爽快。",
+    "url": "https://x.com/RE_TACOS/status/2137885416418336881",
+    "imageUrl": "/covers/x-2137885416418336881.jpg",
+    "source": "x",
+    "sourceId": "2137885416418336881",
+    "tags": [
+      "动作RPG",
+      "实机",
+      "特效",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138041473824117030",
+    "type": "game",
+    "title": "CRTG-64 体素拟真控制台卡牌游戏（X 收藏）",
+    "summary": "【X 收藏】@commandertt 展示体素风格 3D 硬件控制台界面游戏《CRTG-64》，强调机械按键、拨杆与操作音效带来的触觉沉浸感。",
+    "url": "https://x.com/commandertt/status/2138041473824117030",
+    "imageUrl": "/covers/x-2138041473824117030.jpg",
+    "source": "x",
+    "sourceId": "2138041473824117030",
+    "tags": [
+      "体素",
+      "微缩",
+      "UI质感",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138258135605182589",
+    "type": "game",
+    "title": "lukas_undefined 专业交通工程级 3D 城市建造",
+    "summary": "独立开发者 @lukas_undefined 为自己的 3D 城市建造游戏引入专业交通工程软件思路，实装了 3D 车辆转弯扫掠路径分析、可碾压路缘石和可拖拽停止线。",
+    "url": "https://x.com/lukas_undefined/status/2138258135605182589",
+    "imageUrl": "/covers/x-2138258135605182589.jpg",
+    "source": "x",
+    "sourceId": "2138258135605182589",
+    "tags": [
+      "城市建造",
+      "道路系统",
+      "模拟",
+      "3D"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138392274035998941",
+    "type": "game",
+    "title": "Three.js + GLSL 50v50 二战浏览器 3D 射击（rockyfellr）",
+    "summary": "基于 Three.js 与 GLSL 打造的浏览器 50v50 二战 3D 射击游戏，包含 1 平方公里程序化生成地形、可破坏建筑、爆炸特效、动态天气及坦克飞机载具。",
+    "url": "https://x.com/rockyfellr/status/2138392274035998941",
+    "imageUrl": "/covers/x-2138392274035998941.jpg",
+    "source": "x",
+    "sourceId": "2138392274035998941",
+    "tags": [
+      "Three.js",
+      "GLSL",
+      "程序化地形",
+      "破坏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138229614875115637",
+    "type": "game",
+    "title": "Godot 可旋转视角 3D 像素风俯视新作（nicolaspetton）",
+    "summary": "开发者 @nicolaspetton 用 Godot + Blender + Aseprite 制作的新作：看似传统 2D 俯视像素画，实则为完整 3D 场景且支持自由旋转镜头。",
+    "url": "https://x.com/nicolaspetton/status/2138229614875115637",
+    "imageUrl": "/covers/x-2138229614875115637.jpg",
+    "source": "x",
+    "sourceId": "2138229614875115637",
+    "tags": [
+      "Godot",
+      "3D像素",
+      "风格化",
+      "俯视"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138367525876281783",
+    "type": "game",
+    "title": "Three.js 便携式 3D 珊瑚礁水族箱模拟（FajnyRadziu）",
+    "summary": "常年在海上工作的开发者用 Three.js/WebGL 打造的随身 3D 海水珊瑚礁缸模拟，可挑选鱼类、重新布置珊瑚造景并轻触水面喂食。",
+    "url": "https://x.com/FajnyRadziu/status/2138367525876281783",
+    "imageUrl": "/covers/x-2138367525876281783.jpg",
+    "source": "x",
+    "sourceId": "2138367525876281783",
+    "tags": [
+      "Three.js",
+      "生态模拟",
+      "箱庭",
+      "水体"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-100007",
+    "type": "game",
+    "title": "Blast Radius（Three.js 无服务器联机 3D RTS）",
+    "summary": "基于 Three.js r186 开发的浏览器 3D 即时战略游戏，无需中心游戏服务器即可进行在线对战，开箱即玩。",
+    "url": "https://discourse.threejs.org/t/blast-radius-a-3d-rts-with-online-matches-and-no-game-server-three-js-r186/100007",
+    "imageUrl": "/covers/threejs-100007.jpg",
+    "source": "threejs",
+    "sourceId": "100007",
+    "tags": [
+      "Three.js",
+      "RTS",
+      "3D",
+      "策略"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-99818",
+    "type": "game",
+    "title": "Neural Overdrive（3000 同屏敌人 3D 弹幕割草）",
+    "summary": "Three.js 3D 弹幕生存游戏，采用零拷贝 WASM 粒子管线、自适应泛光与程序化音频，支持同屏 3000 名敌人流畅运行。",
+    "url": "https://discourse.threejs.org/t/neural-overdrive-3-000-enemy-3d-bullet-heaven-zero-copy-wasm-particles-adaptive-bloom-procedural-audio/99818",
+    "imageUrl": "/covers/threejs-99818.jpg",
+    "source": "threejs",
+    "sourceId": "99818",
+    "tags": [
+      "Three.js",
+      "WASM",
+      "粒子",
+      "3D"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-99816",
+    "type": "game",
+    "title": "Turbo Tour（9.6 km 风格化日本海岸 3D 竞速）",
+    "summary": "Three.js r187 + WebGL2 打造的 9.6 公里风格化日本海岸线 3D 赛车游戏，整包仅 6.37 MB 且支持手柄震动反馈。",
+    "url": "https://discourse.threejs.org/t/turbo-tour-9-6-km-stylized-japanese-coastal-racer-in-three-js-r187-6-37-mb-total-webgl2-controller-haptics/99816",
+    "imageUrl": "/covers/threejs-99816.jpg",
+    "source": "threejs",
+    "sourceId": "99816",
+    "tags": [
+      "Three.js",
+      "WebGL2",
+      "风格化",
+      "竞速"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "itch-foundry-tides",
+    "type": "game",
+    "title": "万厂之城 · Foundry Tides",
+    "summary": "中文界面的 3D 工业城建与工厂模拟游戏：从第一台风机起步，铺设跨海铁路与产业链，逐步建起庞大的海滨工业城。",
+    "url": "https://studentxhf.itch.io/foundry-tides",
+    "imageUrl": "/covers/itch-foundry-tides.jpg",
+    "source": "itch",
+    "sourceId": "foundry-tides",
+    "tags": [
+      "3D",
+      "工厂",
+      "城市建造",
+      "铁路"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "itch-delin-wilds",
+    "type": "game",
+    "title": "Delin Wilds（델린 와일즈）",
+    "summary": "在瀑布之畔经营并壮大一座微缩村庄的体素风 3D 模拟经营游戏，画面清新紧凑。",
+    "url": "https://handante.itch.io/delin-wilds",
+    "imageUrl": "/covers/itch-delin-wilds.jpg",
+    "source": "itch",
+    "sourceId": "delin-wilds",
+    "tags": [
+      "体素",
+      "村庄建造",
+      "模拟经营",
+      "3D"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "itch-cozy-cataclysm",
+    "type": "game",
+    "title": "Cozy Cataclysm",
+    "summary": "先亲手建造一座温馨的城堡小岛，再召唤陨石把它炸毁，并支持时光倒流与重建的物理破坏城建沙盒。",
+    "url": "https://cozycataclysm.itch.io/cozy-cataclysm",
+    "imageUrl": "/covers/itch-cozy-cataclysm.jpg",
+    "source": "itch",
+    "sourceId": "cozy-cataclysm",
+    "tags": [
+      "城堡建造",
+      "沙盒",
+      "物理破坏",
+      "风格化"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "itch-little-skerry",
+    "type": "game",
+    "title": "Little Skerry",
+    "summary": "在一座袖珍海岛上慢慢搭建聚落、恢复古老灯塔光芒的迷你岛屿建造游戏。",
+    "url": "https://gloomkiln.itch.io/little-skerry",
+    "imageUrl": "/covers/itch-little-skerry.jpg",
+    "source": "itch",
+    "sourceId": "little-skerry",
+    "tags": [
+      "海岛建造",
+      "微缩",
+      "治愈",
+      "策略"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "itch-xi-7-colony",
+    "type": "game",
+    "title": "Xi-7 Colony",
+    "summary": "发生在草地大小迷你星球上的温馨蚁群殖民地建造游戏，统筹采集、扩巢与星球生态。",
+    "url": "https://last-light-studio.itch.io/xi-7-colony",
+    "imageUrl": "/covers/itch-xi-7-colony.jpg",
+    "source": "itch",
+    "sourceId": "xi-7-colony",
+    "tags": [
+      "殖民地",
+      "星球",
+      "模拟",
+      "建造"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "steam-5802350",
+    "type": "game",
+    "title": "Desktop God",
+    "summary": "一款常驻 Windows 任务栏的上帝视角桌面文明模拟：袖珍机械族会在你的窗口边缘自行聚居、发展并随你的日常键鼠操作演化。",
+    "url": "https://store.steampowered.com/app/5802350/",
+    "imageUrl": "/covers/steam-5802350.jpg",
+    "source": "steam",
+    "sourceId": "5802350",
+    "tags": [
+      "上帝模拟",
+      "文明",
+      "桌面挂机",
+      "Steam"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "steam-4593890",
+    "type": "game",
+    "title": "Desktop Planet",
+    "summary": "生活在桌面上的 3D 迷你星球工厂建造游戏：旋转球形行星、开采矿脉、铺设传送带产线，并派出舰队开拓边境新世界。",
+    "url": "https://store.steampowered.com/app/4593890/",
+    "imageUrl": "/covers/steam-4593890.jpg",
+    "source": "steam",
+    "sourceId": "4593890",
+    "tags": [
+      "3D星球",
+      "工厂",
+      "自动化",
+      "Steam"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "steam-5559790",
+    "type": "game",
+    "title": "Brickin' A Toy Town Demo",
+    "summary": "敲碎方块收集材料、搭建可爱积木屋，把小小采石场一步步发展成有小帮手和直升机的热闹玩具小镇。",
+    "url": "https://store.steampowered.com/app/5559790/",
+    "imageUrl": "/covers/steam-5559790.jpg",
+    "source": "steam",
+    "sourceId": "5559790",
+    "tags": [
+      "玩具风",
+      "积木城建",
+      "3D",
+      "Steam"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "steam-5804740",
+    "type": "game",
+    "title": "Dome Sweet Dome",
+    "summary": "在北极冰原共建冰屋奇观的殖民自动化游戏：冻结冰块、打磨雕花，用传送带和勤劳企鹅实现全自动流水线。",
+    "url": "https://store.steampowered.com/app/5804740/",
+    "imageUrl": "/covers/steam-5804740.jpg",
+    "source": "steam",
+    "sourceId": "5804740",
+    "tags": [
+      "殖民地",
+      "自动化",
+      "风格化",
+      "Steam"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138231792188465258",
+    "type": "shader",
+    "title": "DeoPixel 复古低面像素质感越野车微缩场景（X 收藏）",
+    "summary": "【X 收藏】@DeoPixel 发布的复古低面 3D 微缩场景作品：暖黄车灯照亮暗夜草丛中的探险越野卡车与背包旅人，像素纹理与立体光影融合度极高。",
+    "url": "https://x.com/DeoPixel/status/2138231792188465258",
+    "imageUrl": "/covers/x-2138231792188465258.jpg",
+    "source": "x",
+    "sourceId": "2138231792188465258",
+    "tags": [
+      "低面3D",
+      "像素纹理",
+      "微缩场景",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138214008645624154",
+    "type": "shader",
+    "title": "threepipe 浏览器全程序化实时网格沙盒（X 收藏）",
+    "summary": "【X 收藏】@repalash 演示基于 threepipe 的浏览器 3D 沙盒，所有模型均在运行时实时生成真实可定制几何网格，无烘焙、无取巧，任意浏览器直接运行。",
+    "url": "https://x.com/repalash/status/2138214008645624154",
+    "imageUrl": "/covers/x-2138214008645624154.jpg",
+    "source": "x",
+    "sourceId": "2138214008645624154",
+    "tags": [
+      "程序化网格",
+      "Three.js",
+      "WebGL",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138065073989951578",
+    "type": "shader",
+    "title": "手绘 NPR 风格 3D 奇幻世界生成器（X 收藏）",
+    "summary": "【X 收藏】@arram 展示的交互式 3D 奇幻世界生成器，支持滑块实时调节山高、台地、降雨河流、岩层倾角、树林与城镇农田，带手绘描边渲染与漫步视角。",
+    "url": "https://x.com/arram/status/2138065073989951578",
+    "imageUrl": "/covers/x-2138065073989951578.jpg",
+    "source": "x",
+    "sourceId": "2138065073989951578",
+    "tags": [
+      "程序化地形",
+      "NPR",
+      "手绘风格",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138193756213964887",
+    "type": "shader",
+    "title": "WebGPU + WASM 程序化骨骼肌肉皮肤组织模拟（X 收藏）",
+    "summary": "【X 收藏】@jezell 基于 WebGPU + Flocker + WASM 实现的角色自定义与实时组织物理模拟系统，骨骼、肌肉与皮肤全部程序化实时解算，无任何静态烘焙网格。",
+    "url": "https://x.com/jezell/status/2138193756213964887",
+    "imageUrl": "/covers/x-2138193756213964887.jpg",
+    "source": "x",
+    "sourceId": "2138193756213964887",
+    "tags": [
+      "WebGPU",
+      "WASM",
+      "物理模拟",
+      "程序化",
+      "X收藏"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2137999904370802897",
+    "type": "shader",
+    "title": "Unreal Engine 艺术可控风格化程序草地 Shader（im_galad）",
+    "summary": "@im_galad 在虚幻引擎中打造的完全艺术可控风格化程序草地，重点打磨了远近 LOD 过渡与草地和地表的无缝混合效果（单条获赞超 3000）。",
+    "url": "https://x.com/im_galad/status/2137999904370802897",
+    "imageUrl": "/covers/x-2137999904370802897.jpg",
+    "source": "x",
+    "sourceId": "2137999904370802897",
+    "tags": [
+      "Unreal",
+      "草地Shader",
+      "NPR",
+      "程序化"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138239557304762816",
+    "type": "shader",
+    "title": "Distant Lush Grass 远景茂密草地 Shader 实测（tonyfacaldo）",
+    "summary": "@tonyfacaldo 实测「Distant Lush Grass」远景草地着色器方案，展现大面积起伏草坡在远距离下的茂密层次与风动光影。",
+    "url": "https://x.com/tonyfacaldo/status/2138239557304762816",
+    "imageUrl": "/covers/x-2138239557304762816.jpg",
+    "source": "x",
+    "sourceId": "2138239557304762816",
+    "tags": [
+      "草地",
+      "Shader",
+      "植被",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138327078529269829",
+    "type": "shader",
+    "title": "独立 3D 粒子编辑器：支持导出 Godot / Unity / Blender（exope_art）",
+    "summary": "@exope_art 推出独立 3D 粒子特效制作工具，可直观编辑风格化 3D 粒子并直接导出到 Godot、Unity 与 Blender 项目中使用。",
+    "url": "https://x.com/exope_art/status/2138327078529269829",
+    "imageUrl": "/covers/x-2138327078529269829.jpg",
+    "source": "x",
+    "sourceId": "2138327078529269829",
+    "tags": [
+      "3D粒子",
+      "VFX",
+      "Godot",
+      "Unity"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138372127212380181",
+    "type": "shader",
+    "title": "全景图转可编辑 GLSL 程序化 3D 世界（gokayfem）",
+    "summary": "@gokayfem 实验将生成的 360° 全景图在 GLSL 中重建为可实时编辑的程序化世界，为快速原型验证世界生成提供新思路。",
+    "url": "https://x.com/gokayfem/status/2138372127212380181",
+    "imageUrl": "/covers/x-2138372127212380181.jpg",
+    "source": "x",
+    "sourceId": "2138372127212380181",
+    "tags": [
+      "GLSL",
+      "程序化世界",
+      "Shader"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138274428412920215",
+    "type": "shader",
+    "title": "Fluid Figure Three.js / WebGL 流体人形开源 Demo（sabosugi）",
+    "summary": "@sabosugi 公开「Fluid Figure」交互式流体 Shader Demo 与完整源码，使用 Three.js + WebGL 渲染随动流淌的光泽流体形体。",
+    "url": "https://x.com/sabosugi/status/2138274428412920215",
+    "imageUrl": "/covers/x-2138274428412920215.jpg",
+    "source": "x",
+    "sourceId": "2138274428412920215",
+    "tags": [
+      "Three.js",
+      "流体",
+      "WebGL",
+      "开源"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138392183371895099",
+    "type": "shader",
+    "title": "可微 Shader 语言：WebGPU 光谱路径追踪梯度拟合（mattdesl）",
+    "summary": "@mattdesl 展示自研可微着色器语言，可通过梯度下降自动拟合任意着色器参数并结合光谱路径追踪渲染，支持 WebGPU、WASM 与 Metal 后端。",
+    "url": "https://x.com/mattdesl/status/2138392183371895099",
+    "imageUrl": "/covers/x-2138392183371895099.jpg",
+    "source": "x",
+    "sourceId": "2138392183371895099",
+    "tags": [
+      "WebGPU",
+      "路径追踪",
+      "可微Shader",
+      "图形学"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138304727263908211",
+    "type": "shader",
+    "title": "水体 Shader 与水下潜入后处理材质（DannyMacFinn）",
+    "summary": "独立开发者 @DannyMacFinn 展示为项目《Assiah》制作的水体着色器，搭配潜入水下时无缝切换的后处理折射与色调材质。",
+    "url": "https://x.com/DannyMacFinn/status/2138304727263908211",
+    "imageUrl": "/covers/x-2138304727263908211.jpg",
+    "source": "x",
+    "sourceId": "2138304727263908211",
+    "tags": [
+      "水体Shader",
+      "后处理",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138256385108480490",
+    "type": "shader",
+    "title": "零粒子 251 行 Unity 火焰 Shader（MD_IndieDevGame）",
+    "summary": "@MD_IndieDevGame 不用视频、不用粒子系统，仅靠 16 张平面卡片、1 张极小贴图和 251 行 Unity Shader 代码就做出了跃动逼真的火焰效果。",
+    "url": "https://x.com/MD_IndieDevGame/status/2138256385108480490",
+    "imageUrl": "/covers/x-2138256385108480490.jpg",
+    "source": "x",
+    "sourceId": "2138256385108480490",
+    "tags": [
+      "Unity",
+      "火焰Shader",
+      "技术美术"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138129353720611117",
+    "type": "shader",
+    "title": "音频驱动 Raymarching 焦散光效 Shader（rikard_io）",
+    "summary": "@rikard_io 将光线步进（Raymarching）焦散光效与自研 WebAudio 加法合成器实时联动，随程序化音频律动折射弯曲光束。",
+    "url": "https://x.com/rikard_io/status/2138129353720611117",
+    "imageUrl": "/covers/x-2138129353720611117.jpg",
+    "source": "x",
+    "sourceId": "2138129353720611117",
+    "tags": [
+      "Raymarching",
+      "焦散",
+      "Shader",
+      "音频驱动"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138428052870975759",
+    "type": "shader",
+    "title": "WebGPU 程序化水体泡沫合并模拟（jeantimex）",
+    "summary": "@jeantimex 的 WebGPU 泡沫物理实验：不手动摆放大气泡，而是让落水卷入数千微小气泡，随水流聚拢成泡沫并在挤压时按体积自然合并。",
+    "url": "https://x.com/jeantimex/status/2138428052870975759",
+    "imageUrl": "/covers/x-2138428052870975759.jpg",
+    "source": "x",
+    "sourceId": "2138428052870975759",
+    "tags": [
+      "WebGPU",
+      "水体泡沫",
+      "流体模拟",
+      "Shader"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-100005",
+    "type": "shader",
+    "title": "East Frisia in Gouache：水粉画风格 WebGL2 实时天气场景",
+    "summary": "用 WebGL2 渲染的 9 个东弗里斯兰水粉画（Gouache）风格化场景，画面光照与云雨会接入当地实时天气动态变化。",
+    "url": "https://discourse.threejs.org/t/east-frisia-in-gouache-nine-webgl2-scenes-with-live-local-weather/100005",
+    "imageUrl": "/covers/threejs-100005.jpg",
+    "source": "threejs",
+    "sourceId": "100005",
+    "tags": [
+      "Three.js",
+      "WebGL2",
+      "NPR",
+      "水粉画",
+      "天气"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-100012",
+    "type": "shader",
+    "title": "穿过画作的 3D 火车旅程（Three.js 绘画风场景）",
+    "summary": "作者把个人作品集做成了一趟穿越油画/插画风景的 3D 火车之旅，结合 Three.js 镜头调度与风格化笔触景深。",
+    "url": "https://discourse.threejs.org/t/i-turned-my-portfolio-into-a-train-ride-through-a-painting/100012",
+    "imageUrl": "/covers/threejs-100012.jpg",
+    "source": "threejs",
+    "sourceId": "100012",
+    "tags": [
+      "Three.js",
+      "绘画风",
+      "风格化",
+      "3D场景"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-99289",
+    "type": "shader",
+    "title": "3D 超大质量黑洞模拟器：Kerr 度规光线步进（WebGL2）",
+    "summary": "Three.js v0.187 + WebGL2 实现的 3D 超大质量黑洞模拟，基于 Kerr 度规进行实时 Raymarching 引力透镜渲染并附带实时遥测数据。",
+    "url": "https://discourse.threejs.org/t/3d-supermassive-black-hole-simulator-kerr-raymarching-and-live-telemetry-three-js-v0-187-0-webgl2/99289",
+    "imageUrl": "/covers/threejs-99289.jpg",
+    "source": "threejs",
+    "sourceId": "99289",
+    "tags": [
+      "Three.js",
+      "WebGL2",
+      "Raymarching",
+      "物理模拟"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "threejs-99814",
+    "type": "shader",
+    "title": "The White City：1893 芝加哥世博会 3D 建筑群重建",
+    "summary": "依据历史照片在 Three.js 中完整重建的 1893 年芝加哥世博会「白色之城」3D 建筑群与水景场景。",
+    "url": "https://discourse.threejs.org/t/the-white-city-chicagos-1893-worlds-fair-rebuilt-from-photographs/99814",
+    "imageUrl": "/covers/threejs-99814.jpg",
+    "source": "threejs",
+    "sourceId": "99814",
+    "tags": [
+      "Three.js",
+      "3D建筑",
+      "水景",
+      "场景重建"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "godot-139388",
+    "type": "shader",
+    "title": "Catlike Coding 程序化 GPU Shader 系列教程（Godot）",
+    "summary": "知名图形教程作者 Catlike Coding 在 Godot 论坛发布的程序化 GPU Shader 系列教程，系统讲解纯 GPU 端程序化几何与材质生成。",
+    "url": "https://forum.godotengine.org/t/catlike-codings-procedural-gpu-shaders-tutorial-series/139388",
+    "imageUrl": "/covers/godot-139388.jpg",
+    "source": "godot",
+    "sourceId": "139388",
+    "tags": [
+      "Godot",
+      "GPU Shader",
+      "程序化",
+      "教程"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
+    "id": "godot-147982",
+    "type": "shader",
+    "title": "Godot 4 + Jolt 无动画程序化主动布娃娃物理系统",
+    "summary": "面向 Godot 4 与 Jolt 物理引擎的即插即用主动布娃娃方案，无需预制受击动画即可实时算出自然物理受击反应。",
+    "url": "https://forum.godotengine.org/t/drop-in-active-ragdoll-hit-reactions-with-no-animations-for-godot-4-jolt/147982",
+    "imageUrl": "/covers/godot-147982.jpg",
+    "source": "godot",
+    "sourceId": "147982",
+    "tags": [
+      "Godot",
+      "Jolt",
+      "物理动画",
+      "程序化"
+    ],
+    "collectedAt": "2026-12-31"
+  },
+  {
     "id": "x-2137507206815785033",
     "type": "inspiration",
     "title": "中世纪海岛村庄像素战略地图",
