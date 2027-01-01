@@ -1,5 +1,653 @@
 [
   {
+    "id": "x-2138331328336597465",
+    "type": "game",
+    "title": "WebDevCody 温馨小镇建造（X 收藏）",
+    "summary": "【X 收藏】@webdevcody 展示一款舒适风小镇游戏：建造小城镇、自己种粮食，并结识邻居。",
+    "url": "https://x.com/webdevcody/status/2138331328336597465",
+    "imageUrl": "/covers/x-2138331328336597465.jpg",
+    "source": "x",
+    "sourceId": "2138331328336597465",
+    "tags": [
+      "小镇建造",
+      "农场",
+      "微缩",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138307935348662440",
+    "type": "game",
+    "title": "Unknown RPG 试玩：田野细节与 NPC 互动（X 收藏）",
+    "summary": "【X 收藏】@chanchaneeNFT 试玩 @joshiscoding 新作 Unknown RPG 的两分钟测试版，特别提到游戏中的细节表现。试玩入口：https://www.unknownrpg.com/playtest",
+    "url": "https://x.com/chanchaneeNFT/status/2138307935348662440",
+    "imageUrl": "/covers/x-2138307935348662440.jpg",
+    "source": "x",
+    "sourceId": "2138307935348662440",
+    "tags": [
+      "RPG",
+      "试玩",
+      "俯视",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138444514440384560",
+    "type": "game",
+    "title": "SimpleCity（X 收藏）",
+    "summary": "【X 收藏】@jonomatusky 制作的精简版 SimCity，灵感来自 Townscaper、Islanders 和 Cloud City；作者说这是自己少数会反复游玩的实验作品。",
+    "url": "https://x.com/jonomatusky/status/2138444514440384560",
+    "imageUrl": "/covers/x-2138444514440384560.jpg",
+    "source": "x",
+    "sourceId": "2138444514440384560",
+    "tags": [
+      "城市建造",
+      "低面",
+      "Townscaper",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138335559332372632",
+    "type": "game",
+    "title": "The Island: Front Line Defense（X 收藏）",
+    "summary": "【X 收藏】@M0RkGames 用 Unreal Engine 5 重建了整座岛屿，展示僵尸防线防御游戏的新版本；游戏仍在开发中，原帖提示有闪烁画面。",
+    "url": "https://x.com/M0RkGames/status/2138335559332372632",
+    "imageUrl": "/covers/x-2138335559332372632.jpg",
+    "source": "x",
+    "sourceId": "2138335559332372632",
+    "tags": [
+      "塔防",
+      "僵尸",
+      "Unreal",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138401930153984503",
+    "type": "game",
+    "title": "RumoredGod 第一人称射击动画原型（X 收藏）",
+    "summary": "【X 收藏】@RumoredGod 展示第一人称射击游戏中的武器模型与动画，并讨论如何通过迭代让射击手感更扎实。",
+    "url": "https://x.com/RumoredGod/status/2138401930153984503",
+    "imageUrl": "/covers/x-2138401930153984503.jpg",
+    "source": "x",
+    "sourceId": "2138401930153984503",
+    "tags": [
+      "射击",
+      "动画",
+      "原型",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138647242420670816",
+    "type": "game",
+    "title": "Three.js 程序化昆虫水上竞速",
+    "summary": "@CryptoJessXBT 用单文件 HTML 和 Three.js 做了一款可离线运行的 3D 水上竞速游戏，模型和赛道全由代码生成，水面包含浪涌、泡沫、水花与彩色尾迹。",
+    "url": "https://x.com/CryptoJessXBT/status/2138647242420670816",
+    "imageUrl": "/covers/x-2138647242420670816.jpg",
+    "source": "x",
+    "sourceId": "2138647242420670816",
+    "tags": [
+      "Three.js",
+      "水体",
+      "程序化"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138749537523261805",
+    "type": "game",
+    "title": "Open Snow",
+    "summary": "Eduardo Fazolo 开发的免费开源 WebGPU 滑雪场模拟器，通过 LiDAR 数据构建真实尺度的雪山，首个雪场是法国 Les 2 Alpes。",
+    "url": "https://x.com/NotInYourFeed/status/2138749537523261805",
+    "imageUrl": "/covers/x-2138749537523261805.jpg",
+    "source": "x",
+    "sourceId": "2138749537523261805",
+    "tags": [
+      "WebGPU",
+      "滑雪",
+      "地形"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138258045339861387",
+    "type": "game",
+    "title": "Tidehaven - City Builder",
+    "summary": "@beneathesky 在 iOS App Store 推出的城市建造游戏 Tidehaven，画面展示海岸边从低矮街区延伸到摩天楼群的城市。",
+    "url": "https://x.com/beneathesky/status/2138258045339861387",
+    "imageUrl": "/covers/x-2138258045339861387.jpg",
+    "source": "x",
+    "sourceId": "2138258045339861387",
+    "tags": [
+      "城市建造",
+      "低面",
+      "iOS"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-thousand-hearths",
+    "type": "game",
+    "title": "Thousand Hearths",
+    "summary": "沙盒上帝游戏：抬高山脉、放出海洋，再放几户人家下去。每个居民都有名字，会踩出小路、建立城镇、发生战争并讲述自己的故事。",
+    "url": "https://mrrzone.itch.io/thousand-hearths",
+    "imageUrl": "/covers/itch-thousand-hearths.jpg",
+    "source": "itch",
+    "sourceId": "thousand-hearths",
+    "tags": [
+      "上帝游戏",
+      "WorldBox",
+      "文明模拟"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-aquacity",
+    "type": "game",
+    "title": "AquaCity",
+    "summary": "在客厅鱼缸里的沙地上建城，用水流铺设街道，划分住宅、商店、工坊和花园；房屋会自行建起，螃蟹和蜗牛在街上来往。",
+    "url": "https://ianwmoore.itch.io/aquacity",
+    "imageUrl": "/covers/itch-aquacity.jpg",
+    "source": "itch",
+    "sourceId": "aquacity",
+    "tags": [
+      "城市建造",
+      "水体",
+      "微缩"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-tailwater",
+    "type": "game",
+    "title": "Tailwater",
+    "summary": "低面 3D 农场经营游戏：白天种地，晚上经营母亲的餐厅，并为一个被大坝和垄断资本影响的河边村庄出头。",
+    "url": "https://splash9s.itch.io/tailwater",
+    "imageUrl": "/covers/itch-tailwater.jpg",
+    "source": "itch",
+    "sourceId": "tailwater",
+    "tags": [
+      "低面",
+      "农场",
+      "经营"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-hjemvik",
+    "type": "game",
+    "title": "Hjemvik: Viking Village",
+    "summary": "手绘风格的维京村庄建造：安排小屋和村民分工，村民会砍柴、捕鱼、恋爱、唱歌和跳舞；还能探索迷雾中的十五片峡湾土地。",
+    "url": "https://poochcowo.itch.io/hjemvik",
+    "imageUrl": "/covers/itch-hjemvik.jpg",
+    "source": "itch",
+    "sourceId": "hjemvik",
+    "tags": [
+      "手绘",
+      "村庄",
+      "殖民地"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-townstitch",
+    "type": "game",
+    "title": "Townstitch",
+    "summary": "围绕玩具铁路桌进行的铺地板块策略游戏。玩具火车发来地块，玩家拼接街道、湖泊和房屋，湖泊会积雨，交通也随之运转。",
+    "url": "https://studiozguven.itch.io/townstitch",
+    "imageUrl": "/covers/itch-townstitch.jpg",
+    "source": "itch",
+    "sourceId": "townstitch",
+    "tags": [
+      "玩具",
+      "拼地块",
+      "城市建造"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-hohenfirn",
+    "type": "game",
+    "title": "Hohenfirn",
+    "summary": "暴风雪一夜掩埋了整座阿尔卑斯村庄，玩家要铲开积雪，找出十二户人家的门、集市广场、蒸汽机车和教堂钟。",
+    "url": "https://crexp1.itch.io/hohenfirn",
+    "imageUrl": "/covers/itch-hohenfirn.jpg",
+    "source": "itch",
+    "sourceId": "hohenfirn",
+    "tags": [
+      "雪",
+      "风格化",
+      "解谜"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-lantern-tide",
+    "type": "game",
+    "title": "Lantern Tide",
+    "summary": "守护小岛灯塔：日落时出海钓鱼，卖掉渔获后建造防御塔和围栏，再与夜间来袭的阴影战斗，坚持十个夜晚。",
+    "url": "https://talatperveen.itch.io/lantern-tide",
+    "imageUrl": "/covers/itch-lantern-tide.jpg",
+    "source": "itch",
+    "sourceId": "lantern-tide",
+    "tags": [
+      "低面",
+      "岛屿",
+      "塔防"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-kings-and-heroes",
+    "type": "game",
+    "title": "Kings and Heroes",
+    "summary": "同一个低面王国提供两种玩法：作为国王从上方收集资源、建城和练兵，或化身英雄亲自走进这个世界。",
+    "url": "https://king-stevens-games.itch.io/kings-and-heroes",
+    "imageUrl": "/covers/itch-kings-and-heroes.jpg",
+    "source": "itch",
+    "sourceId": "kings-and-heroes",
+    "tags": [
+      "上帝视角",
+      "低面",
+      "策略"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-stumpfort",
+    "type": "game",
+    "title": "Stumpfort",
+    "summary": "在巨大树桩上建造森林要塞，收集树液和浆果，用玉米炮、木料迫击炮和刺猬军队作战，共有 18 种建筑。",
+    "url": "https://mkstudioo.itch.io/stumpfort",
+    "imageUrl": "/covers/itch-stumpfort.jpg",
+    "source": "itch",
+    "sourceId": "stumpfort",
+    "tags": [
+      "玩具",
+      "建造",
+      "策略"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "itch-project-track",
+    "type": "game",
+    "title": "Project Track",
+    "summary": "在房间家具之间拼接 3D 特技赛道，让压铸玩具车冲过 360 度回环；失败后可以调整助推器和进弯路线再试。",
+    "url": "https://north-country-games.itch.io/project-track",
+    "imageUrl": "/covers/itch-project-track.jpg",
+    "source": "itch",
+    "sourceId": "project-track",
+    "tags": [
+      "物理",
+      "玩具",
+      "建造"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "steam-5451550",
+    "type": "game",
+    "title": "Skyworks",
+    "summary": "在云层上的浮空平台搭建小工厂，连接传送带、配置机器，把材料加工成订单所需的产品，并可逐步微调产线。",
+    "url": "https://store.steampowered.com/app/5451550/",
+    "imageUrl": "/covers/steam-5451550.jpg",
+    "source": "steam",
+    "sourceId": "5451550",
+    "tags": [
+      "工厂",
+      "自动化",
+      "微缩"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "steam-5822630",
+    "type": "game",
+    "title": "While The Fallen Sleep",
+    "summary": "暗黑奇幻即时战略：白天建设聚落，夜里抵御灾厄；倒下的士兵会变成敌人复活，需要在火葬堆上烧掉尸体，生存五十个夜晚。",
+    "url": "https://store.steampowered.com/app/5822630/",
+    "imageUrl": "/covers/steam-5822630.jpg",
+    "source": "steam",
+    "sourceId": "5822630",
+    "tags": [
+      "暗黑奇幻",
+      "聚落",
+      "即时战略"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138350181410333144",
+    "type": "shader",
+    "title": "Jean-Planche 手绘可平铺纹理（X 收藏）",
+    "summary": "【X 收藏】@NicolasBarges 为海盗酒吧 Jean-Planche 制作的一组手绘可平铺纹理，包括沙子、木头和泥土。",
+    "url": "https://x.com/NicolasBarges/status/2138350181410333144",
+    "imageUrl": "/covers/x-2138350181410333144.jpg",
+    "source": "x",
+    "sourceId": "2138350181410333144",
+    "tags": [
+      "手绘",
+      "纹理",
+      "风格化",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138284984230383971",
+    "type": "shader",
+    "title": "ForkedPush 手部姿态与动画工作流（X 收藏）",
+    "summary": "【X 收藏】@ForkedPush 将自己的手部摆姿和动画工作流整理成可跨项目复用的 Claude skill，并展示了多种手部姿态。",
+    "url": "https://x.com/ForkedPush/status/2138284984230383971",
+    "imageUrl": "/covers/x-2138284984230383971.jpg",
+    "source": "x",
+    "sourceId": "2138284984230383971",
+    "tags": [
+      "动画",
+      "角色",
+      "工作流",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138336780034453694",
+    "type": "shader",
+    "title": "neilson 破旧木屋建模与线框（X 收藏）",
+    "summary": "【X 收藏】@neilsonks 发布的无文字视频，展示破旧木屋等低面建筑模型，并对照渲染效果与几何线框。",
+    "url": "https://x.com/neilsonks/status/2138336780034453694",
+    "imageUrl": "/covers/x-2138336780034453694.jpg",
+    "source": "x",
+    "sourceId": "2138336780034453694",
+    "tags": [
+      "低面",
+      "建模",
+      "线框",
+      "X收藏"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138291054050746789",
+    "type": "shader",
+    "title": "Three.js 边界元卷浪模拟",
+    "summary": "@ZhuYu13045 展示在浏览器中运行的 Three.js / WebGL2 海浪游戏，不依赖现成游戏引擎，卷浪由边界元求解器模拟。",
+    "url": "https://x.com/ZhuYu13045/status/2138291054050746789",
+    "imageUrl": "/covers/x-2138291054050746789.jpg",
+    "source": "x",
+    "sourceId": "2138291054050746789",
+    "tags": [
+      "Three.js",
+      "水体",
+      "模拟"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138642263026602276",
+    "type": "shader",
+    "title": "Miscast Dungeon 风力草地 Shader",
+    "summary": "@MiscastDungeon 使用 Unity Shader Graph 制作随风摆动的草地着色器。",
+    "url": "https://x.com/MiscastDungeon/status/2138642263026602276",
+    "imageUrl": "/covers/x-2138642263026602276.jpg",
+    "source": "x",
+    "sourceId": "2138642263026602276",
+    "tags": [
+      "Unity",
+      "草地",
+      "Shader Graph"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138761523480629521",
+    "type": "shader",
+    "title": "Shadertoy 2027 火焰烟幕",
+    "summary": "@metaGLSL 发布新年 Shadertoy 作品，用燃烧的 2027 数字配合流动的烟雾背景。",
+    "url": "https://x.com/metaGLSL/status/2138761523480629521",
+    "imageUrl": "/covers/x-2138761523480629521.jpg",
+    "source": "x",
+    "sourceId": "2138761523480629521",
+    "tags": [
+      "Shadertoy",
+      "火焰",
+      "烟雾"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138591136532808171",
+    "type": "shader",
+    "title": "Godot 4 可清扫月尘",
+    "summary": "@daniel_schemann 在 Godot 4 中实现类似 Moon Sweepers 的清扫月尘效果：尘埃存为字节遮罩，一个 Shader 混合尘土和岩石，并统计清除的重量。",
+    "url": "https://x.com/daniel_schemann/status/2138591136532808171",
+    "imageUrl": "/covers/x-2138591136532808171.jpg",
+    "source": "x",
+    "sourceId": "2138591136532808171",
+    "tags": [
+      "Godot",
+      "尘土",
+      "可交互材质"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138646019776913506",
+    "type": "shader",
+    "title": "Unreal 根据船体轨迹生成的尾浪",
+    "summary": "@weareunkredible 展示 Unreal Engine 水体 Shader，利用船过去八个位置绘制弯曲尾迹，速度和转向会改变泡沫形状。",
+    "url": "https://x.com/weareunkredible/status/2138646019776913506",
+    "imageUrl": "/covers/x-2138646019776913506.jpg",
+    "source": "x",
+    "sourceId": "2138646019776913506",
+    "tags": [
+      "Unreal",
+      "水体",
+      "泡沫"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138100612936184074",
+    "type": "shader",
+    "title": "Unity 程序化地形配色",
+    "summary": "@zubi_dev 与美术朋友为自研 Steam 游戏设计了 Unity 程序化地形配色算法，可生成多组鲜明的色彩方案。",
+    "url": "https://x.com/zubi_dev/status/2138100612936184074",
+    "imageUrl": "/covers/x-2138100612936184074.jpg",
+    "source": "x",
+    "sourceId": "2138100612936184074",
+    "tags": [
+      "Unity",
+      "程序化",
+      "NPR"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138749540794597615",
+    "type": "shader",
+    "title": "film-river Blender 流水模拟",
+    "summary": "@dextune 介绍的 Blender 河流模拟流程：先模拟地形上的河流，再为移动动物周围计算更精细的水区，最后合成带泡沫和水滴的统一水面。",
+    "url": "https://x.com/dextune/status/2138749540794597615",
+    "imageUrl": "/covers/x-2138749540794597615.jpg",
+    "source": "x",
+    "sourceId": "2138749540794597615",
+    "tags": [
+      "Blender",
+      "流体",
+      "模拟"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138643847693340704",
+    "type": "shader",
+    "title": "WebGL 单 Shader 行星大气演变",
+    "summary": "@realsammyt_ 用一个体积 WebGL Shader，实时从金星硫酸雾气过渡到木星风暴带、土卫六天空、发光星云和螺旋星系。",
+    "url": "https://x.com/realsammyt_/status/2138643847693340704",
+    "imageUrl": "/covers/x-2138643847693340704.jpg",
+    "source": "x",
+    "sourceId": "2138643847693340704",
+    "tags": [
+      "WebGL",
+      "体积渲染",
+      "程序化"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138766690703781903",
+    "type": "shader",
+    "title": "Three.js 压铸 Countach 金属车漆",
+    "summary": "@BetterNeil 根据手中 1:66 合金模型的照片轮廓，用 Three.js 生成实时 WebGL 版兰博基尼 Countach，车漆由金属底漆和清漆层组成。",
+    "url": "https://x.com/BetterNeil/status/2138766690703781903",
+    "imageUrl": "/covers/x-2138766690703781903.jpg",
+    "source": "x",
+    "sourceId": "2138766690703781903",
+    "tags": [
+      "Three.js",
+      "车漆",
+      "玩具"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138723541763723298",
+    "type": "shader",
+    "title": "WebGPU 光追体素微缩岛与流体",
+    "summary": "@kepristo 展示 WebGPU 光追体素微缩场景，岛上覆有细密植被，周围海洋带有流体模拟。",
+    "url": "https://x.com/kepristo/status/2138723541763723298",
+    "imageUrl": "/covers/x-2138723541763723298.jpg",
+    "source": "x",
+    "sourceId": "2138723541763723298",
+    "tags": [
+      "WebGPU",
+      "光追",
+      "体素"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138772187037286495",
+    "type": "shader",
+    "title": "mote.gs 行星尺度程序化高斯地形",
+    "summary": "@dextune 介绍 mote.gs：程序化密度场按需生成高斯溅射地形块，每帧更新光照，镜头可从轨道降到石子尺度并平滑切换细节层级。",
+    "url": "https://x.com/dextune/status/2138772187037286495",
+    "imageUrl": "/covers/x-2138772187037286495.jpg",
+    "source": "x",
+    "sourceId": "2138772187037286495",
+    "tags": [
+      "程序化",
+      "高斯溅射",
+      "地形"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138700533611524389",
+    "type": "shader",
+    "title": "十二道 Shader 的午夜东京雨中漂移",
+    "summary": "@juiceitgames 展示如何通过十二道 Shader 处理，把灰色道路和方块车变成午夜东京雨中漂移的画面。",
+    "url": "https://x.com/juiceitgames/status/2138700533611524389",
+    "imageUrl": "/covers/x-2138700533611524389.jpg",
+    "source": "x",
+    "sourceId": "2138700533611524389",
+    "tags": [
+      "雨",
+      "湿路面",
+      "后处理"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138636314685985111",
+    "type": "shader",
+    "title": "无贴图程序化玻璃雨滴",
+    "summary": "@diversion_hq 拆解玻璃上的雨滴 Shader：把每滴水写入高度图，由坡度求法线，再让水滴像小透镜一样折射并翻转背景。",
+    "url": "https://x.com/diversion_hq/status/2138636314685985111",
+    "imageUrl": "/covers/x-2138636314685985111.jpg",
+    "source": "x",
+    "sourceId": "2138636314685985111",
+    "tags": [
+      "雨",
+      "折射",
+      "程序化"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138585192118063312",
+    "type": "shader",
+    "title": "Godot 4.7 雪地木屋",
+    "summary": "@terrylinooo 将二维草图做成 Godot 4.7 中约 12,493 个三角面的雪地木屋，窗边还保留了一支小蜡烛。",
+    "url": "https://x.com/terrylinooo/status/2138585192118063312",
+    "imageUrl": "/covers/x-2138585192118063312.jpg",
+    "source": "x",
+    "sourceId": "2138585192118063312",
+    "tags": [
+      "Godot",
+      "低面",
+      "雪"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138639869110857872",
+    "type": "shader",
+    "title": "480×270 像素穿云效果",
+    "summary": "@BeyondTheBoxCN 拆解在 480×270 原生画布上制作立体像素云的方法，使用三维噪声、分层云团、冷暖光和 Bayer 抖动。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2138639869110857872",
+    "imageUrl": "/covers/x-2138639869110857872.jpg",
+    "source": "x",
+    "sourceId": "2138639869110857872",
+    "tags": [
+      "复古像素",
+      "云",
+      "抖动"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138772218998038617",
+    "type": "shader",
+    "title": "Wet Pixels Godot 2.5D 动态光照",
+    "summary": "由 @BeyondTheBoxCN 介绍的开源工具 Wet Pixels，提供 Godot 4.8 的 2.5D 深度投影管线，为像素画面加入实时动态光影、积水倒影和雪地脚印。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2138772218998038617",
+    "imageUrl": "/covers/x-2138772218998038617.jpg",
+    "source": "x",
+    "sourceId": "2138772218998038617",
+    "tags": [
+      "Godot",
+      "像素",
+      "积水"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138568342906568955",
+    "type": "shader",
+    "title": "用噪声图制作的城堡篝火",
+    "summary": "@BeyondTheBoxCN 介绍一个城堡篝火效果：不使用粒子系统或序列帧，以 16 个面片和一张打包噪声图实现翻卷火焰。",
+    "url": "https://x.com/BeyondTheBoxCN/status/2138568342906568955",
+    "imageUrl": "/covers/x-2138568342906568955.jpg",
+    "source": "x",
+    "sourceId": "2138568342906568955",
+    "tags": [
+      "火焰",
+      "Shader",
+      "风格化"
+    ],
+    "collectedAt": "2027-01-01"
+  },
+  {
     "id": "x-2134863385930129433",
     "type": "inspiration",
     "title": "海岛与多气候大陆像素世界地图",
