@@ -1,5 +1,705 @@
 [
   {
+    "id": "x-2138607029983805936",
+    "type": "inspiration",
+    "title": "SunnyLand 森林横版瓦片集",
+    "summary": "16×16 巨树、灌木与双层视差背景营造出暖黄色的森林氛围，适合参考像素地形的层次与色彩分区。",
+    "url": "https://x.com/ansimuz/status/2138607029983805936",
+    "imageUrl": "/covers/x-2138607029983805936.jpg",
+    "source": "x",
+    "sourceId": "x-2138607029983805936",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138607620277907611",
+    "type": "inspiration",
+    "title": "Solar Requiem 白矮星世界地图",
+    "summary": "垂直构图的浮空岛群被瀑布与光柱串联，适合参考奇幻世界地图的地标与路径引导。",
+    "url": "https://x.com/alexanderpixels/status/2138607620277907611",
+    "imageUrl": "/covers/x-2138607620277907611.jpg",
+    "source": "x",
+    "sourceId": "x-2138607620277907611",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-ayylO8",
+    "type": "inspiration",
+    "title": "俯视冒险像素地形与动画",
+    "summary": "池塘、石阵、紫色荒地与蘑菇装饰按模块拆分，便于参考俯视地图的区块化生物群落设计。",
+    "url": "https://www.artstation.com/artwork/ayylO8",
+    "imageUrl": "/covers/as-ayylO8.jpg",
+    "source": "artstation",
+    "sourceId": "as-ayylO8",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-EYbZ14",
+    "type": "inspiration",
+    "title": "森林环绕的草地空地瓦片",
+    "summary": "橙绿树冠围出干净的草地区域，边缘过渡清晰，适合做上帝视角地图的森林边界参考。",
+    "url": "https://www.artstation.com/artwork/EYbZ14",
+    "imageUrl": "/covers/as-EYbZ14.jpg",
+    "source": "artstation",
+    "sourceId": "as-EYbZ14",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138968070160888035",
+    "type": "inspiration",
+    "title": "雪原枯树与红色裂隙生物群落",
+    "summary": "低饱和雪地配以枯树、兔子与红色裂隙，示范如何用一个强调色改变整片地形的氛围。",
+    "url": "https://x.com/TnTGameWorks/status/2138968070160888035",
+    "imageUrl": "/covers/x-2138968070160888035.jpg",
+    "source": "x",
+    "sourceId": "x-2138968070160888035",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "2d"
+  },
+  {
+    "id": "as-DARmKG",
+    "type": "inspiration",
+    "title": "体素海湾小岛村落",
+    "summary": "绿色丘陵、黄色沙滩与几栋小屋组成完整的体素岛屿，非常适合参考 4X 地图中的小块领土表现。",
+    "url": "https://www.artstation.com/artwork/DARmKG",
+    "imageUrl": "/covers/as-DARmKG.jpg",
+    "source": "artstation",
+    "sourceId": "as-DARmKG",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "as-28NOrg",
+    "type": "inspiration",
+    "title": "体素丛林遗迹村庄",
+    "summary": "巨树、藤蔓与石造遗迹层层包围村落，展示了体素场景中植被密度与纵深的处理方式。",
+    "url": "https://www.artstation.com/artwork/28NOrg",
+    "imageUrl": "/covers/as-28NOrg.jpg",
+    "source": "artstation",
+    "sourceId": "as-28NOrg",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "as-V8Bdr8",
+    "type": "inspiration",
+    "title": "PSX 风沼泽枯林场景",
+    "summary": "低分辨率贴图、枯树和雾气营造出典型 PS1 质感，适合参考复古低清 3D 地形的氛围。",
+    "url": "https://www.artstation.com/artwork/V8Bdr8",
+    "imageUrl": "/covers/as-V8Bdr8.jpg",
+    "source": "artstation",
+    "sourceId": "as-V8Bdr8",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2138552499942690916",
+    "type": "inspiration",
+    "title": "自研体素引擎的等距地形编辑器",
+    "summary": "浅绿地面、木桩与路径在编辑器中按格子铺设，可参考等距体素地形的格子化搭建与配色。",
+    "url": "https://x.com/afomera/status/2138552499942690916",
+    "imageUrl": "/covers/x-2138552499942690916.jpg",
+    "source": "x",
+    "sourceId": "x-2138552499942690916",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "as-D5roD9",
+    "type": "inspiration",
+    "title": "沙漠仙人掌体素小景",
+    "summary": "黄色沙地上的高耸仙人掌与小道具构成紧凑的体素微缩场景，适合参考单一生物群落的块状表现。",
+    "url": "https://www.artstation.com/artwork/D5roD9",
+    "imageUrl": "/covers/as-D5roD9.jpg",
+    "source": "artstation",
+    "sourceId": "as-D5roD9",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "terrain",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "terrain",
+    "dim": "3d"
+  },
+  {
+    "id": "x-2139062682095436073",
+    "type": "inspiration",
+    "title": "暗黑奇幻骑士正背面设定",
+    "summary": "银蓝色全身甲以清晰的高光分层，正背两面同步展示，适合参考中世纪单位的像素设定。",
+    "url": "https://x.com/tedshaq/status/2139062682095436073",
+    "imageUrl": "/covers/x-2139062682095436073.jpg",
+    "source": "x",
+    "sourceId": "x-2139062682095436073",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138652847411474834",
+    "type": "inspiration",
+    "title": "持斧角色与多款靴子变体",
+    "summary": "一个角色配多组靴子备选，展示了像素角色设计迭代与服装细节取舍。",
+    "url": "https://x.com/TrackingDown/status/2138652847411474834",
+    "imageUrl": "/covers/x-2138652847411474834.jpg",
+    "source": "x",
+    "sourceId": "x-2138652847411474834",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "as-zzX19d",
+    "type": "inspiration",
+    "title": "红胡子维京战士",
+    "summary": "简洁轮廓、鲜明红胡与牛角盔，配合表情气泡，适合参考策略游戏中一眼可辨的单位形象。",
+    "url": "https://www.artstation.com/artwork/zzX19d",
+    "imageUrl": "/covers/as-zzX19d.jpg",
+    "source": "artstation",
+    "sourceId": "as-zzX19d",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "as-DYmVm0",
+    "type": "inspiration",
+    "title": "棕发角色多方向表情表",
+    "summary": "同一角色多行表情与朝向整齐排列，便于参考像素角色的动画帧与表情规格。",
+    "url": "https://www.artstation.com/artwork/DYmVm0",
+    "imageUrl": "/covers/as-DYmVm0.jpg",
+    "source": "artstation",
+    "sourceId": "as-DYmVm0",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2139059284000583834",
+    "type": "inspiration",
+    "title": "诅咒森林中的骑士草图",
+    "summary": "几乎单色的灰调画面里只用轮廓和明暗讲清骑士与枯林，适合参考低色数的氛围表达。",
+    "url": "https://x.com/ferus_lem/status/2139059284000583834",
+    "imageUrl": "/covers/x-2139059284000583834.jpg",
+    "source": "x",
+    "sourceId": "x-2139059284000583834",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "character",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "character",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2139140454063165561",
+    "type": "inspiration",
+    "title": "手绘中世纪城堡瓦片",
+    "summary": "蓝顶尖塔、石墙与城门前的小镇广场组成完整城堡（作者注明 #NoAI），是中世纪城池的优秀参考。",
+    "url": "https://x.com/Booooooomstick/status/2139140454063165561",
+    "imageUrl": "/covers/x-2139140454063165561.jpg",
+    "source": "x",
+    "sourceId": "x-2139140454063165561",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138691408051528167",
+    "type": "inspiration",
+    "title": "杂货店像素建筑立面",
+    "summary": "尖顶木屋、绿色双门和招牌构成温暖的商店立面，适合参考城镇建筑的可读性设计。",
+    "url": "https://x.com/AvalonGameArts/status/2138691408051528167",
+    "imageUrl": "/covers/x-2138691408051528167.jpg",
+    "source": "x",
+    "sourceId": "x-2138691408051528167",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138576434100638028",
+    "type": "inspiration",
+    "title": "海滨小镇建筑选集",
+    "summary": "多栋风格统一的俯视角房屋并列展示，屋顶颜色区分功能，适合参考村庄建筑系列化。",
+    "url": "https://x.com/JVPGameStudio/status/2138576434100638028",
+    "imageUrl": "/covers/x-2138576434100638028.jpg",
+    "source": "x",
+    "sourceId": "x-2138576434100638028",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "itch-eglays-isometric-town",
+    "type": "inspiration",
+    "title": "64×64 等距小镇商店与街道",
+    "summary": "暖色灯光下的等距店铺、街道与内饰层次丰富（页面注明未使用生成式 AI），适合参考等距城镇建筑。",
+    "url": "https://eglays.itch.io/isometric-town",
+    "imageUrl": "/covers/itch-eglays-isometric-town.jpg",
+    "source": "itch",
+    "sourceId": "itch-eglays-isometric-town",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138575894222705096",
+    "type": "inspiration",
+    "title": "Taskbar Kingdom 城堡攻破前后对比",
+    "summary": "早期测试与现版同一攻城画面对比，展示小尺寸城堡在策略游戏中如何变得更清晰。",
+    "url": "https://x.com/EfalGames/status/2138575894222705096",
+    "imageUrl": "/covers/x-2138575894222705096.jpg",
+    "source": "x",
+    "sourceId": "x-2138575894222705096",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138006841888280756",
+    "type": "inspiration",
+    "title": "StoneEra 中世纪体素殖民模拟",
+    "summary": "木屋、农田与工坊组成的中世纪体素聚落，与殖民/神视角建造玩法高度相关。",
+    "url": "https://x.com/PlayStoneEra/status/2138006841888280756",
+    "imageUrl": "/covers/x-2138006841888280756.jpg",
+    "source": "x",
+    "sourceId": "x-2138006841888280756",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "as-0lzEZE",
+    "type": "inspiration",
+    "title": "体素中世纪城堡",
+    "summary": "深色石墙、尖顶塔楼与护城河构成经典城堡轮廓，适合参考 3D 体素城池单位。",
+    "url": "https://www.artstation.com/artwork/0lzEZE",
+    "imageUrl": "/covers/as-0lzEZE.jpg",
+    "source": "artstation",
+    "sourceId": "as-0lzEZE",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "as-wrm3nO",
+    "type": "inspiration",
+    "title": "等距体素二层民居",
+    "summary": "红瓦屋顶、黄墙和门前小景组成干净的等距房屋，适合参考低面数建筑的体块比例。",
+    "url": "https://www.artstation.com/artwork/wrm3nO",
+    "imageUrl": "/covers/as-wrm3nO.jpg",
+    "source": "artstation",
+    "sourceId": "as-wrm3nO",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "as-g0QwGm",
+    "type": "inspiration",
+    "title": "森林小屋体素微缩景",
+    "summary": "绿色茅草屋顶与周边树林放在方形底座上，像桌游棋子一样易读，适合做建筑图标参考。",
+    "url": "https://www.artstation.com/artwork/g0QwGm",
+    "imageUrl": "/covers/as-g0QwGm.jpg",
+    "source": "artstation",
+    "sourceId": "as-g0QwGm",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "as-O3ooe8",
+    "type": "inspiration",
+    "title": "中世纪村庄体素道具集",
+    "summary": "集市摊位、告示板、木箱等 16 件道具统一比例，可参考村庄建筑周边的细节填充。",
+    "url": "https://www.artstation.com/artwork/O3ooe8",
+    "imageUrl": "/covers/as-O3ooe8.jpg",
+    "source": "artstation",
+    "sourceId": "as-O3ooe8",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "building",
+      "3d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "building",
+    "dim": "3d"
+  },
+  {
+    "id": "itch-tsventuresus-cozy-pastel-pixel-ui-kit",
+    "type": "inspiration",
+    "title": "Cozy 像素 UI 套件（暖木/奶油纸）",
+    "summary": "暖木与奶油纸色面板搭配柔和按钮与图标（页面注明零生成式 AI），非常接近你锁定的米色暖调 UI 方向。",
+    "url": "https://tsventuresus.itch.io/cozy-pastel-pixel-ui-kit",
+    "imageUrl": "/covers/itch-tsventuresus-cozy-pastel-pixel-ui-kit.jpg",
+    "source": "itch",
+    "sourceId": "itch-tsventuresus-cozy-pastel-pixel-ui-kit",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2139079359197495662",
+    "type": "inspiration",
+    "title": "像素 HUD 物品格与图标图集",
+    "summary": "稀有度物品格、快捷栏、头像框与 35 个图标排成图集，适合参考 UI 组件的规格化整理。",
+    "url": "https://x.com/tsventuresus/status/2139079359197495662",
+    "imageUrl": "/covers/x-2139079359197495662.jpg",
+    "source": "x",
+    "sourceId": "x-2139079359197495662",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138436921735238001",
+    "type": "inspiration",
+    "title": "像素按钮重设计前后对比",
+    "summary": "根据试玩反馈重做的按钮图标前后并排，示范如何提高像素 UI 元素的辨识度。",
+    "url": "https://x.com/ObsidiButterfly/status/2138436921735238001",
+    "imageUrl": "/covers/x-2138436921735238001.jpg",
+    "source": "x",
+    "sourceId": "x-2138436921735238001",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138380192082956289",
+    "type": "inspiration",
+    "title": "探索时的小型对话框",
+    "summary": "小头像加粉色圆角框的横条对话框，不打断探索，适合参考轻量提示 UI。",
+    "url": "https://x.com/RojazEH/status/2138380192082956289",
+    "imageUrl": "/covers/x-2138380192082956289.jpg",
+    "source": "x",
+    "sourceId": "x-2138380192082956289",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138443546936189340",
+    "type": "inspiration",
+    "title": "RPG1 复古状态面板",
+    "summary": "左侧地图、右侧角色立绘与属性条分栏排布，展示了复古 RPG 信息面板的紧凑布局。",
+    "url": "https://x.com/LAGameStudio/status/2138443546936189340",
+    "imageUrl": "/covers/x-2138443546936189340.jpg",
+    "source": "x",
+    "sourceId": "x-2138443546936189340",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2139100795010461887",
+    "type": "inspiration",
+    "title": "木桌纸张风菜单演进",
+    "summary": "从原型到现版的视角与 UI 调整，纸张面板压在木桌上，适合参考拟物化菜单质感。",
+    "url": "https://x.com/miyabim717/status/2139100795010461887",
+    "imageUrl": "/covers/x-2139100795010461887.jpg",
+    "source": "x",
+    "sourceId": "x-2139100795010461887",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2137967415736877499",
+    "type": "inspiration",
+    "title": "16×16 像素 UI 图标",
+    "summary": "剑、斧、盾、眼睛和心形等小图标轮廓清晰，适合参考小尺寸图标的像素取舍。",
+    "url": "https://x.com/hypnobius/status/2137967415736877499",
+    "imageUrl": "/covers/x-2137967415736877499.jpg",
+    "source": "x",
+    "sourceId": "x-2137967415736877499",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "as-NqnK9D",
+    "type": "inspiration",
+    "title": "带图例的像素城镇地图",
+    "summary": "棕色调城镇俯瞰图配编号图例栏，适合参考策略游戏中地图与图例面板的结合。",
+    "url": "https://www.artstation.com/artwork/NqnK9D",
+    "imageUrl": "/covers/as-NqnK9D.jpg",
+    "source": "artstation",
+    "sourceId": "as-NqnK9D",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138230081818706096",
+    "type": "inspiration",
+    "title": "小吃店场景与顶部状态栏",
+    "summary": "像素店铺场景上方叠加资源栏与按钮，展示经营游戏中 HUD 与场景的配合。",
+    "url": "https://x.com/blackwolfgym_jp/status/2138230081818706096",
+    "imageUrl": "/covers/x-2138230081818706096.jpg",
+    "source": "x",
+    "sourceId": "x-2138230081818706096",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
+    "id": "x-2138551196348805204",
+    "type": "inspiration",
+    "title": "像素游戏菜单与移动端按钮",
+    "summary": "在像素关卡画面右上角加入菜单与移动模式图标，可参考小屏像素游戏的菜单入口设计。",
+    "url": "https://x.com/MENUTOWNGAMES/status/2138551196348805204",
+    "imageUrl": "/covers/x-2138551196348805204.jpg",
+    "source": "x",
+    "sourceId": "x-2138551196348805204",
+    "tags": [
+      "design_inspiration",
+      "pixel",
+      "ui",
+      "2d"
+    ],
+    "collectedAt": "2027-01-02",
+    "style": "pixel",
+    "kind": "ui",
+    "dim": "2d"
+  },
+  {
     "id": "steam-5844560",
     "type": "game",
     "title": "Neat Streets",
