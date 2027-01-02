@@ -1,5 +1,649 @@
 [
   {
+    "id": "steam-5844560",
+    "type": "game",
+    "title": "Neat Streets",
+    "summary": "从 1950 年的河边小镇开始建城，维持预算平衡，并应对火灾、洪水和龙卷风；地图叠加层会显示各区域兴衰的原因。",
+    "url": "https://store.steampowered.com/app/5844560/",
+    "imageUrl": "/covers/steam-5844560.jpg",
+    "source": "steam",
+    "sourceId": "5844560",
+    "tags": [
+      "城市建造",
+      "灾害",
+      "俯视"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-impossible-city",
+    "type": "game",
+    "title": "Impossible City",
+    "summary": "一座被深沟分开的山坡小镇里，玩家每天只能放置四个构件，用桥梁、房屋和茶馆改变居民的生活，第二天从报纸上看结果。",
+    "url": "https://sinoyamann.itch.io/impossible-city",
+    "imageUrl": "/covers/itch-impossible-city.jpg",
+    "source": "itch",
+    "sourceId": "impossible-city",
+    "tags": [
+      "城市建造",
+      "上帝视角",
+      "微缩"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-flint-to-starlight",
+    "type": "game",
+    "title": "Flint to Starlight",
+    "summary": "从一顶帐篷、一堆篝火和十个人开始，决定房屋位置、狩猎人员与过冬存粮，让部落经过石器时代和农耕时代，最终建起神庙。",
+    "url": "https://caleb950921.itch.io/flint-to-starlight",
+    "imageUrl": "/covers/itch-flint-to-starlight.jpg",
+    "source": "itch",
+    "sourceId": "flint-to-starlight",
+    "tags": [
+      "文明",
+      "殖民地",
+      "Godot",
+      "低面"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "steam-5803680",
+    "type": "game",
+    "title": "Slow Village Chronicles",
+    "summary": "在田野里打下第一根桩，开垦农田、盖房，与 300 名邻居一起把小村庄发展成通火车的城市，也可以乘船去环形世界的另一边。",
+    "url": "https://store.steampowered.com/app/5803680/",
+    "imageUrl": "/covers/steam-5803680.jpg",
+    "source": "steam",
+    "sourceId": "5803680",
+    "tags": [
+      "村庄建造",
+      "农业",
+      "生活模拟"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "steam-5777800",
+    "type": "game",
+    "title": "Modakbul",
+    "summary": "白天收集木材和食物，夜晚守住火堆。带领一小群史前人熬过季节变化、瘟疫和袭击，并将知识代代传下去，直到学会锻造。",
+    "url": "https://store.steampowered.com/app/5777800/",
+    "imageUrl": "/covers/steam-5777800.jpg",
+    "source": "steam",
+    "sourceId": "5777800",
+    "tags": [
+      "殖民地",
+      "生存",
+      "火光"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-flash-freeze",
+    "type": "game",
+    "title": "Flash Freeze",
+    "summary": "在黎明前抵过五次寒潮：推开深雪、滚成巨大雪球救人，重建十户人家，把篝火逐级升级成陶炉和蒸汽机。",
+    "url": "https://3pixdev.itch.io/flash-freeze",
+    "imageUrl": "/covers/itch-flash-freeze.jpg",
+    "source": "itch",
+    "sourceId": "flash-freeze",
+    "tags": [
+      "低面",
+      "雪",
+      "村庄",
+      "物理"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-deadweight",
+    "type": "game",
+    "title": "DEADWEIGHT",
+    "summary": "在一个街区里坚守七个夜晚。白天画墙、建塔，晚上迎战最多 35,000 只僵尸；尸体堆积会变成翻墙的斜坡，只能用火清理。",
+    "url": "https://empresskumagames.itch.io/deadweight",
+    "imageUrl": "/covers/itch-deadweight.jpg",
+    "source": "itch",
+    "sourceId": "deadweight",
+    "tags": [
+      "群体模拟",
+      "基地建造",
+      "低面"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-ambermark",
+    "type": "game",
+    "title": "Ambermark",
+    "summary": "以 800 至 1410 年北海或波罗的海沿岸为背景建立聚落、筑城墙、经营贸易。冬天浅海结冰约两分钟，之后冰面会在滞留军队脚下破裂。",
+    "url": "https://bohler-games.itch.io/ambermark",
+    "imageUrl": "/covers/itch-ambermark.jpg",
+    "source": "itch",
+    "sourceId": "ambermark",
+    "tags": [
+      "即时战略",
+      "建城",
+      "季节"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-isleparo-floating-islands-demo",
+    "type": "game",
+    "title": "Isleparo: Floating Islands",
+    "summary": "在浮空岛上分配工人、收集资源、升级建筑，并在陨石波次中生存。每栋建筑都会增加负载，影响岛屿稳定性。",
+    "url": "https://cevark.itch.io/isleparo-floating-islands-demo",
+    "imageUrl": "/covers/itch-isleparo-floating-islands-demo.jpg",
+    "source": "itch",
+    "sourceId": "isleparo-floating-islands-demo",
+    "tags": [
+      "浮岛",
+      "生存策略",
+      "建造"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-civilish",
+    "type": "game",
+    "title": "Civilish",
+    "summary": "纸片与纸板风格的和平生存制作沙盒。探索森林、蜿蜒河流和巨大地下洞穴，通过多条制作链建立自己的小文明。",
+    "url": "https://watermelonfrogy.itch.io/civilish",
+    "imageUrl": "/covers/itch-civilish.jpg",
+    "source": "itch",
+    "sourceId": "civilish",
+    "tags": [
+      "Godot",
+      "沙盒",
+      "纸艺",
+      "生存"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-my-golem",
+    "type": "game",
+    "title": "My Golem",
+    "summary": "骑着巨型石魔像沿国王之路推平十二座城镇。魔像断臂后，可以用池水、石料、木材或铁等材料重做手臂，不同材料还会改变动作和攻击。",
+    "url": "https://huckleberryham.itch.io/my-golem",
+    "imageUrl": "/covers/itch-my-golem.jpg",
+    "source": "itch",
+    "sourceId": "my-golem",
+    "tags": [
+      "低面",
+      "破坏",
+      "物理"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-worm-eats-world",
+    "type": "game",
+    "title": "Worm Eats World",
+    "summary": "扮演一条从日本霓虹老城地下钻出的虫子，吞吃路人、撞毁房屋，逐渐长成怪兽，同时躲避警察、地雷和空袭。",
+    "url": "https://denjil.itch.io/worm-eats-world",
+    "imageUrl": "/covers/itch-worm-eats-world.jpg",
+    "source": "itch",
+    "sourceId": "worm-eats-world",
+    "tags": [
+      "PSX",
+      "破坏",
+      "Unreal"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-two-shores",
+    "type": "game",
+    "title": "Two Shores",
+    "summary": "在森林小岛上度过三天：每天探索新发现，搭建会保留下来的营地，并通过来往的木筏结识对岸冬季世界的居民。",
+    "url": "https://vinteam.itch.io/two-shores",
+    "imageUrl": "/covers/itch-two-shores.jpg",
+    "source": "itch",
+    "sourceId": "two-shores",
+    "tags": [
+      "Three.js",
+      "低面",
+      "探索"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139115972237685092",
+    "type": "game",
+    "title": "Deritu Village",
+    "summary": "@deritukutsut 用自己的 Godot 工具制作的小型漫步 Demo：完成四件差事，发现八个地点，并参加一场灯笼节。",
+    "url": "https://x.com/deritukutsut/status/2139115972237685092",
+    "imageUrl": "/covers/x-2139115972237685092.jpg",
+    "source": "x",
+    "sourceId": "2139115972237685092",
+    "tags": [
+      "Godot",
+      "低面",
+      "村庄"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-tower-bamba",
+    "type": "game",
+    "title": "Tower Bamba",
+    "summary": "用起重机逐层堆叠楼房，尽量让歪斜的大楼保持直立。落错位置会让楼倾斜，还要承受风力；42 位居民会在楼里跳舞、争吵或逃生。",
+    "url": "https://luanmarlon.itch.io/tower-bamba",
+    "imageUrl": "/covers/itch-tower-bamba.jpg",
+    "source": "itch",
+    "sourceId": "tower-bamba",
+    "tags": [
+      "物理",
+      "卡通",
+      "建造"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-the-deep-temple",
+    "type": "game",
+    "title": "The Deep Temple",
+    "summary": "丛林地下的 WebGPU 第一人称解谜游戏。跟随水流和光线启动古老机械，通过六组关于水、重量、齿轮与光的谜题唤醒沉睡的雨神。",
+    "url": "https://apeaviary.itch.io/the-deep-temple",
+    "imageUrl": "/covers/itch-the-deep-temple.jpg",
+    "source": "itch",
+    "sourceId": "the-deep-temple",
+    "tags": [
+      "WebGPU",
+      "水",
+      "火",
+      "物理"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-paperkeep-pop-up-siege-td",
+    "type": "game",
+    "title": "PAPERKEEP: Pop-Up Siege TD",
+    "summary": "3D 立体书风格的城堡塔防游戏，包含 32 座手工要塞和六个帝国区域，建造并升级防御设施，带领纸国王作战。",
+    "url": "https://publicberry.itch.io/paperkeep-pop-up-siege-td",
+    "imageUrl": "/covers/itch-paperkeep-pop-up-siege-td.jpg",
+    "source": "itch",
+    "sourceId": "paperkeep-pop-up-siege-td",
+    "tags": [
+      "纸艺",
+      "塔防",
+      "风格化"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "steam-5798610",
+    "type": "game",
+    "title": "Cozy（Demo）",
+    "summary": "无压力的村庄建造游戏。从史前建立村庄，跨越十个时代走向未来，可以逐块或自由搭建房屋，并铺设道路、铁路和码头。",
+    "url": "https://store.steampowered.com/app/5798610/",
+    "imageUrl": "/covers/steam-5798610.jpg",
+    "source": "steam",
+    "sourceId": "5798610",
+    "tags": [
+      "村庄建造",
+      "自由建造",
+      "文明"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "steam-5874520",
+    "type": "game",
+    "title": "Land and Sword",
+    "summary": "带领一群幸存者在新大陆建立聚落，管理复杂的生产链，并准备防御不断壮大的怪物潮。",
+    "url": "https://store.steampowered.com/app/5874520/",
+    "imageUrl": "/covers/steam-5874520.jpg",
+    "source": "steam",
+    "sourceId": "5874520",
+    "tags": [
+      "殖民地",
+      "生产链",
+      "生存"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "steam-5842700",
+    "type": "game",
+    "title": "Raise & Raze",
+    "summary": "亲手采集木材和石头、建立村庄、训练军队，再摧毁对手的城镇中心；玩家同时是村民、建筑师和领主。",
+    "url": "https://store.steampowered.com/app/5842700/",
+    "imageUrl": "/covers/steam-5842700.jpg",
+    "source": "steam",
+    "sourceId": "5842700",
+    "tags": [
+      "低面",
+      "村庄建造",
+      "即时战略"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2138817490708791793",
+    "type": "shader",
+    "title": "PhotoSkin 程序化材质老化",
+    "summary": "@fixedseed 展示 Ediz Ege Mercan 的 PhotoSkin：不使用图片文件，表面每个点都记录热量、水分、霜、锈和年龄，盾牌可以被烧毁、冻结或老化百年，火焰沿木纹蔓延。",
+    "url": "https://x.com/fixedseed/status/2138817490708791793",
+    "imageUrl": "/covers/x-2138817490708791793.jpg",
+    "source": "x",
+    "sourceId": "2138817490708791793",
+    "tags": [
+      "材质",
+      "程序化",
+      "Shader"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139070712870469867",
+    "type": "shader",
+    "title": "Bevy 前向渲染水面反射",
+    "summary": "@mazzbuilds 在 Bevy 0.20 中用 WESL 自定义水着色器，为前向渲染补上屏幕空间反射，港湾里的帆船和建筑倒映在水面上。",
+    "url": "https://x.com/mazzbuilds/status/2139070712870469867",
+    "imageUrl": "/covers/x-2139070712870469867.jpg",
+    "source": "x",
+    "sourceId": "2139070712870469867",
+    "tags": [
+      "水",
+      "反射",
+      "Bevy"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2138998681923645927",
+    "type": "shader",
+    "title": "Godot 八点采样的海浪与船体",
+    "summary": "@Swapnil_Ghosh06 的 Godot 船只在海面上采样八个点，CPU 物理与 GPU 着色器计算一致的波浪，使船头和船尾可以分别处于波峰和波谷。",
+    "url": "https://x.com/Swapnil_Ghosh06/status/2138998681923645927",
+    "imageUrl": "/covers/x-2138998681923645927.jpg",
+    "source": "x",
+    "sourceId": "2138998681923645927",
+    "tags": [
+      "Godot",
+      "海洋",
+      "物理"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139097822125277607",
+    "type": "shader",
+    "title": "ReefAway 水波折射焦散",
+    "summary": "@reefaway 用 Three.js 制作水族箱中的水体，展示水面涟漪如何折射光线，并在底部沙地上形成变化的光斑。",
+    "url": "https://x.com/reefaway/status/2139097822125277607",
+    "imageUrl": "/covers/x-2139097822125277607.jpg",
+    "source": "x",
+    "sourceId": "2139097822125277607",
+    "tags": [
+      "Three.js",
+      "水",
+      "焦散"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139003095174852631",
+    "type": "shader",
+    "title": "光谱折射与体积焦散鸡尾酒",
+    "summary": "@MoCha_Read 的 Genuary 第一天作品：用着色器绘制高脚杯中的金色鸡尾酒，表现光谱折射和体积焦散。",
+    "url": "https://x.com/MoCha_Read/status/2139003095174852631",
+    "imageUrl": "/covers/x-2139003095174852631.jpg",
+    "source": "x",
+    "sourceId": "2139003095174852631",
+    "tags": [
+      "玻璃",
+      "焦散",
+      "Shader"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139114780723953754",
+    "type": "shader",
+    "title": "WebGPU 淡紫色花海",
+    "summary": "@LuisBizarro 用 WebGPU 和 WGSL 制作新年第一个景观：淡紫色花海延伸到远方，天空中挂着巨大的月亮。",
+    "url": "https://x.com/LuisBizarro/status/2139114780723953754",
+    "imageUrl": "/covers/x-2139114780723953754.jpg",
+    "source": "x",
+    "sourceId": "2139114780723953754",
+    "tags": [
+      "WebGPU",
+      "植被",
+      "风格化"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139082669300265049",
+    "type": "shader",
+    "title": "CrowdedJS 3600 只蝴蝶群体",
+    "summary": "@maxliebscher 发布开源 Three.js 库 CrowdedJS，用于处理大规模群体行为，演示中 3,600 只带动画的蝴蝶在花草间飞舞。",
+    "url": "https://x.com/maxliebscher/status/2139082669300265049",
+    "imageUrl": "/covers/x-2139082669300265049.jpg",
+    "source": "x",
+    "sourceId": "2139082669300265049",
+    "tags": [
+      "Three.js",
+      "群体模拟",
+      "开源"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139025700195647572",
+    "type": "shader",
+    "title": "WebGPU Jasper 山谷与水上飞机",
+    "summary": "@artiscipher 介绍一段浏览器 WebGPU 演示：据原帖描述，该场景使用真实 Jasper LiDAR 地形、约 45 万棵程序化树木、光线反弹全局光照，以及水上飞机的浮筒物理。",
+    "url": "https://x.com/artiscipher/status/2139025700195647572",
+    "imageUrl": "/covers/x-2139025700195647572.jpg",
+    "source": "x",
+    "sourceId": "2139025700195647572",
+    "tags": [
+      "WebGPU",
+      "地形",
+      "程序化"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2138953388494917745",
+    "type": "shader",
+    "title": "Godot 随距离变色消失的树木",
+    "summary": "@jettelly 展示一个 Godot 着色器：镜头靠近时，树木先变成紫色，再逐渐淡去；该效果收录在 The Godot Shaders Bible 第四章。",
+    "url": "https://x.com/jettelly/status/2138953388494917745",
+    "imageUrl": "/covers/x-2138953388494917745.jpg",
+    "source": "x",
+    "sourceId": "2138953388494917745",
+    "tags": [
+      "Godot",
+      "植被",
+      "Shader"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139053895846703206",
+    "type": "shader",
+    "title": "A Century in Arms 逐层建造房屋",
+    "summary": "@weareunkredible 展示 Godot 即时战略游戏 A Century in Arms 的建造着色器：房屋从地基到屋顶分成十个高度阶段逐步显现。",
+    "url": "https://x.com/weareunkredible/status/2139053895846703206",
+    "imageUrl": "/covers/x-2139053895846703206.jpg",
+    "source": "x",
+    "sourceId": "2139053895846703206",
+    "tags": [
+      "Godot",
+      "建造",
+      "Shader"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139101317486522394",
+    "type": "shader",
+    "title": "NEREUS 随音乐变化的深海",
+    "summary": "@operus_de 的 NEREUS 将镜头路径和着色器效果同步到音乐节拍，使用 Three.js 与 WebGL 在浏览器中实时运行。",
+    "url": "https://x.com/operus_de/status/2139101317486522394",
+    "imageUrl": "/covers/x-2139101317486522394.jpg",
+    "source": "x",
+    "sourceId": "2139101317486522394",
+    "tags": [
+      "Three.js",
+      "深海",
+      "实时"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139062673769713740",
+    "type": "shader",
+    "title": "Three.js 奥斯曼伊兹尼克瓷砖",
+    "summary": "@claudenciaga 用单个 JavaScript 文件制作 Three.js 确定性动画，重现 16 世纪奥斯曼伊兹尼克瓷砖，结尾镜头拉远，釉面瓷砖会分层展开成 3D 空间。",
+    "url": "https://x.com/claudenciaga/status/2139062673769713740",
+    "imageUrl": "/covers/x-2139062673769713740.jpg",
+    "source": "x",
+    "sourceId": "2139062673769713740",
+    "tags": [
+      "Three.js",
+      "程序化",
+      "文化风格"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139106362713862442",
+    "type": "shader",
+    "title": "Shadertoy 方块漩涡",
+    "summary": "@metaGLSL 分享 Shadertoy 作品 7cBfzD：大量浅色方块围绕中央黑洞旋转，形成逐渐下陷的漩涡。",
+    "url": "https://x.com/metaGLSL/status/2139106362713862442",
+    "imageUrl": "/covers/x-2139106362713862442.jpg",
+    "source": "x",
+    "sourceId": "2139106362713862442",
+    "tags": [
+      "Shadertoy",
+      "程序化",
+      "几何"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2138996413229076966",
+    "type": "shader",
+    "title": "3D 形状语法交互讲解",
+    "summary": "@repalash 发布开源的 3D 形状语法交互讲解，用柱廊神庙等结构演示图形如何按规则生成和计数。",
+    "url": "https://x.com/repalash/status/2138996413229076966",
+    "imageUrl": "/covers/x-2138996413229076966.jpg",
+    "source": "x",
+    "sourceId": "2138996413229076966",
+    "tags": [
+      "程序化",
+      "建筑",
+      "开源"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139080467047657760",
+    "type": "shader",
+    "title": "Shaders.app 实时着色器管线",
+    "summary": "@repalash 发布 shaders.app 的新网站，让用户通过动手操作学习复杂的着色器管线，界面中展示了带红色光环的山湖夜景。",
+    "url": "https://x.com/repalash/status/2139080467047657760",
+    "imageUrl": "/covers/x-2139080467047657760.jpg",
+    "source": "x",
+    "sourceId": "2139080467047657760",
+    "tags": [
+      "Shader",
+      "后处理",
+      "工具"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139052085299847638",
+    "type": "shader",
+    "title": "Blender 四个微缩世界灾难模拟",
+    "summary": "@pradeepXkapoor 在 Blender 中制作四个微缩世界，并分别为它们模拟灾难事件，画面包括色彩饱和的中式城市微缩景观。",
+    "url": "https://x.com/pradeepXkapoor/status/2139052085299847638",
+    "imageUrl": "/covers/x-2139052085299847638.jpg",
+    "source": "x",
+    "sourceId": "2139052085299847638",
+    "tags": [
+      "Blender",
+      "微缩",
+      "物理模拟"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "threejs-100075",
+    "type": "shader",
+    "title": "Ebbwerk 自动演奏的音乐机械",
+    "summary": "Ebbwerk 是一组在浏览器中自行演奏的音乐机械，场景包括布满冰乐器的冰川、鲸鱼骨架、旧锅炉房和冬日瓷器自动人偶；每一个动作都会产生听到的音符。",
+    "url": "https://discourse.threejs.org/t/ebbwerk-four-music-machines-that-play-themselves/100075",
+    "imageUrl": "/covers/threejs-100075.jpg",
+    "source": "threejs",
+    "sourceId": "100075",
+    "tags": [
+      "Three.js",
+      "微缩",
+      "机械"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "80lv-creating-a-procedural-forest-creature-in-houdini-blender",
+    "type": "shader",
+    "title": "Houdini 与 Blender 程序化森林生物",
+    "summary": "80.lv 采访 Oleg Mendelson：介绍 Forest Creature 如何从骨架开始程序化生成，用 Vellum 模拟绳索和泥土，再手工绑定。",
+    "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+    "imageUrl": "/covers/80lv-creating-a-procedural-forest-creature-in-houdini-blender.jpg",
+    "source": "80lv",
+    "sourceId": "creating-a-procedural-forest-creature-in-houdini-blender",
+    "tags": [
+      "Houdini",
+      "Blender",
+      "程序化"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "itch-potions",
+    "type": "shader",
+    "title": "Potions Unity 药水互动展示",
+    "summary": "Potions 是 Unity URP、Shader Graph 和 VFX Graph 制作的小型互动展示：玩家可以在房间里走动，拿起、投掷或饮用不同颜色的药水瓶。",
+    "url": "https://codebender04.itch.io/potions",
+    "imageUrl": "/covers/itch-potions.jpg",
+    "source": "itch",
+    "sourceId": "potions",
+    "tags": [
+      "Unity",
+      "VFX",
+      "Shader"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
+    "id": "x-2139013780805996599",
+    "type": "shader",
+    "title": "纯数学单 Shader 日落海景",
+    "summary": "@Galo2027 分享一个由 Claude Opus 5.6 编写的单文件着色器：每一帧逐像素计算山脉、水面、雾和太阳，生成完整的日落海景。",
+    "url": "https://x.com/Galo2027/status/2139013780805996599",
+    "imageUrl": "/covers/x-2139013780805996599.jpg",
+    "source": "x",
+    "sourceId": "2139013780805996599",
+    "tags": [
+      "Shader",
+      "水面",
+      "雾"
+    ],
+    "collectedAt": "2027-01-02"
+  },
+  {
     "id": "x-2138416537400758728",
     "type": "inspiration",
     "title": "程序生成的松林与河湖海岸",
